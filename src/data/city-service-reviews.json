@@ -518,5 +518,45 @@
   "/servicios/rehabilitacion-bajantes/bermeo/": {
     "date": "2026-11-27",
     "visitTip": "Si los accesos están a diferentes niveles, indica cuál permite llegar al pie de la columna y dónde se manifiesta la pérdida; reúne los avisos por planta y las reparaciones anteriores para delimitar la actuación."
+  },
+  "/servicios/reparacion-bajantes-sin-obra/derio/": {
+    "date": "2026-11-30",
+    "visitTip": "Facilita la puerta de entrada autorizada y sitúa el registro respecto a la planta húmeda; adjunta el vídeo disponible e identifica los ramales cercanos para valorar si el equipo alcanza la pérdida desde el acceso existente."
+  },
+  "/servicios/reparacion-bajantes/laukiz/": {
+    "date": "2026-11-30",
+    "visitTip": "Si no hay plano actualizado, acompaña las fotos de la mancha con un croquis de la bajante visible y su salida; señala las reformas recientes y las uniones reparadas antes, sin abrir acabados para obtener más datos."
+  },
+  "/servicios/desatascos-urgentes/barakaldo/": {
+    "date": "2026-11-30",
+    "visitTip": "En una finca con garaje compartido, identifica el portal afectado y la entrada al registro común; indica dónde apareció primero el agua y si otros vecinos presentan retorno, sin provocar nuevas descargas."
+  },
+  "/servicios/instalacion-fosas-septicas/laredo/": {
+    "date": "2026-11-30",
+    "visitTip": "Prepara el croquis de parcela con la salida de la vivienda y el depósito existente, si lo hay; indica la ocupación estacional prevista y quién puede abrir para valorar conexiones, acceso de maquinaria y mantenimiento."
+  },
+  "/servicios/reparacion-bajantes-comunidad/derio/": {
+    "date": "2026-11-30",
+    "visitTip": "Reúne los avisos por planta y los horarios de acceso confirmados, junto con el contacto que autoriza la entrada al recinto; marca las viviendas pendientes para organizar las comprobaciones de la columna común."
+  },
+  "/servicios/reparacion-bajantes-sin-obra/leioa/": {
+    "date": "2026-11-30",
+    "visitTip": "Sitúa el registro o falso techo desde el que se puede revisar la bajante y las derivaciones próximas; facilita altura de paso y llaves del garaje, junto con las plantas cuyas descargas coinciden con la pérdida."
+  },
+  "/servicios/desatascos-urgentes/gorliz/": {
+    "date": "2026-11-30",
+    "visitTip": "Si el problema apareció al volver a usar la vivienda, anota cuánto tiempo estuvo cerrada y el primer aparato afectado; confirma quién abre y avisa de cualquier producto usado antes de la visita."
+  },
+  "/servicios/rehabilitacion-bajantes/bakio/": {
+    "date": "2026-11-30",
+    "visitTip": "Adjunta los partes de reparaciones y una relación de síntomas por planta; indica por dónde entra el equipo a las zonas comunes para revisar la columna, sus derivaciones y la transición al colector."
+  },
+  "/servicios/reparacion-bajantes-comunidad/bermeo/": {
+    "date": "2026-11-30",
+    "visitTip": "Si hay entradas a distintos niveles, señala cuál conduce a la zona húmeda y cuál al pie de bajante; reúne los contactos por planta para que la administración pueda coordinar los accesos necesarios."
+  },
+  "/servicios/reparacion-bajantes-comunidad/urduliz/": {
+    "date": "2026-11-30",
+    "visitTip": "Reúne las fotos anteriores a las obras y el croquis de la columna con los registros que siguen disponibles; añade los avisos por planta y deja identificados los accesos aún sin confirmar."
   }
 }
