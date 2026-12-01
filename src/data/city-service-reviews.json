@@ -558,5 +558,45 @@
   "/servicios/reparacion-bajantes-comunidad/urduliz/": {
     "date": "2026-11-30",
     "visitTip": "Reúne las fotos anteriores a las obras y el croquis de la columna con los registros que siguen disponibles; añade los avisos por planta y deja identificados los accesos aún sin confirmar."
+  },
+  "/servicios/red-saneamiento-vivienda-familiar/berango/": {
+    "date": "2026-12-01",
+    "visitTip": "En el croquis de parcela, separa los desagües existentes de los aparatos que se añadirán y marca la salida conocida; si el recorrido cruza otra finca, facilita quién puede coordinar ese acceso."
+  },
+  "/servicios/rehabilitacion-tuberias/derio/": {
+    "date": "2026-12-01",
+    "visitTip": "Adjunta el vídeo con su registro de partida y los cambios conocidos de material; identifica la puerta autorizada del recinto y los usos que deben mantenerse para comparar alternativas sobre el mismo tramo."
+  },
+  "/servicios/desatrancos/plentzia-mungia/": {
+    "date": "2026-12-01",
+    "visitTip": "Confirma si el inmueble está en Plentzia o en Mungia y aporta la dirección completa; añade el orden de fallo de los desagües y los partes anteriores para preparar el acceso al tramo que repite el atasco."
+  },
+  "/servicios/red-saneamiento-municipal/santurtzi/": {
+    "date": "2026-12-01",
+    "visitTip": "Reúne la referencia de la última arqueta privada y los avisos con fecha y lluvia observada; facilita los tramos autorizados y el contacto que abre el garaje o zona de carga, sin abrir registros de la vía pública."
+  },
+  "/servicios/arreglo-bajantes/portugalete/": {
+    "date": "2026-12-01",
+    "visitTip": "Distingue quién abre el local donde aparece la mancha y quién facilita el acceso a la bajante común; aporta la planta, el momento del fallo y la referencia de cualquier unión reparada anteriormente."
+  },
+  "/servicios/red-evacuacion-aguas-pluviales/bizkaia/": {
+    "date": "2026-12-01",
+    "visitTip": "Envía fotos de la rampa o patio tomadas desde una zona segura e indica si el agua sobrepasa la rejilla o sale desde ella; marca las cubiertas conectadas y la salida conocida para orientar la revisión."
+  },
+  "/servicios/redes-locales-abastecimiento-saneamiento/urduliz/": {
+    "date": "2026-12-01",
+    "visitTip": "Reúne las fotos previas a las obras y un croquis que diferencie suministro y evacuación; señala los cruces y conexiones que siguen en uso para preparar las comprobaciones de cada red antes de cubrirla."
+  },
+  "/servicios/robot-fresador-tuberias-raices/urduliz/": {
+    "date": "2026-12-01",
+    "visitTip": "Acompaña las grabaciones de raíces con la referencia del registro y los partes de cortes anteriores; indica qué accesos cambiaron con las obras para estudiar la entrada del equipo y la revisión del punto de penetración."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/mundaka/": {
+    "date": "2026-12-01",
+    "visitTip": "Si el inmueble se utiliza de forma esporádica, confirma quién abre los accesos superior e inferior cuando esté vacío; adjunta el vídeo previo y la relación de ramales activos para organizar la revisión de la vertical."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/sestao/": {
+    "date": "2026-12-01",
+    "visitTip": "Reúne los avisos del local y de las plantas superiores e identifica quién abre el pie de bajante; añade las derivaciones conocidas y los accesos confirmados para valorar el revestimiento y las descargas que habría que suspender."
   }
 }
