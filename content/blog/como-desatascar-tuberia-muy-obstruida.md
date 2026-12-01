@@ -1,10 +1,10 @@
 ---
 title: "Cómo desatascar una tubería muy obstruida en 7 pasos seguros"
 description: "Aprende cómo desatascar una tubería muy obstruida, localizar el tramo afectado, usar ventosa, limpiar el sifón y saber cuándo detenerte."
-slug: "como-desatascar-tuberia-muy-obstruida"
+slug: "desatascar-tuberia-obstruida"
 date: "2026-09-04"
 modified: "2026-12-01"
-canonical: "https://saneamientosmungia.com/blog/como-desatascar-tuberia-muy-obstruida/"
+canonical: "https://saneamientosmungia.com/blog/desatascar-tuberia-obstruida/"
 ---
 
 # Cómo desatascar una tubería muy obstruida en 7 pasos seguros

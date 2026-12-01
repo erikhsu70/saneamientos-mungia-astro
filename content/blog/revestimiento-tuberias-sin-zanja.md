@@ -1,10 +1,10 @@
 ---
 title: "Cómo funciona el revestimiento de tuberías sin zanja en 6 fases"
 description: "Descubre cómo se instala un revestimiento CIPP, qué debe comprobarse antes, cuándo resulta adecuado y en qué casos es necesario elegir otra reparación."
-slug: "revestimiento-sin-zanja-transformando-la-rehabilitacion-de-tuberias"
+slug: "revestimiento-tuberias-sin-zanja"
 date: "2026-09-04"
 modified: "2026-12-01"
-canonical: "https://saneamientosmungia.com/blog/revestimiento-sin-zanja-transformando-la-rehabilitacion-de-tuberias/"
+canonical: "https://saneamientosmungia.com/blog/revestimiento-tuberias-sin-zanja/"
 ---
 
 # Cómo funciona el revestimiento de tuberías sin zanja en 6 fases

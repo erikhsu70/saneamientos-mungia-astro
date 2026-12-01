@@ -1,10 +1,10 @@
 ---
 title: "Pruebas de estanqueidad en alcantarillado, métodos, proceso y resultados"
 description: "Descubre qué comprueban las pruebas de estanqueidad en alcantarillado, cuándo se usa aire o agua y qué debe contener un informe válido."
-slug: "pruebas-de-estanqueidad-2"
+slug: "pruebas-estanqueidad-alcantarillado"
 date: "2026-09-04"
 modified: "2026-12-01"
-canonical: "https://saneamientosmungia.com/blog/pruebas-de-estanqueidad-2/"
+canonical: "https://saneamientosmungia.com/blog/pruebas-estanqueidad-alcantarillado/"
 ---
 
 # Pruebas de estanqueidad en alcantarillado, métodos, proceso y resultados

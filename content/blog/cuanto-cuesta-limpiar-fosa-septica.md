@@ -1,10 +1,10 @@
 ---
 title: "Cuánto cuesta limpiar una fosa séptica y qué incluye el precio"
 description: "Conoce cuánto cuesta limpiar una fosa séptica, qué factores cambian el presupuesto y qué debe incluir el vaciado, transporte y gestión de lodos."
-slug: "cuanto-cuesta-limpiar-una-fosa-septica"
+slug: "precio-limpieza-fosa-septica"
 date: "2023-12-19"
 modified: "2026-12-01"
-canonical: "https://saneamientosmungia.com/blog/cuanto-cuesta-limpiar-una-fosa-septica/"
+canonical: "https://saneamientosmungia.com/blog/precio-limpieza-fosa-septica/"
 ---
 
 # Cuánto cuesta limpiar una fosa séptica y qué incluye el precio

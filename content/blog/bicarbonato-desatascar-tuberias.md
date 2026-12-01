@@ -1,10 +1,10 @@
 ---
 title: "Bicarbonato para desatascar tuberías, cuándo ayuda y cuándo no funciona"
 description: "Descubre si el bicarbonato sirve para desatascar tuberías, cómo usarlo con seguridad y qué método elegir cuando el desagüe sigue bloqueado."
-slug: "claves-desatascar-tuberias-bicarbonato"
+slug: "bicarbonato-desatascar-tuberias"
 date: "2026-09-04"
 modified: "2026-12-01"
-canonical: "https://saneamientosmungia.com/blog/claves-desatascar-tuberias-bicarbonato/"
+canonical: "https://saneamientosmungia.com/blog/bicarbonato-desatascar-tuberias/"
 ---
 
 # Bicarbonato para desatascar tuberías, cuándo ayuda y cuándo no funciona
@@ -113,7 +113,7 @@ La alternativa depende de dónde esté el residuo. No combines varios productos 
 - **Varios desagües afectados:** deja de usar agua y revisa el tramo compartido.
 - **Atasco completo o retorno:** solicita una intervención antes de que se produzca un desbordamiento.
 
-La guía para [desatascar una tubería muy obstruida](/blog/como-desatascar-tuberia-muy-obstruida/) desarrolla el orden de esos métodos y explica cuándo detenerse. Este enlace amplía el problema grave sin convertir el presente artículo en otra guía general de desatascos.
+La guía para [desatascar una tubería muy obstruida](/blog/desatascar-tuberia-obstruida/) desarrolla el orden de esos métodos y explica cuándo detenerse. Este enlace amplía el problema grave sin convertir el presente artículo en otra guía general de desatascos.
 
 ![Ventosa y herramientas apropiadas para un desatasco mecánico](/assets/full/9d2b2381d058-Herramientas-claves-para-el-desatasco-de-tuber-as-1200x600-1020x510.jpg)
 
