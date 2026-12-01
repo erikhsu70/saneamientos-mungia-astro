@@ -4,6 +4,7 @@ ErrorDocument 404 /404.html
 
 <IfModule mod_rewrite.c>
 RewriteEngine On
+RewriteRule ^blog/que\-hacer\-arqueta\-rebosa/?$ /blog/que-hacer-cuando-una-arqueta-rebosa/ [R=301,L,NE]
 RewriteRule ^agua\-dura/?$ /blog/agua-dura/ [R=301,L,NE]
 RewriteRule ^anulacion\-de\-una\-fosa\-septica/?$ /blog/anulacion-de-una-fosa-septica/ [R=301,L,NE]
 RewriteRule ^como\-cuidar\-fosa\-septica/?$ /blog/como-cuidar-fosa-septica/ [R=301,L,NE]
