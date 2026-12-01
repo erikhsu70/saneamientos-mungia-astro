@@ -1,6 +1,6 @@
 # Registro de feedback editorial
 
-Actualizado: 18 de noviembre de 2026.
+Actualizado: 1 de diciembre de 2026.
 
 ## Investigación, originalidad y canibalización
 
@@ -30,7 +30,8 @@ Actualizado: 18 de noviembre de 2026.
 ## Respuestas iniciales y listas
 
 - La respuesta inicial debe ser corta. La ampliación debe ir debajo de la lista o en el desarrollo.
-- Las listas-resumen iniciales deben usar viñetas aunque el título anuncie un número de pasos o etapas. La numeración se conserva en los H3 del desarrollo.
+- Si el artículo promete pasos, fases o etapas en el título, la primera sección debe abordar esa secuencia antes de desarrollar definiciones, comparaciones u otros temas secundarios.
+- Las listas-resumen de una secuencia ordenada deben numerarse. Las viñetas se reservan para conjuntos sin orden obligatorio. Esta regla sustituye la preferencia anterior por viñetas en todas las listas iniciales.
 - Cuando una sección presenta un conjunto cerrado, como cuatro señales, incluir la cantidad en el H2 y numerar cada H3 subordinado.
 - Comenzar los elementos de las listas con mayúscula y mantener una puntuación uniforme.
 - En el artículo de depuración, el resumen de las siete etapas se convirtió en un párrafo breve situado primero; la lista aparece a continuación.
@@ -70,6 +71,18 @@ Actualizado: 18 de noviembre de 2026.
 - Si el usuario sigue viendo la versión anterior, comprobar si el servidor local se ha detenido y reiniciarlo.
 - “Copy Markdown” copia el código fuente con `#`, `##` y frontmatter; no sirve para pegar con formato visual.
 - El botón `Copiar con formato` debe copiar HTML enriquecido e incluir el título, encabezados, listas, tablas, negritas y links finales.
+
+## Imágenes
+
+- Mostrar imágenes relevantes dentro del cuerpo del artículo, no únicamente una imagen destacada al principio.
+- Distribuirlas junto a las partes del proceso que ayudan a visualizar y usar textos alternativos descriptivos.
+- Reutilizar material existente y pertinente del sitio antes de crear recursos nuevos. No usar una imagen solo para rellenar espacio.
+
+## Guía acumulativa
+
+- Este registro es acumulativo y debe consultarse para todos los artículos nuevos y todas las optimizaciones.
+- Cada nuevo comentario editorial del usuario debe incorporarse aquí. Cuando contradiga una preferencia anterior, debe quedar claro qué regla nueva la sustituye.
+- Aplicar la guía no significa repetir una plantilla visible. La estructura, el wording, las secciones y los enlaces siguen teniendo que ser propios de cada intención de búsqueda.
 
 ## Incidencias corregidas que no deben repetirse
 

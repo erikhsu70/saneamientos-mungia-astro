@@ -33,7 +33,8 @@ Cuando el usuario pida optimizar un artículo y autorice hacerlo directamente, c
 - Incluye frontmatter y el mismo título como H1 dentro del cuerpo Markdown.
 - El título debe ser una sola frase. Si el contenido promete un número de pasos o alternativas, incluye ese número en el título.
 - Empieza con una respuesta breve y directa. Si hay una lista que resume pasos, empresas o alternativas, colócala al principio.
-- En las listas-resumen iniciales, usa viñetas aunque el título indique cuántos pasos o etapas contiene el desarrollo. Reserva la numeración para los H3 que explican la secuencia.
+- Si el título promete pasos, fases o etapas, la primera sección debe desarrollar esa secuencia antes de entrar en contexto secundario.
+- Numera las listas-resumen iniciales cuando describan una secuencia ordenada de pasos, fases o etapas. Usa viñetas solo para conjuntos sin orden obligatorio.
 - Después de una lista-resumen, introduce un H2 específico antes del desarrollo. Usa H3 para los pasos o elementos subordinados.
 - No dupliques listas, secciones, resúmenes ni encabezados en distintas partes del artículo.
 - No numeres todas las secciones. Numera únicamente pasos, problemas o alternativas cuando la numeración aporte claridad.
@@ -43,6 +44,7 @@ Cuando el usuario pida optimizar un artículo y autorice hacerlo directamente, c
 - La última sección editorial debe ser exactamente `## Preguntas Frecuentes (FAQs)`.
 - El bloque visual de contacto no debe ser un H2 ni aparecer en el índice.
 - No uses raya larga para incisos, usa comas o reescribe la frase.
+- Incluye imágenes relevantes dentro del cuerpo cuando ayuden a entender el proceso. No dependas únicamente de la imagen destacada y escribe textos alternativos descriptivos.
 
 ## Saneamientos Mungia
 
@@ -78,6 +80,7 @@ Cuando el usuario pida optimizar un artículo y autorice hacerlo directamente, c
 - Si la preview parece antigua, comprueba el servidor local y reinícialo. No asegures que está actualizada sin verificar el HTML generado.
 - Al entregar un artículo, proporciona la preview. Proporciona también la URL final pública cuando el usuario la solicite o el artículo se publique.
 - No publiques ni hagas `push` hasta que el usuario lo pida expresamente.
+- Mantén `references/feedback-log.md` como registro acumulativo. Cada nueva preferencia del usuario debe añadirse o sustituir expresamente la regla anterior y aplicarse a todos los artículos posteriores.
 
 ## Comprobaciones antes de entregar
 

@@ -210,5 +210,106 @@
     "date": "2026-11-09T16:10:00+01:00",
     "modified": "2026-11-09T16:10:00+01:00",
     "featuredImage": "/assets/full/792b575091c6-ZAZ_3353-scaled.jpg"
+  },
+  {
+    "path": "/blog/revestimiento-sin-zanja-transformando-la-rehabilitacion-de-tuberias/",
+    "status": 200,
+    "kind": "post",
+    "sourceId": "refresh-revestimiento-sin-zanja",
+    "title": "Cómo funciona el revestimiento de tuberías sin zanja en 6 fases",
+    "description": "Descubre cómo se instala un revestimiento CIPP, qué debe comprobarse antes, cuándo resulta adecuado y en qué casos es necesario elegir otra reparación.",
+    "heading": "Cómo funciona el revestimiento de tuberías sin zanja en 6 fases",
+    "intro": "Cómo se prepara, instala y verifica una manga CIPP, y qué condiciones debe cumplir una tubería para rehabilitarla sin abrir una zanja continua.",
+    "markdownFile": "revestimiento-tuberias-sin-zanja.md",
+    "images": [
+      "/assets/full/a3e82ee8e24a-75682226_m_normal_none-1020x681.jpg",
+      "/assets/full/ebf97c602331-rehabilitacion-tuberias-sin-zanja-bizkaia-2026-2-1020x680.png",
+      "/assets/full/94f7ae025937-reparacion-tuberias-manga-bizkaia-cover-2026-2-1020x680.png",
+      "/assets/full/bb1babf81e95-Dise-o-sin-t-tulo-25-632x530.png"
+    ],
+    "featuredMedia": 1705,
+    "date": "2026-09-04T13:38:35+02:00",
+    "modified": "2026-12-01T10:00:00+01:00",
+    "featuredImage": "/assets/full/a3e82ee8e24a-75682226_m_normal_none-1020x681.jpg"
+  },
+  {
+    "path": "/blog/como-desatascar-tuberia-muy-obstruida/",
+    "status": 200,
+    "kind": "post",
+    "sourceId": "refresh-como-desatascar-tuberia-muy-obstruida",
+    "title": "Cómo desatascar una tubería muy obstruida en 7 pasos seguros",
+    "description": "Aprende cómo desatascar una tubería muy obstruida, localizar el tramo afectado, usar ventosa, limpiar el sifón y saber cuándo detenerte.",
+    "heading": "Cómo desatascar una tubería muy obstruida en 7 pasos seguros",
+    "intro": "Una secuencia segura para localizar el tramo afectado, probar métodos mecánicos y saber cuándo una obstrucción necesita equipos profesionales.",
+    "markdownFile": "como-desatascar-tuberia-muy-obstruida.md",
+    "images": [
+      "/assets/full/7017d43d9395-shutterstock_2315505637-1020x680.jpg",
+      "/assets/full/b5bf4f558180-16-e1725470887613.jpg",
+      "/assets/full/792b575091c6-ZAZ_3353-scaled.jpg"
+    ],
+    "featuredMedia": 0,
+    "date": "2026-09-04T13:38:24+02:00",
+    "modified": "2026-12-01T11:00:00+01:00",
+    "featuredImage": "/assets/full/7017d43d9395-shutterstock_2315505637-1020x680.jpg"
+  },
+  {
+    "path": "/blog/pruebas-de-estanqueidad-2/",
+    "status": 200,
+    "kind": "post",
+    "sourceId": "refresh-pruebas-estanqueidad-alcantarillado",
+    "title": "Pruebas de estanqueidad en alcantarillado, métodos, proceso y resultados",
+    "description": "Descubre qué comprueban las pruebas de estanqueidad en alcantarillado, cuándo se usa aire o agua y qué debe contener un informe válido.",
+    "heading": "Pruebas de estanqueidad en alcantarillado, métodos, proceso y resultados",
+    "intro": "Cómo se delimita y ensaya un tramo, qué diferencia existe entre aire, agua y juntas y cómo interpretar la documentación final.",
+    "markdownFile": "pruebas-estanqueidad-alcantarillado.md",
+    "images": [
+      "/assets/full/8df3027d4f74-209142830_m_normal_none-1020x680.jpg",
+      "/assets/full/b5bf4f558180-16-e1725470887613.jpg",
+      "/assets/full/8988b0add195-146289978_l-632x421.jpg"
+    ],
+    "featuredMedia": 0,
+    "date": "2026-09-04T13:38:04+02:00",
+    "modified": "2026-12-01T12:00:00+01:00",
+    "featuredImage": "/assets/full/8df3027d4f74-209142830_m_normal_none-1020x680.jpg"
+  },
+  {
+    "path": "/blog/claves-desatascar-tuberias-bicarbonato/",
+    "status": 200,
+    "kind": "post",
+    "sourceId": "refresh-bicarbonato-desatascar-tuberias",
+    "title": "Bicarbonato para desatascar tuberías, cuándo ayuda y cuándo no funciona",
+    "description": "Descubre si el bicarbonato sirve para desatascar tuberías, cómo usarlo con seguridad y qué método elegir cuando el desagüe sigue bloqueado.",
+    "heading": "Bicarbonato para desatascar tuberías, cuándo ayuda y cuándo no funciona",
+    "intro": "Qué hace realmente la mezcla de bicarbonato y vinagre, en qué atascos leves puede ayudar y cuándo es necesario elegir otro método.",
+    "markdownFile": "bicarbonato-desatascar-tuberias.md",
+    "images": [
+      "/assets/full/77bf28486b93-shutterstock_179857913-1020x678.jpg",
+      "/assets/full/9d2b2381d058-Herramientas-claves-para-el-desatasco-de-tuber-as-1200x600-1020x510.jpg",
+      "/assets/full/e6f79c6ca6e6-94289518_l-632x421.jpg"
+    ],
+    "featuredMedia": 0,
+    "date": "2026-09-04T13:37:50+02:00",
+    "modified": "2026-12-01T13:00:00+01:00",
+    "featuredImage": "/assets/full/77bf28486b93-shutterstock_179857913-1020x678.jpg"
+  },
+  {
+    "path": "/blog/cuanto-cuesta-limpiar-una-fosa-septica/",
+    "status": 200,
+    "kind": "post",
+    "sourceId": "refresh-cuanto-cuesta-limpiar-fosa-septica",
+    "title": "Cuánto cuesta limpiar una fosa séptica y qué incluye el precio",
+    "description": "Conoce cuánto cuesta limpiar una fosa séptica, qué factores cambian el presupuesto y qué debe incluir el vaciado, transporte y gestión de lodos.",
+    "heading": "Cuánto cuesta limpiar una fosa séptica y qué incluye el precio",
+    "intro": "Precios orientativos, factores que cambian el presupuesto y partidas que deben aparecer al contratar el vaciado y la limpieza.",
+    "markdownFile": "cuanto-cuesta-limpiar-fosa-septica.md",
+    "images": [
+      "/assets/full/e54879e14b2a-fs-768x503.jpg",
+      "/assets/full/866c5afebf94-9SEPTIEMBRE-scaled.jpg",
+      "/assets/full/4059b288adc0-14.jpg"
+    ],
+    "featuredMedia": 0,
+    "date": "2023-12-19T14:30:22+01:00",
+    "modified": "2026-12-01T14:00:00+01:00",
+    "featuredImage": "/assets/full/e54879e14b2a-fs-768x503.jpg"
   }
 ]
