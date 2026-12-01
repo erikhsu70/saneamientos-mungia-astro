@@ -1,10 +1,10 @@
 ---
 title: "Qué datos aporta una inspección robotizada de tuberías"
 description: "Aprende qué registra una inspección robotizada de tuberías, cómo se localizan los defectos y qué debe incluir un informe útil para decidir una reparación."
-slug: "tecnologia-de-vanguardia-para-un-mantenimiento-preciso"
+slug: "inspeccion-robotizada-tuberias"
 date: "2026-09-04"
 modified: "2026-11-18"
-canonical: "https://saneamientosmungia.com/blog/tecnologia-de-vanguardia-para-un-mantenimiento-preciso/"
+canonical: "https://saneamientosmungia.com/blog/inspeccion-robotizada-tuberias/"
 ---
 
 # Qué datos aporta una inspección robotizada de tuberías

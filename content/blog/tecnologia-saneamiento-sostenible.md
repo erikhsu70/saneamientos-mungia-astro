@@ -1,10 +1,10 @@
 ---
 title: "Cómo la tecnología reduce el impacto del mantenimiento del saneamiento"
 description: "Descubre cómo la inspección, la limpieza dirigida y la rehabilitación sin zanja reducen obras, residuos y averías en las redes de saneamiento."
-slug: "tecnologia-y-compromiso-para-una-infraestructura-de-saneamiento-sostenible"
+slug: "tecnologia-saneamiento-sostenible"
 date: "2026-09-04"
 modified: "2026-11-18"
-canonical: "https://saneamientosmungia.com/blog/tecnologia-y-compromiso-para-una-infraestructura-de-saneamiento-sostenible/"
+canonical: "https://saneamientosmungia.com/blog/tecnologia-saneamiento-sostenible/"
 ---
 
 # Cómo la tecnología reduce el impacto del mantenimiento del saneamiento

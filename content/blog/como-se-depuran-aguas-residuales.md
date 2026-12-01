@@ -1,10 +1,10 @@
 ---
 title: "Cómo se depuran las aguas residuales en 7 etapas"
 description: "Descubre cómo se depuran las aguas residuales en una EDAR, desde su llegada y el pretratamiento hasta el proceso biológico, los fangos y el control final."
-slug: "como-se-depuran-aguas-residuales"
+slug: "depuracion-aguas-residuales"
 date: "2026-09-04"
 modified: "2026-11-18"
-canonical: "https://saneamientosmungia.com/blog/como-se-depuran-aguas-residuales/"
+canonical: "https://saneamientosmungia.com/blog/depuracion-aguas-residuales/"
 ---
 
 # Cómo se depuran las aguas residuales en 7 etapas

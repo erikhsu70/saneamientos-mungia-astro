@@ -38,7 +38,7 @@
     "featuredImage": ""
   },
   {
-    "path": "/blog/que-hacer-cuando-una-arqueta-rebosa/",
+    "path": "/blog/arqueta-rebosa/",
     "status": 200,
     "kind": "post",
     "sourceId": "local-blog-arqueta-rebosa",
@@ -121,7 +121,7 @@
     "featuredImage": "/assets/full/04d7fcec5ed6-6-JUNIO-2022-scaled.jpg"
   },
   {
-    "path": "/blog/como-se-depuran-aguas-residuales/",
+    "path": "/blog/depuracion-aguas-residuales/",
     "status": 200,
     "kind": "post",
     "sourceId": "refresh-como-se-depuran-aguas-residuales",
@@ -139,7 +139,7 @@
     "featuredImage": "/assets/full/b96a4dc9bfe5-shutterstock_1802716426-1020x680.jpg"
   },
   {
-    "path": "/blog/que-es-un-pozo-ciego/",
+    "path": "/blog/pozo-ciego/",
     "status": 200,
     "kind": "post",
     "sourceId": "refresh-que-es-un-pozo-ciego",
@@ -157,7 +157,7 @@
     "featuredImage": "/assets/full/ff4081ff8a56-shutterstock_1302914215-1020x680.jpg"
   },
   {
-    "path": "/blog/tecnologia-y-compromiso-para-una-infraestructura-de-saneamiento-sostenible/",
+    "path": "/blog/tecnologia-saneamiento-sostenible/",
     "status": 200,
     "kind": "post",
     "sourceId": "refresh-tecnologia-saneamiento-sostenible",
@@ -175,7 +175,7 @@
     "featuredImage": "/assets/full/4e44ada9d257-saneamientos-mungia-marzo-dos-768x555.jpg"
   },
   {
-    "path": "/blog/tecnologia-de-vanguardia-para-un-mantenimiento-preciso/",
+    "path": "/blog/inspeccion-robotizada-tuberias/",
     "status": 200,
     "kind": "post",
     "sourceId": "refresh-datos-inspeccion-robotizada",

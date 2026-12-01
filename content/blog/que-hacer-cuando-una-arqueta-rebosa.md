@@ -1,10 +1,10 @@
 ---
 title: "Qué hacer si una arqueta está rebosando en 6 pasos"
 description: "Si una arqueta rebosa, deja de usar agua, aísla la zona y no añadas productos. Aprende a interpretar las señales y a quién avisar."
-slug: "que-hacer-cuando-una-arqueta-rebosa"
+slug: "arqueta-rebosa"
 date: "2026-11-09"
 modified: "2026-11-18"
-canonical: "https://saneamientosmungia.com/blog/que-hacer-cuando-una-arqueta-rebosa/"
+canonical: "https://saneamientosmungia.com/blog/arqueta-rebosa/"
 ---
 
 # Qué hacer si una arqueta está rebosando en 6 pasos

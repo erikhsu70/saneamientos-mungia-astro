@@ -16,7 +16,14 @@ import BlogArticle from '../components/BlogArticle.astro';
 import { legalPages } from '../lib/legal.js';
 
 export function getStaticPaths() {
-  return [...fullData.pages, ...supplementalPages].filter((page) => page.path !== '/').map((page) => ({
+  const redirectedPaths = new Set([
+    '/blog/como-se-depuran-aguas-residuales/',
+    '/blog/tecnologia-de-vanguardia-para-un-mantenimiento-preciso/',
+    '/blog/que-es-un-pozo-ciego/',
+    '/blog/que-hacer-cuando-una-arqueta-rebosa/',
+    '/blog/tecnologia-y-compromiso-para-una-infraestructura-de-saneamiento-sostenible/',
+  ]);
+  return [...fullData.pages, ...supplementalPages].filter((page) => page.path !== '/' && !redirectedPaths.has(page.path)).map((page) => ({
     params: { path: page.path.replace(/^\//, '').replace(/\/$/, '') },
     props: { page },
   }));

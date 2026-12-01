@@ -1,10 +1,10 @@
 ---
 title: "Qué es un pozo ciego y qué debes comprobar si tienes uno"
 description: "Descubre qué es un pozo ciego, cómo funciona, por qué no depura las aguas residuales y qué revisar antes de vaciarlo, anularlo o sustituirlo."
-slug: "que-es-un-pozo-ciego"
+slug: "pozo-ciego"
 date: "2026-09-04"
 modified: "2026-11-18"
-canonical: "https://saneamientosmungia.com/blog/que-es-un-pozo-ciego/"
+canonical: "https://saneamientosmungia.com/blog/pozo-ciego/"
 ---
 
 # Qué es un pozo ciego y qué debes comprobar si tienes uno
