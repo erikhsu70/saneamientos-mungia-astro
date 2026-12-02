@@ -598,5 +598,45 @@
   "/servicios/rehabilitacion-bajantes-sin-obras/sestao/": {
     "date": "2026-12-01",
     "visitTip": "Reúne los avisos del local y de las plantas superiores e identifica quién abre el pie de bajante; añade las derivaciones conocidas y los accesos confirmados para valorar el revestimiento y las descargas que habría que suspender."
+  },
+  "/servicios/rehabilitacion-bajantes/balmaseda/": {
+    "date": "2026-12-02",
+    "visitTip": "Reúne los avisos por planta y los partes anteriores de la columna; si la entrada limita el paso, describe desde dónde se llega al patio o pie de bajante y quién facilita cada acceso."
+  },
+  "/servicios/rehabilitacion-tuberias-camara/getxo/": {
+    "date": "2026-12-02",
+    "visitTip": "Envía la grabación completa con registro de partida y sentido, marcando dónde se detuvo la cámara; sitúa el acceso al patio y las zonas donde se quieren evitar aperturas para relacionar cada propuesta con lo observado."
+  },
+  "/servicios/reparacion-bajantes/ortuella/": {
+    "date": "2026-12-02",
+    "visitTip": "Sitúa en una foto general el acceso al pie de bajante y las tapas conocidas si están junto al aparcamiento; aporta la planta húmeda y las descargas que precedieron al fallo para preparar la revisión de uniones."
+  },
+  "/servicios/reparacion-bajantes/zierbena/": {
+    "date": "2026-12-02",
+    "visitTip": "Confirma quién autoriza la entrada al recinto y por dónde se alcanza la bajante; adjunta las fotos de la primera zona húmeda y de las uniones visibles, indicando qué plantas descargan por ese tramo."
+  },
+  "/servicios/arreglo-bajantes/bilbao/": {
+    "date": "2026-12-02",
+    "visitTip": "Prepara una relación de cuándo crece la mancha y qué baño o cocina se estaba usando; añade quién abre el local y el pie de bajante para organizar la revisión del ramal y de la columna común."
+  },
+  "/servicios/arreglo-bajantes/zierbena/": {
+    "date": "2026-12-02",
+    "visitTip": "Aporta el parte del arreglo anterior y una foto general que sitúe la mancha respecto al tramo visible; coordina la entrada a las zonas restringidas y señala si el síntoma reapareció con lluvia o con descargas."
+  },
+  "/servicios/desatascos-urgentes/zamudio/": {
+    "date": "2026-12-02",
+    "visitTip": "Indica la dirección y puerta exactas del inmueble o nave, con el contacto que abre los registros; añade el primer desagüe que rebosó y si siguen afectados otros usuarios, sin provocar nuevas descargas."
+  },
+  "/servicios/fosas-septicas-limpieza/orozko/": {
+    "date": "2026-12-02",
+    "visitTip": "Describe el recorrido desde un punto firme de parada hasta cada tapa, incluyendo distancia, desnivel y obstáculos; adjunta el último parte de vaciado y distingue el depósito de los registros próximos sin abrirlos."
+  },
+  "/servicios/rehabilitacion-tuberias/laukiz/": {
+    "date": "2026-12-02",
+    "visitTip": "Si el plano de parcela está desactualizado, marca las tapas visibles y las obras que pudieron alterar el recorrido; acompaña el vídeo con su punto de partida e identifica los ramales cuyo uso debe mantenerse."
+  },
+  "/servicios/reparacion-bajantes/galdakao/": {
+    "date": "2026-12-02",
+    "visitTip": "Dibuja por separado dónde aparece la humedad y dónde está el registro conocido; añade la planta y el aparato cuyo uso la precede, junto con los arreglos previos, para orientar la búsqueda de la unión que pierde."
   }
 }
