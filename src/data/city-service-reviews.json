@@ -638,5 +638,45 @@
   "/servicios/reparacion-bajantes/galdakao/": {
     "date": "2026-12-02",
     "visitTip": "Dibuja por separado dónde aparece la humedad y dónde está el registro conocido; añade la planta y el aparato cuyo uso la precede, junto con los arreglos previos, para orientar la búsqueda de la unión que pierde."
+  },
+  "/servicios/reparacion-bajantes/lekeitio/": {
+    "date": "2026-12-04",
+    "visitTip": "Si el fallo es intermitente, reúne las horas y los usos de agua que preceden a la humedad, junto con fotos de la zona visible; describe los escalones o estrechamientos del acceso para preparar la llegada del equipo."
+  },
+  "/servicios/reparar-bajante-pvc/bermeo/": {
+    "date": "2026-12-04",
+    "visitTip": "Adjunta fotos de la unión de PVC, sus abrazaderas y las transiciones visibles; si hay entradas a distintos niveles, señala cuál permite llegar al tramo y dónde se vio la primera gota, sin desmontar piezas."
+  },
+  "/servicios/red-evacuacion-aguas-residuales-pluviales/leioa/": {
+    "date": "2026-12-04",
+    "visitTip": "Reúne el plano anterior a la reforma y la lista de aparatos o sumideros modificados; identifica las arquetas accesibles y quién abre el garaje para comprobar por separado los recorridos de lluvia y aguas usadas."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/galdakao/": {
+    "date": "2026-12-04",
+    "visitTip": "Marca en el croquis la zona donde aparece la pérdida y el acceso al pie de bajante; añade las plantas conectadas y las derivaciones conocidas para valorar el recorrido del equipo y las descargas que habría que detener."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/laukiz/": {
+    "date": "2026-12-04",
+    "visitTip": "Si faltan planos actualizados, aporta fotos previas a las obras y sitúa los accesos visibles al inicio y pie de la vertical; acompáñalas del vídeo disponible y de la relación de ramales activos."
+  },
+  "/servicios/rehabilitacion-bajantes/orozko/": {
+    "date": "2026-12-04",
+    "visitTip": "Describe el camino desde un punto firme de parada hasta el acceso a la bajante; reúne los avisos por planta y las reparaciones anteriores para preparar la valoración de la columna y de su conexión al colector."
+  },
+  "/servicios/rehabilitacion-bajantes/plentzia-mungia/": {
+    "date": "2026-12-04",
+    "visitTip": "Confirma si la finca está en Plentzia o en Mungia y facilita la dirección completa; adjunta el esquema de plantas y derivaciones, los vídeos previos y quién abre las zonas comunes para revisar la columna."
+  },
+  "/servicios/rehabilitacion-tuberias-manga/gorliz/": {
+    "date": "2026-12-04",
+    "visitTip": "Si el problema apareció al reabrir la vivienda, indica cuándo volvió a usarse y qué punto falló; adjunta la grabación y las conexiones activas para estudiar la manga y organizar la interrupción de uso durante el curado."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/urduliz/": {
+    "date": "2026-12-04",
+    "visitTip": "Reúne las fotos anteriores a las obras con referencias de las tapas que quedaron cubiertas; sitúa los registros aún accesibles y el punto de partida del vídeo para relacionar el daño con el pavimento sin abrirlo."
+  },
+  "/servicios/reparacion-bajantes/sestao/": {
+    "date": "2026-12-04",
+    "visitTip": "Relaciona los avisos del local y de las plantas superiores con la hora y el aparato en uso; identifica quién abre el pie de bajante y aporta los partes previos para distinguir el ramal del tramo común."
   }
 }
