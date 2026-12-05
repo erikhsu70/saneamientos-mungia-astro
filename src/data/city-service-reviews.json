@@ -678,5 +678,45 @@
   "/servicios/reparacion-bajantes/sestao/": {
     "date": "2026-12-04",
     "visitTip": "Relaciona los avisos del local y de las plantas superiores con la hora y el aparato en uso; identifica quién abre el pie de bajante y aporta los partes previos para distinguir el ramal del tramo común."
+  },
+  "/servicios/reparacion-tuberias-manga/gorliz/": {
+    "date": "2026-12-05",
+    "visitTip": "Adjunta los informes con diámetro, longitud y extremos del tramo, junto con las derivaciones activas; si la vivienda estuvo cerrada, indica cuándo reapareció el fallo para preparar la valoración del revestimiento y del corte de uso."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/mundaka/": {
+    "date": "2026-12-05",
+    "visitTip": "Confirma quién puede abrir las arquetas de ambos extremos aunque la vivienda esté vacía; envía el vídeo con su registro de partida y las fechas del fallo para situar el daño bajo el pavimento."
+  },
+  "/servicios/robot-fresador-tuberias/barrika/": {
+    "date": "2026-12-05",
+    "visitTip": "Describe el acceso desde el camino al registro, la pendiente y el terreno donde se colocaría el equipo; acompaña el vídeo del obstáculo con su distancia y aclara si el fresado busca recuperar paso o preparar una manga."
+  },
+  "/servicios/red-saneamiento-municipal/gernika-lumo/": {
+    "date": "2026-12-05",
+    "visitTip": "Reúne el plano disponible con la última arqueta privada y la acometida conocida; identifica los registros autorizados y el contacto que abre el recinto, indicando si algún local debe mantener la evacuación."
+  },
+  "/servicios/redes-locales-abastecimiento-saneamiento/laredo/": {
+    "date": "2026-12-05",
+    "visitTip": "Prepara un croquis que separe suministro y saneamiento, con los cruces y conexiones conocidas; confirma cuándo estará accesible la finca y qué usuarios seguirán utilizando cada red durante los trabajos."
+  },
+  "/servicios/rehabilitacion-bajantes/derio/": {
+    "date": "2026-12-05",
+    "visitTip": "Facilita la puerta autorizada del recinto y quién coordina las viviendas conectadas; adjunta los avisos por planta y las grabaciones anteriores para preparar la revisión de la columna y su transición al colector."
+  },
+  "/servicios/rehabilitacion-bajantes/zierbena/": {
+    "date": "2026-12-05",
+    "visitTip": "Confirma quién autoriza el acceso a los registros y qué circulación debe mantenerse; reúne los partes anteriores y sitúa las plantas con síntomas para distinguir un defecto localizado de daños repartidos en la vertical."
+  },
+  "/servicios/rehabilitacion-tuberias/santurtzi/": {
+    "date": "2026-12-05",
+    "visitTip": "Indica el horario libre y las dimensiones de paso por el garaje o zona de carga; acompaña el vídeo con el registro de partida y señala las conexiones cuyo uso no puede interrumpirse al comparar alternativas."
+  },
+  "/servicios/reparacion-bajantes-comunidad/berango/": {
+    "date": "2026-12-05",
+    "visitTip": "Reúne los contactos y horarios de acceso por planta, junto con el croquis de la salida común; si esta atraviesa otra finca, indica quién coordina ese segundo acceso para no dejar la revisión incompleta."
+  },
+  "/servicios/reparar-bajante-pvc/gernika-lumo/": {
+    "date": "2026-12-05",
+    "visitTip": "Envía fotos de la unión de PVC, sus apoyos y cualquier transición visible; indica el portal y quién abre el tramo común, junto con las plantas que descargan sobre la primera zona húmeda."
   }
 }
