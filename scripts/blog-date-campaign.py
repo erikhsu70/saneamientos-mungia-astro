@@ -7,6 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 from urllib.parse import quote
 import json, subprocess, sys
+import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 WORK = Path('/Users/erikhsu/Documents/Codex/2026-11-12/ten/work')
 CAMPAIGN = ROOT/'maintenance/blog-date-campaign.json'
@@ -55,7 +56,16 @@ def prepare():
   n='blog/tecnologia-de-vanguardia-para-un-mantenimiento-preciso/index.html'
   if n not in expected and files[n].read_bytes().replace(b'idDoc=R0216039&amp;numExpediente=3076',b'idDoc=R0216039&numExpediente=3076')==old.read(n):files[n].write_bytes(old.read(n))
   changed={n for n,p in files.items() if p.read_bytes()!=old.read(n)}
-  assert expected<=changed and all(n in expected or n=='blog/index.html' or (n.startswith('blog/page/') and n.endswith('/index.html')) for n in changed),sorted(changed^expected)
+  assert expected<=changed and all(n in expected or n in {'blog/index.html','sitemap.xml'} or (n.startswith('blog/page/') and n.endswith('/index.html')) for n in changed),sorted(changed^expected)
+  if 'sitemap.xml' in changed:
+   def sitemap_dates(data):
+    ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
+    return {u.findtext('s:loc',namespaces=ns):u.findtext('s:lastmod',namespaces=ns) for u in ET.fromstring(data).findall('s:url',ns)}
+   before=sitemap_dates(old.read('sitemap.xml'));after=sitemap_dates(files['sitemap.xml'].read_bytes())
+   assert before.keys()==after.keys(),'Sitemap URL inventory changed'
+   allowed={'https://saneamientosmungia.com/'+n.removesuffix('index.html') for n in changed if n.endswith('index.html')}
+   assert all(before[url]==after[url] or url in allowed for url in after),'Unrelated sitemap dates changed'
+   for p in b['posts']:assert after['https://saneamientosmungia.com'+p['path']]==date,p['path']
   for p in b['posts']:verify_post(files[p['path'].strip('/')+'/index.html'].read_bytes(),p,date)
  out=WORK/f'saneamientos_blog_{date.replace("-","")}_{datetime.now():%H%M%S}.zip'
  with ZipFile(out,'w',compression=ZIP_DEFLATED,compresslevel=3) as z:
