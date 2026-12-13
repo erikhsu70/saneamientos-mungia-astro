@@ -1,0 +1,17 @@
+{
+  "updated_at": "2026-12-13T16:35:04+01:00",
+  "replacements": [
+    {
+      "page": "/blog/partes-fosa-septica/",
+      "retired_assets": [
+        "/assets/full/ea5b8c6c69dd-154578400_s-632x421.jpg",
+        "/assets/full/b04a02c8505c-154578400_s-768x512.jpg"
+      ],
+      "featured_image": "/assets/service-photos/camion-cuba.webp",
+      "body_image": "/assets/service-photos/furgoneta-bilbao.webp",
+      "reason": "Precautionary replacement following a forwarded image-use notice; authenticity not established.",
+      "replacement_source": "Company photography supplied by the user in this conversation.",
+      "legacy_url_policy": "301 to company photo; underlying JPG files also overwritten with existing company photograph."
+    }
+  ]
+}
