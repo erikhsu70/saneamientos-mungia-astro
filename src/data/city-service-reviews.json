@@ -718,5 +718,45 @@
   "/servicios/reparar-bajante-pvc/gernika-lumo/": {
     "date": "2026-12-05",
     "visitTip": "Envía fotos de la unión de PVC, sus apoyos y cualquier transición visible; indica el portal y quién abre el tramo común, junto con las plantas que descargan sobre la primera zona húmeda."
+  },
+  "/servicios/instalacion-fosas-septicas/ortuella/": {
+    "date": "2026-12-14",
+    "visitTip": "Si hay un depósito antiguo en la parcela, prepara un croquis que lo distinga de la instalación propuesta y del punto de conexión conocido. Añade fotografías del recorrido de entrada de maquinaria y señala qué accesos deben quedar disponibles para futuros vaciados."
+  },
+  "/servicios/redes-locales-abastecimiento-saneamiento/sopela/": {
+    "date": "2026-12-14",
+    "visitTip": "Separa en el plano las acometidas de abastecimiento y las de evacuación. Para cada cruce, anota qué instalación reconoces y quién puede facilitar el acceso; identifica también los usuarios que necesitan mantener el suministro mientras se estudia la intervención."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/zierbena/": {
+    "date": "2026-12-14",
+    "visitTip": "Prepara una relación de plantas y ramales conectados a la bajante, indicando quién puede abrir el acceso superior y el pie de la columna. Si dispones de vídeo, conserva la referencia de las derivaciones para valorar cómo alcanzarlas con el equipo."
+  },
+  "/servicios/rehabilitacion-tuberias-manga/urduna-orduna/": {
+    "date": "2026-12-14",
+    "visitTip": "En la grabación disponible, marca los dos extremos del tramo y las entradas laterales que deben seguir funcionando. Antes de la visita, identifica qué aparatos descargan en cada conexión para poder valorar la preparación del revestimiento y la interrupción de uso."
+  },
+  "/servicios/rehabilitacion-tuberias-sin-zanja/sondika/": {
+    "date": "2026-12-14",
+    "visitTip": "Relaciona las arquetas de inicio y final con fotografías tomadas desde referencias reconocibles. Anota las conexiones activas entre ambas y qué actividad debe mantenerse en el recinto; así podrá valorarse el tramo completo y no solo el defecto más visible."
+  },
+  "/servicios/reparacion-bajantes-sin-obra/bermeo/": {
+    "date": "2026-12-14",
+    "visitTip": "Guarda fotografías de la humedad con la planta y la fecha, y anota qué usos coinciden con su aparición. Identifica por separado el acceso al registro y al pie de bajante para que la valoración no dependa únicamente de dónde se ve la mancha."
+  },
+  "/servicios/arreglo-bajantes/lekeitio/": {
+    "date": "2026-12-14",
+    "visitTip": "Si ya hubo un arreglo, reúne la fecha, las fotografías y la ubicación de la pieza sustituida. Señala si la nueva mancha está en el mismo punto y quién puede abrir el pie de bajante; añade cualquier limitación de paso para los equipos."
+  },
+  "/servicios/arreglo-bajantes/lezama/": {
+    "date": "2026-12-14",
+    "visitTip": "En las fotografías de la zona afectada, distingue las uniones que ya se repararon de las que siguen sin revisar. Si una reforma cambió el desagüe, prepara un croquis con el recorrido anterior y el actual y localiza los accesos que permanecen visibles."
+  },
+  "/servicios/fosas-septicas-limpieza/barrika/": {
+    "date": "2026-12-14",
+    "visitTip": "Anota la fecha del último vaciado y si el problema reaparece con la vivienda sin uso o después de la lluvia. Acompaña esa información con el recorrido desde el estacionamiento de la cuba hasta las tapas, sin abrirlas ni entrar en el depósito."
+  },
+  "/servicios/instalacion-fosas-septicas/portugalete/": {
+    "date": "2026-12-14",
+    "visitTip": "Prepara un croquis que sitúe la salida de la vivienda, el depósito existente si lo hay y el punto de conexión conocido. Distingue el acceso a la instalación común del acceso al local o portal, indicando quién puede facilitar cada entrada."
   }
 }
