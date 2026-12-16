@@ -758,5 +758,45 @@
   "/servicios/instalacion-fosas-septicas/portugalete/": {
     "date": "2026-12-14",
     "visitTip": "Prepara un croquis que sitúe la salida de la vivienda, el depósito existente si lo hay y el punto de conexión conocido. Distingue el acceso a la instalación común del acceso al local o portal, indicando quién puede facilitar cada entrada."
+  },
+  "/servicios/red-saneamiento-municipal/larrabetzu/": {
+    "date": "2026-12-16",
+    "visitTip": "En el croquis del aviso, diferencia la última arqueta privada del punto donde aparece el retorno y anota si otras fincas observan el mismo problema. Adjunta los avisos previos y el contacto que coordina los registros para acotar el tramo que se revisará."
+  },
+  "/servicios/rehabilitacion-tuberias-sin-zanja/plentzia-mungia/": {
+    "date": "2026-12-16",
+    "visitTip": "Facilita la dirección completa y aclara si la instalación está en Plentzia o en Mungia. Identifica en el vídeo las arquetas que delimitan el tramo y las derivaciones entre ambas, de modo que la valoración corresponda a una conducción concreta."
+  },
+  "/servicios/reparacion-bajantes/bermeo/": {
+    "date": "2026-12-16",
+    "visitTip": "Señala en las fotografías la primera zona donde se aprecia agua y la planta desde la que se observa. Si existen entradas al edificio a distintos niveles, indica cuál permite llegar al registro y quién puede facilitar el acceso a la bajante."
+  },
+  "/servicios/reparacion-bajantes/sondika/": {
+    "date": "2026-12-16",
+    "visitTip": "Prepara una relación de los aparatos y plantas que descargan en el tramo afectado. Si la intervención coincide con actividad en un recinto compartido, identifica los accesos disponibles y qué usos deben coordinarse antes de comprobar la fuga o abrir acabados."
+  },
+  "/servicios/reparacion-tuberias-manga/lezama/": {
+    "date": "2026-12-16",
+    "visitTip": "Si una reforma cambió la posición de un desagüe, distingue en el croquis las conexiones anteriores de las que siguen activas. Añade el informe o vídeo disponible con referencias de inicio y final para valorar hasta dónde debería llegar el revestimiento."
+  },
+  "/servicios/reparacion-tuberias-manga/mundaka/": {
+    "date": "2026-12-16",
+    "visitTip": "Para una vivienda de uso esporádico, anota si el fallo aparece al volver a utilizarla o tras varias descargas. Reúne la grabación del tramo y acuerda quién puede abrir los registros aunque no haya ocupantes, para comprobar accesos y conexiones."
+  },
+  "/servicios/reparar-bajante-pvc/santurtzi/": {
+    "date": "2026-12-16",
+    "visitTip": "Fotografía la unión de PVC y sus abrazaderas desde un punto accesible, sin desmontar piezas. Si conecta con otro material, señala esa transición y las plantas que descargan por ella; añade las limitaciones de altura o anchura del paso hasta el registro."
+  },
+  "/servicios/arreglo-bajantes/orozko/": {
+    "date": "2026-12-16",
+    "visitTip": "Conserva una referencia de la pieza que se arregló anteriormente y sitúala respecto a la mancha actual. Si la instalación queda lejos de la entrada, añade un croquis del recorrido hasta el acceso a la bajante y señala dónde puede detenerse el vehículo."
+  },
+  "/servicios/fosas-septicas-limpieza/lekeitio/": {
+    "date": "2026-12-16",
+    "visitTip": "Reúne el justificante del último vaciado, si lo conservas, y un croquis del recorrido desde la cuba hasta el depósito. Marca escalones, pasos estrechos y desniveles conocidos, y anota cuándo aparece el rebose sin abrir las tapas para obtener esa información."
+  },
+  "/servicios/redes-locales-abastecimiento-saneamiento/sondika/": {
+    "date": "2026-12-16",
+    "visitTip": "En el plano de la obra, identifica por separado los puntos de conexión del suministro y los de evacuación. Relaciona cada zona que debe seguir operativa con su responsable de acceso, para coordinar cortes, comprobaciones y conexiones antes de cerrar los tramos."
   }
 }
