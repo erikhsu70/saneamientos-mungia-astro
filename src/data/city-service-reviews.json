@@ -798,5 +798,45 @@
   "/servicios/redes-locales-abastecimiento-saneamiento/sondika/": {
     "date": "2026-12-16",
     "visitTip": "En el plano de la obra, identifica por separado los puntos de conexión del suministro y los de evacuación. Relaciona cada zona que debe seguir operativa con su responsable de acceso, para coordinar cortes, comprobaciones y conexiones antes de cerrar los tramos."
+  },
+  "/servicios/rehabilitacion-tuberias/orozko/": {
+    "date": "2026-12-17",
+    "visitTip": "Adjunta el vídeo o informe del último fallo e identifica los registros entre los que se grabó. Si hubo obras en la parcela, señala qué recorrido o acceso pudo cambiar y qué ramales necesitan seguir utilizándose durante la valoración de alternativas."
+  },
+  "/servicios/rehabilitacion-tuberias/ortuella/": {
+    "date": "2026-12-17",
+    "visitTip": "Sitúa en un croquis los extremos del tramo y las tapas disponibles bajo el vial o aparcamiento, si los hay. Añade qué entradas deben seguir libres y las imágenes del defecto para distinguir una intervención localizada de la recuperación del tramo completo."
+  },
+  "/servicios/canalizacion-arquetas/vitoria/": {
+    "date": "2026-12-17",
+    "visitTip": "Si sospechas que una arqueta quedó cubierta, reúne fotografías anteriores a la pavimentación y marca las tapas vecinas que siguen visibles. Indica el uso de esa superficie y el punto de entrada de servicio para preparar su localización y la posible reposición."
+  },
+  "/servicios/desatascos-urgentes/sestao/": {
+    "date": "2026-12-17",
+    "visitTip": "Antes de la visita, anota el primer aparato que rebosó y si otras viviendas tienen retorno. Informa de cualquier producto químico utilizado y facilita el contacto de quien puede abrir los registros comunes, manteniendo sin uso la instalación afectada."
+  },
+  "/servicios/red-evacuacion-aguas-residuales-pluviales/derio/": {
+    "date": "2026-12-17",
+    "visitTip": "Prepara dos recorridos en el croquis: uno para los aparatos de aguas residuales y otro para las entradas de lluvia. Señala los cambios de la última reforma y relaciona cada retorno con tiempo seco o lluvia para orientar la comprobación de conexiones."
+  },
+  "/servicios/rehabilitacion-bajantes/laukiz/": {
+    "date": "2026-12-17",
+    "visitTip": "Ordena por plantas los avisos y las reparaciones anteriores de la misma columna. Añade la ubicación de las derivaciones y del encuentro con el colector, indicando quién puede abrir cada acceso para valorar la bajante completa y sus límites de intervención."
+  },
+  "/servicios/rehabilitacion-tuberias-sin-zanja/sestao/": {
+    "date": "2026-12-17",
+    "visitTip": "Si el retorno se observa en un local, relaciona los avisos con las plantas que descargan por la conducción. Localiza las arquetas de ambos extremos y quién puede abrirlas, y señala las conexiones que deben mantenerse en servicio al estudiar el revestimiento."
+  },
+  "/servicios/reparacion-bajantes/gorliz/": {
+    "date": "2026-12-17",
+    "visitTip": "Para una vivienda que estuvo cerrada, anota cuándo se retomó el uso y qué descarga precedió a la primera humedad. Fotografía el punto visible sin desmontar acabados e identifica quién puede abrir el registro o el pie de bajante durante la revisión."
+  },
+  "/servicios/reparacion-tuberias-manga/gernika-lumo/": {
+    "date": "2026-12-17",
+    "visitTip": "En el informe o vídeo disponible, identifica el inicio y final del tramo y cada derivación activa. Si un local debe seguir funcionando, señala qué descargas utiliza y facilita el contacto de acceso para valorar la preparación y el curado de la manga."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/portugalete/": {
+    "date": "2026-12-17",
+    "visitTip": "Distingue en el croquis el punto donde aparece la humedad del registro desde el que se alcanza la conducción común. Añade la grabación de ambos extremos, si existe, y señala las entradas o pasos que deben mantenerse disponibles durante la intervención."
   }
 }
