@@ -1,0 +1,842 @@
+{
+  "/servicios/arreglo-bajantes/santurtzi/": {
+    "date": "2026-11-13",
+    "visitTip": "Si la mancha aparece en el techo de una vivienda, anota la hora en que reaparece y qué aparatos se habían usado en el piso de arriba. Facilita al administrador los datos de los dos pisos para que pueda coordinar la revisión."
+  },
+  "/servicios/canalizacion-arquetas/bizkaia/": {
+    "date": "2026-11-13",
+    "visitTip": "Si vas a renovar el pavimento, marca en una foto el último punto donde se vio la tapa y señala desde dónde se puede acceder al ramal. Acuerda qué registros quedarán accesibles cuando termine la obra."
+  },
+  "/servicios/desatascos-urgentes/laredo/": {
+    "date": "2026-11-13",
+    "visitTip": "Si el problema aparece al abrir la vivienda tras varias semanas cerrada, indica si el primer síntoma fue olor, desagüe lento o retorno de agua. Cuenta si afecta a un único aparato o también a otros desagües del edificio."
+  },
+  "/servicios/desatascos-urgentes/lekeitio/": {
+    "date": "2026-11-15",
+    "visitTip": "Si el atasco se repite después de un desatasco reciente, indica cuánto tardó en volver y desde qué punto se trabajó, si te lo indicaron en el parte."
+  },
+  "/servicios/desatascos-urgentes/vitoria/": {
+    "date": "2026-11-14",
+    "visitTip": "Si el agua ha alcanzado un enchufe, un cuadro eléctrico o el ascensor, avísalo al llamar y evita entrar en la zona. Indica por dónde puede acceder el equipo sin atravesar el área inundada."
+  },
+  "/servicios/fosas-septicas-limpieza/gernika-lumo/": {
+    "date": "2026-11-14",
+    "visitTip": "Si el recinto tiene una barrera o un portón que solo se abre con mando, indica quién puede abrirlo el día de la visita. Envía una foto de la entrada desde la calle para mostrar el giro que tendría que hacer la cuba."
+  },
+  "/servicios/fosas-septicas-limpieza/laredo/": {
+    "date": "2026-11-13",
+    "visitTip": "En una vivienda de uso estacional, indica cuándo volvió a ocuparse y en qué fecha se hizo el último vaciado. Una foto del acceso desde la calle, tomada con las tapas cerradas, ayuda a valorar la maniobra de la cuba."
+  },
+  "/servicios/fosas-septicas-limpieza/vitoria/": {
+    "date": "2026-11-14",
+    "visitTip": "Si la entrada a la finca se confunde con la de una parcela vecina, envía un pin del portón por el que debe entrar la cuba y una foto desde la carretera. Hazlo desde el exterior, con las tapas de la fosa cerradas."
+  },
+  "/servicios/inspeccion-tuberias-camara-robotizada/bilbao/": {
+    "date": "2026-11-15",
+    "visitTip": "Si buscas localizar un ramal que se añadió al reformar un local, señala en el plano dónde salen sus desagües y qué registros del garaje o del portal se pueden abrir."
+  },
+  "/servicios/inspeccion-tuberias-camara-robotizada/getxo/": {
+    "date": "2026-11-15",
+    "visitTip": "Si el objetivo es localizar un defecto para abrir el pavimento, indica una referencia fija que aparezca tanto en el croquis como en las fotos del lugar, como una esquina o un pilar."
+  },
+  "/servicios/inspeccion-tuberias/barakaldo/": {
+    "date": "2026-11-14",
+    "visitTip": "Si el retorno aparece en un garaje con varias rejillas, numéralas en un croquis y marca cuál se llenó primero. Indica si el episodio coincidió con lluvia o con descargas del edificio."
+  },
+  "/servicios/inspeccion-tuberias/getxo/": {
+    "date": "2026-11-14",
+    "visitTip": "Si el olor aparece al poner en marcha un aparato concreto, anota cuál es y señala qué rejilla o registro está más cerca. Esa referencia permite acordar qué recorrido inspeccionar primero."
+  },
+  "/servicios/instalacion-fosas-septicas/bizkaia/": {
+    "date": "2026-11-13",
+    "visitTip": "En una reforma, distingue cuántas personas usan hoy la vivienda y cuántas la ocuparán tras la obra. Si dispones del plano, señala dónde salen los desagües y por dónde podría acceder el equipo para el mantenimiento."
+  },
+  "/servicios/prueba-estanqueidad-alcantarillado/mundaka/": {
+    "date": "2026-11-15",
+    "visitTip": "Si el ensayo se hará antes de cubrir la conducción, señala en el plano qué parte quedará enterrada e indica cuándo está previsto taparla para coordinar la comprobación."
+  },
+  "/servicios/prueba-hermeticidad-drenaje-sanitario/bizkaia/": {
+    "date": "2026-11-15",
+    "visitTip": "Si la humedad apareció tras recolocar un aparato sanitario, señala qué unión quedó oculta y reúne las fotos tomadas antes de cerrar el revestimiento."
+  },
+  "/servicios/red-evacuacion-aguas-pluviales/getxo/": {
+    "date": "2026-11-15",
+    "visitTip": "Si el agua entra por una rampa, marca en una foto de dónde viene y dónde se acumula. Indica si el sumidero recibe también agua de la cubierta o del patio."
+  },
+  "/servicios/red-saneamiento-edificio/santurtzi/": {
+    "date": "2026-11-15",
+    "visitTip": "Si tras una reforma aparecieron olores en varias plantas, prepara un listado de las viviendas afectadas e indica qué baños o cocinas se modificaron y cuáles siguen igual."
+  },
+  "/servicios/red-saneamiento-municipal/barakaldo/": {
+    "date": "2026-11-13",
+    "visitTip": "Si varios portales comparten salida, identifica cuáles tienen retorno y si el agua sube por los sótanos o por registros a pie de calle. Indica si empezó con lluvia o durante un día seco."
+  },
+  "/servicios/red-saneamiento-municipal/getxo/": {
+    "date": "2026-11-13",
+    "visitTip": "Si el agua sale por una tapa en la calle, indica el portal más próximo y si también rebosa la última arqueta de la finca. Si puedes documentarlo desde un lugar seguro, una foto de ambos puntos ayuda a orientar el aviso."
+  },
+  "/servicios/red-saneamiento-municipal/urduliz/": {
+    "date": "2026-11-15",
+    "visitTip": "Si el problema aparece entre dos registros de la calle, aporta el número del portal o un punto de referencia para cada uno. Toma las fotos desde un lugar seguro y deja las tapas cerradas."
+  },
+  "/servicios/red-saneamiento-vivienda-familiar/bilbao/": {
+    "date": "2026-11-13",
+    "visitTip": "Si la reforma añade un baño en un semisótano, marca en el plano la altura de sus desagües y la de la arqueta de salida, si las conoces. Esas cotas ayudan a valorar cómo evacuar el agua y dónde dejar el acceso de mantenimiento."
+  },
+  "/servicios/redes-locales-abastecimiento-saneamiento/santurtzi/": {
+    "date": "2026-11-14",
+    "visitTip": "Si el plano y las tapas visibles no coinciden, numera las fotos de cada tapa y marca su posición en un croquis. Distingue las conducciones que se han podido localizar de las que solo constan en el plano."
+  },
+  "/servicios/rehabilitacion-bajantes/vitoria/": {
+    "date": "2026-11-14",
+    "visitTip": "Si una parte de la bajante quedó oculta al reformar un baño, identifica la vivienda y señala en una foto dónde quedó el registro. Si conservas imágenes previas al cierre, adjúntalas para ubicar las derivaciones."
+  },
+  "/servicios/rehabilitacion-tuberias-sin-zanja/vitoria/": {
+    "date": "2026-11-15",
+    "visitTip": "Si hay una reparación anterior en el mismo conducto, envía el parte y señala el tramo revestido en el plano. Indica dónde empieza con respecto a la arqueta de acceso."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/bilbao/": {
+    "date": "2026-11-13",
+    "visitTip": "En un garaje comunitario, señala qué plazas o carriles hay sobre el tramo dañado y dónde se encuentran los registros. Si el acceso se comparte con un local, indica los horarios en que se puede abrir cada zona."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/getxo/": {
+    "date": "2026-11-14",
+    "visitTip": "Si hay un ramal de garaje o de otro portal que se une cerca de la avería, señálalo en el croquis aunque desconozcas la distancia exacta. Así se puede prever cómo localizar esa conexión y mantenerla operativa."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/vitoria/": {
+    "date": "2026-11-13",
+    "visitTip": "Si ya tienes un vídeo de la tubería, envía el tramo completo con su contador de distancia y señala desde qué arqueta se grabó. Así se puede ubicar la avería respecto a la entrada de vehículos o al pavimento que interesa conservar."
+  },
+  "/servicios/saneamiento-alcantarillado/getxo/": {
+    "date": "2026-11-14",
+    "visitTip": "Si el rebose en el patio desaparece antes de la visita, marca en una foto hasta dónde llegó el agua y señala la tapa o rejilla por la que salió. Eso permite localizar el primer punto afectado aunque ya esté seco."
+  },
+  "/servicios/saneamiento-alcantarillado/urduliz/": {
+    "date": "2026-11-15",
+    "visitTip": "Si se limpiaron varios pozos durante una incidencia anterior, recupera el parte con el orden de intervención y marca en cuál volvió a observarse el problema primero."
+  },
+  "/servicios/tipos-redes-saneamiento/bilbao/": {
+    "date": "2026-11-14",
+    "visitTip": "Si la reforma incorpora un sumidero en la rampa del garaje, márcalo aparte de los desagües de baños y cocinas. En el croquis distingue las conexiones que has visto de las que solo figuran en el plano."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/barakaldo/": {
+    "date": "2026-11-18",
+    "visitTip": "Prepara una relación por planta de los baños y cocinas conectados a la vertical, junto con el contacto de quien abre cada acceso; así se podrá organizar la interrupción de descargas y revisar las derivaciones."
+  },
+  "/servicios/fosas-septicas-limpieza/bilbao/": {
+    "date": "2026-11-18",
+    "visitTip": "Si conservas el parte del último vaciado, envíalo junto con un croquis del recorrido desde el estacionamiento hasta las tapas; distingue la fosa de las arquetas cercanas sin levantar las tapas."
+  },
+  "/servicios/desatascos-urgentes/galdakao/": {
+    "date": "2026-11-18",
+    "visitTip": "Anota qué desagüe rebosó primero y si ocurrió al usar agua en otra vivienda o local; identifica en un croquis el registro conocido y facilita el contacto de quien puede abrirlo."
+  },
+  "/servicios/red-saneamiento-municipal/bilbao/": {
+    "date": "2026-11-18",
+    "visitTip": "Reúne el plano disponible de la última arqueta privada y de la salida hacia la calle; indica dónde y a qué hora apareció el retorno, y si otras fincas comunicaron el mismo problema."
+  },
+  "/servicios/fosas-septicas-limpieza/bizkaia/": {
+    "date": "2026-11-18",
+    "visitTip": "Envía una foto del acceso tomada desde una zona segura y señala el punto de estacionamiento, el desnivel y el recorrido hasta cada tapa; si desconoces la capacidad, aporta el modelo o el parte de vaciado disponible."
+  },
+  "/servicios/rehabilitacion-tuberias-sin-zanja/bizkaia/": {
+    "date": "2026-11-18",
+    "visitTip": "Marca en el plano los dos registros que delimitan el tramo y las conexiones que deben seguir evacuando; acompáñalo del vídeo previo para valorar cómo mantener el servicio durante la intervención."
+  },
+  "/servicios/robot-fresador-tuberias/bizkaia/": {
+    "date": "2026-11-18",
+    "visitTip": "Si tienes una grabación del obstáculo, envía el fragmento con su distancia desde el registro e indica si se busca recuperar el paso o preparar una manga; esa diferencia ayuda a definir qué revisar después del fresado."
+  },
+  "/servicios/desatascos-urgentes/gernika-lumo/": {
+    "date": "2026-11-18",
+    "visitTip": "Prepara la secuencia de síntomas y el nombre de cualquier producto vertido, con su envase o una fotografía si está disponible; indica también qué puerta o cuarto cerrado permite llegar al registro."
+  },
+  "/servicios/desatascos-urgentes/getxo/": {
+    "date": "2026-11-18",
+    "visitTip": "Explica si el agua entra desde el patio o sube por una rejilla y si coincide con la lluvia o con descargas de otros pisos; facilita quién abre el acceso al registro común."
+  },
+  "/servicios/fosas-septicas-limpieza/galdakao/": {
+    "date": "2026-11-18",
+    "visitTip": "En el croquis de acceso, separa la posición del depósito del punto donde rebosa el agua; añade el último vaciado conocido para que se pueda valorar si revisar la entrada, la salida o el propio depósito."
+  },
+  "/servicios/arreglo-bajantes/bizkaia/": {
+    "date": "2026-11-19",
+    "visitTip": "Prepara una cronología de la humedad con la planta y el uso de agua que la precede; adjunta una foto general y otra del tramo visible, indicando qué unión se reparó antes si lo sabes."
+  },
+  "/servicios/instalacion-fosas-septicas/bilbao/": {
+    "date": "2026-11-19",
+    "visitTip": "Envía el plano disponible con la salida de la vivienda, el depósito antiguo y el punto de conexión conocido; señala qué elementos seguirán en uso para valorar la instalación sin confundirla con un simple vaciado."
+  },
+  "/servicios/fosas-septicas-limpieza/barakaldo/": {
+    "date": "2026-11-19",
+    "visitTip": "Si la manguera debe cruzar un paso compartido, señala ese recorrido en una foto y facilita el contacto de quien coordina a los usuarios; indica qué viviendas o locales descargan al depósito."
+  },
+  "/servicios/desatascos-urgentes/portugalete/": {
+    "date": "2026-11-19",
+    "visitTip": "Distingue en el aviso quién abre el local afectado y quién abre el registro de la línea común; anota si el retorno aparece cuando se usa agua en las plantas superiores, sin provocar nuevas descargas para comprobarlo."
+  },
+  "/servicios/inspeccion-tuberias-camara-robotizada/bizkaia/": {
+    "date": "2026-11-19",
+    "visitTip": "Identifica en el croquis el registro de entrada y el acceso del extremo opuesto; envía el vídeo anterior, si existe, indicando desde dónde se grabó y si el agua ocultaba el fondo del conducto."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/bizkaia/": {
+    "date": "2026-11-19",
+    "visitTip": "Señala las arquetas a ambos lados del daño y los pasos de vehículos o salidas que deben permanecer disponibles; adjunta la grabación con su punto de partida para situar el defecto bajo el pavimento."
+  },
+  "/servicios/reparacion-bajantes/bilbao/": {
+    "date": "2026-11-19",
+    "visitTip": "Reúne los contactos de las viviendas que descargan sobre la zona húmeda y las fotografías de reparaciones previas; indica qué aparato se estaba usando cuando apareció la fuga para organizar las comprobaciones por ramales."
+  },
+  "/servicios/rehabilitacion-tuberias/bizkaia/": {
+    "date": "2026-11-19",
+    "visitTip": "Prepara una lista de incidencias con fecha y tramo afectado, acompañada del plano y los vídeos disponibles; marca los ramales cuyo uso no puede interrumpirse para comparar el alcance de las alternativas."
+  },
+  "/servicios/desatascos-urgentes/leioa/": {
+    "date": "2026-11-19",
+    "visitTip": "Si el retorno afecta al garaje, indica si conoces la existencia de una bomba y cuándo se observó el fallo; aporta altura de paso y contacto para las llaves, sin entrar en zonas inundadas ni manipular el equipo."
+  },
+  "/servicios/instalacion-fosas-septicas/balmaseda/": {
+    "date": "2026-11-19",
+    "visitTip": "En el croquis de la parcela, reserva referencias para la entrada de maquinaria y el futuro acceso de mantenimiento; adjunta las cotas conocidas y aclara si la propuesta incluye conservar, retirar o anular un depósito antiguo."
+  },
+  "/servicios/reparacion-bajantes/getxo/": {
+    "date": "2026-11-20",
+    "visitTip": "Indica qué vivienda permite acceder al patio o al registro y qué uso de agua precedió a la mancha; adjunta una foto general del recorrido visible y señala las uniones reparadas anteriormente."
+  },
+  "/servicios/saneamiento-alcantarillado/bizkaia/": {
+    "date": "2026-11-20",
+    "visitTip": "Reúne las referencias de los registros donde se observó retorno y las fechas de los avisos; distingue lo visto desde fuera de los datos del plano, sin abrir tapas de la vía pública."
+  },
+  "/servicios/desatascos-urgentes/derio/": {
+    "date": "2026-11-20",
+    "visitTip": "Si el acceso está controlado, facilita el nombre o referencia de la puerta y el contacto que autoriza la entrada; añade qué desagüe rebosó primero y si hay otros usuarios afectados."
+  },
+  "/servicios/desatascos-urgentes/muskiz/": {
+    "date": "2026-11-20",
+    "visitTip": "Marca en un croquis la entrada desde la calle y el punto del rebose cuando estén en lados distintos del inmueble; indica si sigue entrando agua aunque se haya dejado de usar la instalación."
+  },
+  "/servicios/reparacion-bajantes-comunidad/galdakao/": {
+    "date": "2026-11-20",
+    "visitTip": "Prepara una tabla por planta con síntoma, hora observada y persona que puede abrir; señala los pisos sin acceso confirmado para que se distinga lo comprobable en la visita de lo pendiente."
+  },
+  "/servicios/redes-locales-abastecimiento-saneamiento/berango/": {
+    "date": "2026-11-20",
+    "visitTip": "Envía un croquis que diferencie abastecimiento y evacuación, con los cruces conocidos y las conexiones que deben mantenerse; identifica quién coordina el acceso si el recorrido alcanza otra finca."
+  },
+  "/servicios/robot-fresador-tuberias/barakaldo/": {
+    "date": "2026-11-20",
+    "visitTip": "Acompaña el vídeo del obstáculo con la referencia del registro y el portal al que pertenece; indica si se busca retirar una incrustación o preparar un revestimiento para planificar la retirada de restos."
+  },
+  "/servicios/rehabilitacion-tuberias-sin-zanja/barakaldo/": {
+    "date": "2026-11-20",
+    "visitTip": "Señala qué portales descargan al tramo entre arquetas y quién facilita cada extremo; adjunta las imágenes de daños y las derivaciones conocidas para organizar la revisión sin dejar ramales sin identificar."
+  },
+  "/servicios/fosas-septicas-limpieza/sopela/": {
+    "date": "2026-11-20",
+    "visitTip": "Anota si el nivel o el rebose cambió con la lluvia y aporta el último parte de vaciado disponible; sitúa por separado las tapas de la fosa y los registros del patio sin manipularlos."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/santurtzi/": {
+    "date": "2026-11-20",
+    "visitTip": "Describe el paso hasta las arquetas con anchura, altura y horario disponible si atraviesa un garaje o zona de carga; adjunta el vídeo con su registro de partida para relacionar el daño con el pavimento."
+  },
+  "/servicios/fosas-septicas-limpieza/berango/": {
+    "date": "2026-11-21",
+    "visitTip": "Si el recorrido de salida atraviesa otro terreno, señálalo en el croquis disponible e indica quién facilita ese segundo acceso; acompáñalo del último parte de vaciado para separar el depósito de una posible incidencia en la salida."
+  },
+  "/servicios/saneamiento-alcantarillado/vitoria/": {
+    "date": "2026-11-21",
+    "visitTip": "Facilita la dirección completa y la entrada de servicio si el tramo está en una nave; reúne los avisos con fecha y lluvia observada, distinguiendo los registros privados de los situados en la vía pública."
+  },
+  "/servicios/reparacion-bajantes/barakaldo/": {
+    "date": "2026-11-21",
+    "visitTip": "Identifica el portal al que corresponde cada aviso de humedad y quién abre el garaje o pie de bajante compartido; adjunta las fotografías de uniones accesibles y la referencia de arreglos anteriores."
+  },
+  "/servicios/fosas-septicas-limpieza/getxo/": {
+    "date": "2026-11-21",
+    "visitTip": "Describe el recorrido desde el estacionamiento hasta las tapas cuando pase por un patio interior; confirma quién abre cada puerta y aporta el último vaciado conocido sin levantar las tapas para obtener más datos."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/barakaldo/": {
+    "date": "2026-11-21",
+    "visitTip": "Relaciona el vídeo del daño con las arquetas de ambos extremos y el portal desde el que se accede a cada una; señala los pasos compartidos que deben mantenerse disponibles durante la visita."
+  },
+  "/servicios/reparacion-bajantes-sin-obra/getxo/": {
+    "date": "2026-11-21",
+    "visitTip": "Prepara un croquis del registro disponible y de los ramales próximos a la pérdida; indica las viviendas conectadas y quién puede facilitar acceso para valorar si el equipo alcanza el punto sin abrir acabados."
+  },
+  "/servicios/red-evacuacion-aguas-residuales-pluviales/bizkaia/": {
+    "date": "2026-11-21",
+    "visitTip": "Reúne el plano previo y los cambios de baños, cocinas o sumideros realizados en la reforma; marca qué síntoma aparece en seco y cuál con lluvia para planificar la comprobación de cada recorrido por separado."
+  },
+  "/servicios/reparacion-bajantes-comunidad/bilbao/": {
+    "date": "2026-11-21",
+    "visitTip": "Solicita a la administración una relación de viviendas y locales con aviso, horario de acceso y contacto; identifica los pisos sin disponibilidad confirmada para organizar las pruebas y registrar lo que quede pendiente."
+  },
+  "/servicios/desatascos-urgentes/bermeo/": {
+    "date": "2026-11-21",
+    "visitTip": "Si hay entradas a distintos niveles, señala cuál llega al registro y en cuál apareció primero el agua; añade si otros aparatos o viviendas presentan retorno y si se utilizó algún producto químico."
+  },
+  "/servicios/fosas-septicas-limpieza/bermeo/": {
+    "date": "2026-11-21",
+    "visitTip": "En el croquis de acceso, distingue la cota del estacionamiento y la posición de las tapas si están a niveles diferentes; aporta la distancia aproximada y el parte anterior para preparar el recorrido de la manguera."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/bilbao/": {
+    "date": "2026-11-22",
+    "visitTip": "Reúne los accesos conocidos al inicio y al pie de la vertical y una lista de ramales por planta; identifica quién coordina a los ocupantes para acordar después qué descargas se interrumpen."
+  },
+  "/servicios/rehabilitacion-redes-saneamiento/bizkaia/": {
+    "date": "2026-11-22",
+    "visitTip": "En el mapa de la red, relaciona cada aviso con un tramo entre registros y anota de qué inspección procede; marca los puntos sin revisar para preparar una visita que distinga daños confirmados de zonas pendientes."
+  },
+  "/servicios/canalizacion-arquetas/bilbao/": {
+    "date": "2026-11-22",
+    "visitTip": "Si la tapa quedó oculta tras una reforma, aporta una foto anterior o un croquis con referencias fijas y el acabado actual; indica qué uso tiene la superficie sin levantar pavimento para localizarla por tu cuenta."
+  },
+  "/servicios/desatascos-urgentes/santurtzi/": {
+    "date": "2026-11-22",
+    "visitTip": "Facilita el acceso al registro con anchura, altura de paso y contacto para abrir el garaje o zona de carga; explica qué aparato rebosó primero y si continúa entrando agua aunque se haya detenido el uso."
+  },
+  "/servicios/arreglo-bajantes/getxo/": {
+    "date": "2026-11-22",
+    "visitTip": "Adjunta fotografías de la mancha y de las uniones visibles con la planta y el momento en que aparecieron; sitúa el acceso al patio o pie de bajante y señala qué pieza se cambió en una reparación previa."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/muskiz/": {
+    "date": "2026-11-22",
+    "visitTip": "Separa en el croquis la entrada desde la calle y las arquetas que delimitan el tramo; adjunta el vídeo con su punto de partida e indica qué paso o pavimento debe conservarse durante la intervención."
+  },
+  "/servicios/rehabilitacion-tuberias-sin-zanja/mundaka/": {
+    "date": "2026-11-22",
+    "visitTip": "Si la vivienda se usa de forma esporádica, aporta las fechas de los últimos fallos y el contacto de quien puede abrir ambos registros; identifica las conexiones que seguirán recibiendo agua mientras esté vacía."
+  },
+  "/servicios/reparacion-bajantes-sin-obra/galdakao/": {
+    "date": "2026-11-22",
+    "visitTip": "Marca por separado la posición de la humedad y el registro por el que se accede a la bajante; añade las derivaciones próximas y el vídeo disponible para valorar hasta dónde puede trabajar el equipo."
+  },
+  "/servicios/rehabilitacion-bajantes/berango/": {
+    "date": "2026-11-22",
+    "visitTip": "Ordena por planta las incidencias y reparaciones de la columna e identifica su conexión al colector; si el acceso a esa salida requiere pasar por otra finca, facilita quién puede coordinarlo."
+  },
+  "/servicios/reparacion-bajantes/leioa/": {
+    "date": "2026-11-22",
+    "visitTip": "Indica qué viviendas descargan sobre la zona húmeda y quién abre el cuarto o garaje desde el que se ve el tramo; aporta las fotos previas y los horarios disponibles para organizar las comprobaciones."
+  },
+  "/servicios/desatascos-urgentes/lezama/": {
+    "date": "2026-11-23",
+    "visitTip": "Si hubo una reforma, aporta las fotos disponibles de las conexiones y tapas antes de cubrirlas; indica qué aparato falló primero y quién facilita el acceso al registro conocido, sin descubrirlo por tu cuenta."
+  },
+  "/servicios/prueba-estanqueidad-alcantarillado/bilbao/": {
+    "date": "2026-11-23",
+    "visitTip": "Envía el plano con los extremos y derivaciones del tramo y la documentación del ensayo prevista en el proyecto; aclara si la red sigue en uso y quién coordina el acceso para valorar cómo aislarla."
+  },
+  "/servicios/reparacion-bajantes-sin-obra/santurtzi/": {
+    "date": "2026-11-23",
+    "visitTip": "Adjunta el vídeo disponible y sitúa el registro respecto a la planta donde aparece la humedad; indica quién abre la zona de carga o garaje y qué derivaciones próximas deben comprobarse."
+  },
+  "/servicios/robot-fresador-tuberias-raices/vitoria/": {
+    "date": "2026-11-23",
+    "visitTip": "Reúne los vídeos y partes de fresados anteriores con su registro de partida; señala si el trazado conocido pasa bajo un jardín para no confundir la distancia recorrida dentro del tubo con su posición en superficie."
+  },
+  "/servicios/instalacion-fosas-septicas/bermeo/": {
+    "date": "2026-11-23",
+    "visitTip": "Prepara un croquis con la salida de la vivienda, el depósito existente y el acceso de maquinaria; si hay entradas a distintos niveles, identifica también el recorrido previsto para futuros vaciados."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/laukiz/": {
+    "date": "2026-11-23",
+    "visitTip": "Si no hay plano actualizado, marca las tapas visibles en una foto general y describe las obras que pudieron cambiar el trazado; acompaña el vídeo con la referencia del registro desde el que se grabó."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/sestao/": {
+    "date": "2026-11-23",
+    "visitTip": "Reúne los avisos del local y de las plantas que descargan al tramo común, con hora y síntoma; identifica quién abre cada arqueta para preparar la inspección desde los extremos disponibles."
+  },
+  "/servicios/reparacion-bajantes/derio/": {
+    "date": "2026-11-23",
+    "visitTip": "Indica la puerta de entrada al recinto y quién autoriza el acceso al tramo visible; añade la planta afectada, el uso de agua que precedió a la mancha y las fotos de arreglos anteriores."
+  },
+  "/servicios/desatascos-urgentes/urduliz/": {
+    "date": "2026-11-23",
+    "visitTip": "Si una obra cubrió registros, envía fotos anteriores con referencias fijas y señala qué acceso sigue disponible; añade si el retorno afecta a un solo aparato o a varios, sin provocar nuevas descargas."
+  },
+  "/servicios/desatranco-tuberias/muskiz/": {
+    "date": "2026-11-23",
+    "visitTip": "Describe por separado dónde se observa el atasco y por dónde se llega al registro desde la calle; aporta el orden de fallo de los aparatos y el parte del desatranco anterior si el problema se repite."
+  },
+  "/servicios/instalacion-fosas-septicas/urduliz/": {
+    "date": "2026-11-24",
+    "visitTip": "Adjunta el croquis de la parcela con la salida de la vivienda y los registros que una reforma pudo ocultar; añade las fotos previas disponibles y distingue el acceso para instalar el equipo del previsto para vaciados futuros."
+  },
+  "/servicios/red-saneamiento-vivienda-familiar/vitoria/": {
+    "date": "2026-11-24",
+    "visitTip": "Marca los aparatos que se añadirán y sus cotas conocidas respecto a la salida existente; indica si la vivienda evacúa a una acometida o a un sistema autónomo para preparar la revisión del recorrido completo."
+  },
+  "/servicios/desatrancos/sestao/": {
+    "date": "2026-11-24",
+    "visitTip": "Reúne los avisos del local y las viviendas con el orden de fallo de los desagües; añade las fechas de desatrancos anteriores y el contacto de quien abre el registro común si el atasco se repite."
+  },
+  "/servicios/reparacion-bajantes-comunidad/getxo/": {
+    "date": "2026-11-24",
+    "visitTip": "Identifica en el croquis qué vivienda o puerta permite llegar al registro del patio y reúne los contactos por planta; señala los accesos aún sin confirmar para organizar las comprobaciones de la columna."
+  },
+  "/servicios/desatrancos-urgentes/gatika/": {
+    "date": "2026-11-24",
+    "visitTip": "Si el vehículo no puede parar junto al registro, describe el recorrido a pie, la distancia y el desnivel; facilita quién abre el portón y avisa de cualquier producto vertido antes de la llamada."
+  },
+  "/servicios/red-saneamiento-edificio/bizkaia/": {
+    "date": "2026-11-24",
+    "visitTip": "Prepara una relación de síntomas por planta y zona, indicando si coinciden con lluvia o uso de aparatos; adjunta el plano disponible y señala si conoces un equipo de bombeo en el sótano, sin manipularlo."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/ortuella/": {
+    "date": "2026-11-24",
+    "visitTip": "Sitúa las arquetas de ambos extremos sobre una foto del vial o aparcamiento e indica qué paso debe seguir abierto; acompaña el vídeo con su registro de partida para relacionar el daño con el pavimento."
+  },
+  "/servicios/fosas-septicas-limpieza/gorliz/": {
+    "date": "2026-11-24",
+    "visitTip": "Si el fallo apareció al reabrir una vivienda cerrada, anota cuándo se retomó el uso y el primer punto afectado; aporta el último vaciado conocido y confirma quién abre el recorrido hasta las tapas sin levantarlas."
+  },
+  "/servicios/rehabilitacion-bajantes/gernika-lumo/": {
+    "date": "2026-11-24",
+    "visitTip": "Reúne los avisos por planta y los vídeos o partes de intervenciones anteriores; indica si un local conectado debe seguir funcionando y quién coordina los accesos a la columna y su salida al colector."
+  },
+  "/servicios/rehabilitacion-tuberias-sin-zanja/santurtzi/": {
+    "date": "2026-11-24",
+    "visitTip": "Indica las ventanas de acceso por el garaje o zona de carga y qué ramales siguen en uso; adjunta el plano de arquetas y el vídeo previo para preparar la revisión de ambos extremos y las conexiones intermedias."
+  },
+  "/servicios/reparacion-bajantes/berango/": {
+    "date": "2026-11-25",
+    "visitTip": "Sitúa en un croquis la planta húmeda y la transición de la bajante al colector; si llegar a la salida exige pasar por un jardín o por otra finca, indica quién facilita ese acceso y aporta las fotos de arreglos previos."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/derio/": {
+    "date": "2026-11-25",
+    "visitTip": "Identifica la puerta autorizada del recinto y los registros a ambos lados del tramo; adjunta el vídeo con su punto de partida y señala qué circulación debe mantenerse sobre el pavimento durante la visita."
+  },
+  "/servicios/reparar-bajante-pvc/bizkaia/": {
+    "date": "2026-11-25",
+    "visitTip": "Envía fotos de la unión de PVC, las abrazaderas y cualquier transición visible a otro material; indica dónde se observó la primera gota y qué plantas descargan por ese tramo, sin desmontar las piezas."
+  },
+  "/servicios/rehabilitacion-bajantes/getxo/": {
+    "date": "2026-11-25",
+    "visitTip": "Reúne los avisos por planta y los partes de reparaciones anteriores; marca por qué puerta se llega al registro del patio y quién puede abrir el acceso al pie de la columna."
+  },
+  "/servicios/arreglo-bajantes/gernika-lumo/": {
+    "date": "2026-11-25",
+    "visitTip": "Describe cuándo crece la mancha y si coincide con el uso de un aparato o con lluvia; añade el tramo arreglado anteriormente y el contacto que permite revisar la bajante sin interrumpir innecesariamente un local."
+  },
+  "/servicios/inspeccion-tuberias-camara-robotizada/laredo/": {
+    "date": "2026-11-25",
+    "visitTip": "Acompaña el croquis de arquetas con el registro desde el que se grabaron los vídeos anteriores; confirma el acceso opuesto y, si la vivienda estuvo cerrada, cuándo volvió a utilizarse y apareció el síntoma."
+  },
+  "/servicios/rehabilitacion-bajantes/portugalete/": {
+    "date": "2026-11-25",
+    "visitTip": "Distingue en el croquis el acceso al local afectado y el de la conducción común; reúne las plantas con avisos y quién abre cada zona para valorar la columna y sus derivaciones en la misma visita."
+  },
+  "/servicios/reparacion-bajantes-comunidad/barakaldo/": {
+    "date": "2026-11-25",
+    "visitTip": "Relaciona cada aviso con planta y portal, e identifica la entrada al registro del garaje compartido; pide a la administración que confirme los accesos disponibles y marque las viviendas aún pendientes."
+  },
+  "/servicios/desatascos-urgentes/urduna/": {
+    "date": "2026-11-25",
+    "visitTip": "Si el tramo está en una parcela, señala desde la entrada el camino hasta los registros conocidos y dónde apareció primero el agua; indica si sigue entrando caudal y avisa de cualquier producto vertido."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/orozko/": {
+    "date": "2026-11-25",
+    "visitTip": "Si la bajante queda alejada de la entrada de la parcela, describe el itinerario hasta el acceso de trabajo y un punto firme de parada; adjunta el vídeo previo y la relación de ramales que deben seguir evacuando."
+  },
+  "/servicios/desatascos-urgentes/balmaseda/": {
+    "date": "2026-11-26",
+    "visitTip": "Si la entrada de la finca limita el paso, describe dónde puede detenerse el vehículo y el recorrido desde allí al registro; indica el primer punto del rebose y si otras viviendas siguen aportando agua."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/sondika/": {
+    "date": "2026-11-26",
+    "visitTip": "Prepara un croquis de los accesos superior e inferior y de las derivaciones en uso; si se trata de un recinto compartido, identifica la actividad que debe mantenerse y quién coordina las descargas."
+  },
+  "/servicios/reparacion-bajantes/bakio/": {
+    "date": "2026-11-26",
+    "visitTip": "Adjunta fotos de la mancha y del tramo visible con la planta donde se tomaron; confirma quién abre las zonas comunes y si los síntomas coinciden con una descarga o con lluvia, sin provocar más pérdidas."
+  },
+  "/servicios/fosas-septicas-limpieza/ortuella/": {
+    "date": "2026-11-26",
+    "visitTip": "En una foto general del aparcamiento o vial, sitúa las tapas conocidas y el recorrido previsto de la manguera; aporta el último vaciado y señala qué paso compartido debe seguir disponible sin levantar las tapas."
+  },
+  "/servicios/prueba-estanqueidad-alcantarillado/barakaldo/": {
+    "date": "2026-11-26",
+    "visitTip": "Identifica el portal y los registros que delimitan el tramo del ensayo; reúne el plano y el criterio previsto en el proyecto, indicando qué líneas siguen en uso para valorar su aislamiento."
+  },
+  "/servicios/reparacion-bajantes-sin-obra/lezama/": {
+    "date": "2026-11-26",
+    "visitTip": "Si una reforma cambió el ramal, envía las fotos previas y un croquis que distinga conexión antigua, conexión actual y acceso disponible; añade el vídeo de la pérdida si existe para preparar la valoración interior."
+  },
+  "/servicios/arreglo-bajantes/urduliz/": {
+    "date": "2026-11-26",
+    "visitTip": "Reúne las fotos anteriores a las obras y señala qué acceso a la bajante sigue visible; anota dónde empezó la humedad y qué tramo se arregló antes para evitar confundir la mancha con el origen de la fuga."
+  },
+  "/servicios/fosas-septicas-limpieza/zamudio/": {
+    "date": "2026-11-26",
+    "visitTip": "Facilita la dirección y la entrada exacta de la finca o nave junto con un croquis hasta las tapas; añade distancia, desnivel y último parte de vaciado para preparar la llegada de la cuba."
+  },
+  "/servicios/rehabilitacion-tuberias-manga/laukiz/": {
+    "date": "2026-11-26",
+    "visitTip": "Si faltan planos, sitúa las tapas visibles y las derivaciones conocidas sobre un croquis; acompáñalo del vídeo previo y de los usos que deben detenerse para estudiar la preparación y el curado de la manga."
+  },
+  "/servicios/rehabilitacion-tuberias-sin-zanja/laukiz/": {
+    "date": "2026-11-26",
+    "visitTip": "Ordena los daños del vídeo por distancia desde el registro de partida y marca los accesos aún disponibles tras las obras; indica qué conexiones deben seguir evacuando para planificar la renovación por tramos."
+  },
+  "/servicios/reparacion-bajantes/lezama/": {
+    "date": "2026-11-27",
+    "visitTip": "Si una reforma cambió la conexión del baño, reúne fotos anteriores y actuales del tramo visible; indica la planta de la mancha y qué uso de agua la precedió para preparar la revisión de la junta y del ramal."
+  },
+  "/servicios/desatranco-tuberias/lezama/": {
+    "date": "2026-11-27",
+    "visitTip": "Prepara una secuencia de los aparatos que fallaron y un croquis con el desagüe cambiado en la reforma; añade qué registro sigue accesible y el material retirado en el último desatranco, si se conoce."
+  },
+  "/servicios/fosas-septicas-limpieza/portugalete/": {
+    "date": "2026-11-27",
+    "visitTip": "Distingue en un croquis la posición de la fosa, el registro común y el punto donde aparece el retorno; confirma quién abre cada zona y aporta el último parte de vaciado sin levantar tapas para inspeccionar."
+  },
+  "/servicios/fosas-septicas-limpieza/zierbena/": {
+    "date": "2026-11-27",
+    "visitTip": "Si el depósito está en un recinto restringido, facilita el contacto que autoriza la entrada y el recorrido desde el estacionamiento a las tapas; indica qué circulación debe mantenerse y la fecha del último vaciado."
+  },
+  "/servicios/rehabilitacion-tuberias-manga/leioa/": {
+    "date": "2026-11-27",
+    "visitTip": "Reúne el vídeo previo y una relación de las entradas laterales que deben conservarse; facilita altura de paso y llaves del garaje para valorar el acceso del equipo y organizar la interrupción de uso durante el curado."
+  },
+  "/servicios/rehabilitacion-tuberias-sin-zanja/gorliz/": {
+    "date": "2026-11-27",
+    "visitTip": "Anota cuándo se reanudó el uso de la vivienda y el primer fallo observado; acompaña el vídeo con su registro de partida y confirma quién permite acceder a ambos extremos aunque la casa vuelva a quedar cerrada."
+  },
+  "/servicios/rehabilitacion-tuberias/urduna-orduna/": {
+    "date": "2026-11-27",
+    "visitTip": "Señala en el plano los cambios conocidos de material y los ramales que deben seguir funcionando; describe el camino desde la entrada de la parcela hasta cada registro para comparar las alternativas sobre el mismo tramo."
+  },
+  "/servicios/red-saneamiento-separativa/bilbao/": {
+    "date": "2026-11-27",
+    "visitTip": "Identifica por separado las bajantes de cubierta y las de baños o cocinas en el croquis disponible; aporta las pruebas anteriores y quién abre las arquetas para preparar la comprobación de cada salida."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/urduliz/": {
+    "date": "2026-11-27",
+    "visitTip": "Adjunta las fotos anteriores a las obras y sitúa los accesos que siguen disponibles al inicio y pie de la vertical; añade las derivaciones activas para valorar el recorrido del equipo antes de plantear un revestimiento."
+  },
+  "/servicios/rehabilitacion-bajantes/bermeo/": {
+    "date": "2026-11-27",
+    "visitTip": "Si los accesos están a diferentes niveles, indica cuál permite llegar al pie de la columna y dónde se manifiesta la pérdida; reúne los avisos por planta y las reparaciones anteriores para delimitar la actuación."
+  },
+  "/servicios/reparacion-bajantes-sin-obra/derio/": {
+    "date": "2026-11-30",
+    "visitTip": "Facilita la puerta de entrada autorizada y sitúa el registro respecto a la planta húmeda; adjunta el vídeo disponible e identifica los ramales cercanos para valorar si el equipo alcanza la pérdida desde el acceso existente."
+  },
+  "/servicios/reparacion-bajantes/laukiz/": {
+    "date": "2026-11-30",
+    "visitTip": "Si no hay plano actualizado, acompaña las fotos de la mancha con un croquis de la bajante visible y su salida; señala las reformas recientes y las uniones reparadas antes, sin abrir acabados para obtener más datos."
+  },
+  "/servicios/desatascos-urgentes/barakaldo/": {
+    "date": "2026-11-30",
+    "visitTip": "En una finca con garaje compartido, identifica el portal afectado y la entrada al registro común; indica dónde apareció primero el agua y si otros vecinos presentan retorno, sin provocar nuevas descargas."
+  },
+  "/servicios/instalacion-fosas-septicas/laredo/": {
+    "date": "2026-11-30",
+    "visitTip": "Prepara el croquis de parcela con la salida de la vivienda y el depósito existente, si lo hay; indica la ocupación estacional prevista y quién puede abrir para valorar conexiones, acceso de maquinaria y mantenimiento."
+  },
+  "/servicios/reparacion-bajantes-comunidad/derio/": {
+    "date": "2026-11-30",
+    "visitTip": "Reúne los avisos por planta y los horarios de acceso confirmados, junto con el contacto que autoriza la entrada al recinto; marca las viviendas pendientes para organizar las comprobaciones de la columna común."
+  },
+  "/servicios/reparacion-bajantes-sin-obra/leioa/": {
+    "date": "2026-11-30",
+    "visitTip": "Sitúa el registro o falso techo desde el que se puede revisar la bajante y las derivaciones próximas; facilita altura de paso y llaves del garaje, junto con las plantas cuyas descargas coinciden con la pérdida."
+  },
+  "/servicios/desatascos-urgentes/gorliz/": {
+    "date": "2026-11-30",
+    "visitTip": "Si el problema apareció al volver a usar la vivienda, anota cuánto tiempo estuvo cerrada y el primer aparato afectado; confirma quién abre y avisa de cualquier producto usado antes de la visita."
+  },
+  "/servicios/rehabilitacion-bajantes/bakio/": {
+    "date": "2026-11-30",
+    "visitTip": "Adjunta los partes de reparaciones y una relación de síntomas por planta; indica por dónde entra el equipo a las zonas comunes para revisar la columna, sus derivaciones y la transición al colector."
+  },
+  "/servicios/reparacion-bajantes-comunidad/bermeo/": {
+    "date": "2026-11-30",
+    "visitTip": "Si hay entradas a distintos niveles, señala cuál conduce a la zona húmeda y cuál al pie de bajante; reúne los contactos por planta para que la administración pueda coordinar los accesos necesarios."
+  },
+  "/servicios/reparacion-bajantes-comunidad/urduliz/": {
+    "date": "2026-11-30",
+    "visitTip": "Reúne las fotos anteriores a las obras y el croquis de la columna con los registros que siguen disponibles; añade los avisos por planta y deja identificados los accesos aún sin confirmar."
+  },
+  "/servicios/red-saneamiento-vivienda-familiar/berango/": {
+    "date": "2026-12-01",
+    "visitTip": "En el croquis de parcela, separa los desagües existentes de los aparatos que se añadirán y marca la salida conocida; si el recorrido cruza otra finca, facilita quién puede coordinar ese acceso."
+  },
+  "/servicios/rehabilitacion-tuberias/derio/": {
+    "date": "2026-12-01",
+    "visitTip": "Adjunta el vídeo con su registro de partida y los cambios conocidos de material; identifica la puerta autorizada del recinto y los usos que deben mantenerse para comparar alternativas sobre el mismo tramo."
+  },
+  "/servicios/desatrancos/plentzia-mungia/": {
+    "date": "2026-12-01",
+    "visitTip": "Confirma si el inmueble está en Plentzia o en Mungia y aporta la dirección completa; añade el orden de fallo de los desagües y los partes anteriores para preparar el acceso al tramo que repite el atasco."
+  },
+  "/servicios/red-saneamiento-municipal/santurtzi/": {
+    "date": "2026-12-01",
+    "visitTip": "Reúne la referencia de la última arqueta privada y los avisos con fecha y lluvia observada; facilita los tramos autorizados y el contacto que abre el garaje o zona de carga, sin abrir registros de la vía pública."
+  },
+  "/servicios/arreglo-bajantes/portugalete/": {
+    "date": "2026-12-01",
+    "visitTip": "Distingue quién abre el local donde aparece la mancha y quién facilita el acceso a la bajante común; aporta la planta, el momento del fallo y la referencia de cualquier unión reparada anteriormente."
+  },
+  "/servicios/red-evacuacion-aguas-pluviales/bizkaia/": {
+    "date": "2026-12-01",
+    "visitTip": "Envía fotos de la rampa o patio tomadas desde una zona segura e indica si el agua sobrepasa la rejilla o sale desde ella; marca las cubiertas conectadas y la salida conocida para orientar la revisión."
+  },
+  "/servicios/redes-locales-abastecimiento-saneamiento/urduliz/": {
+    "date": "2026-12-01",
+    "visitTip": "Reúne las fotos previas a las obras y un croquis que diferencie suministro y evacuación; señala los cruces y conexiones que siguen en uso para preparar las comprobaciones de cada red antes de cubrirla."
+  },
+  "/servicios/robot-fresador-tuberias-raices/urduliz/": {
+    "date": "2026-12-01",
+    "visitTip": "Acompaña las grabaciones de raíces con la referencia del registro y los partes de cortes anteriores; indica qué accesos cambiaron con las obras para estudiar la entrada del equipo y la revisión del punto de penetración."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/mundaka/": {
+    "date": "2026-12-01",
+    "visitTip": "Si el inmueble se utiliza de forma esporádica, confirma quién abre los accesos superior e inferior cuando esté vacío; adjunta el vídeo previo y la relación de ramales activos para organizar la revisión de la vertical."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/sestao/": {
+    "date": "2026-12-01",
+    "visitTip": "Reúne los avisos del local y de las plantas superiores e identifica quién abre el pie de bajante; añade las derivaciones conocidas y los accesos confirmados para valorar el revestimiento y las descargas que habría que suspender."
+  },
+  "/servicios/rehabilitacion-bajantes/balmaseda/": {
+    "date": "2026-12-02",
+    "visitTip": "Reúne los avisos por planta y los partes anteriores de la columna; si la entrada limita el paso, describe desde dónde se llega al patio o pie de bajante y quién facilita cada acceso."
+  },
+  "/servicios/rehabilitacion-tuberias-camara/getxo/": {
+    "date": "2026-12-02",
+    "visitTip": "Envía la grabación completa con registro de partida y sentido, marcando dónde se detuvo la cámara; sitúa el acceso al patio y las zonas donde se quieren evitar aperturas para relacionar cada propuesta con lo observado."
+  },
+  "/servicios/reparacion-bajantes/ortuella/": {
+    "date": "2026-12-02",
+    "visitTip": "Sitúa en una foto general el acceso al pie de bajante y las tapas conocidas si están junto al aparcamiento; aporta la planta húmeda y las descargas que precedieron al fallo para preparar la revisión de uniones."
+  },
+  "/servicios/reparacion-bajantes/zierbena/": {
+    "date": "2026-12-02",
+    "visitTip": "Confirma quién autoriza la entrada al recinto y por dónde se alcanza la bajante; adjunta las fotos de la primera zona húmeda y de las uniones visibles, indicando qué plantas descargan por ese tramo."
+  },
+  "/servicios/arreglo-bajantes/bilbao/": {
+    "date": "2026-12-02",
+    "visitTip": "Prepara una relación de cuándo crece la mancha y qué baño o cocina se estaba usando; añade quién abre el local y el pie de bajante para organizar la revisión del ramal y de la columna común."
+  },
+  "/servicios/arreglo-bajantes/zierbena/": {
+    "date": "2026-12-02",
+    "visitTip": "Aporta el parte del arreglo anterior y una foto general que sitúe la mancha respecto al tramo visible; coordina la entrada a las zonas restringidas y señala si el síntoma reapareció con lluvia o con descargas."
+  },
+  "/servicios/desatascos-urgentes/zamudio/": {
+    "date": "2026-12-02",
+    "visitTip": "Indica la dirección y puerta exactas del inmueble o nave, con el contacto que abre los registros; añade el primer desagüe que rebosó y si siguen afectados otros usuarios, sin provocar nuevas descargas."
+  },
+  "/servicios/fosas-septicas-limpieza/orozko/": {
+    "date": "2026-12-02",
+    "visitTip": "Describe el recorrido desde un punto firme de parada hasta cada tapa, incluyendo distancia, desnivel y obstáculos; adjunta el último parte de vaciado y distingue el depósito de los registros próximos sin abrirlos."
+  },
+  "/servicios/rehabilitacion-tuberias/laukiz/": {
+    "date": "2026-12-02",
+    "visitTip": "Si el plano de parcela está desactualizado, marca las tapas visibles y las obras que pudieron alterar el recorrido; acompaña el vídeo con su punto de partida e identifica los ramales cuyo uso debe mantenerse."
+  },
+  "/servicios/reparacion-bajantes/galdakao/": {
+    "date": "2026-12-02",
+    "visitTip": "Dibuja por separado dónde aparece la humedad y dónde está el registro conocido; añade la planta y el aparato cuyo uso la precede, junto con los arreglos previos, para orientar la búsqueda de la unión que pierde."
+  },
+  "/servicios/reparacion-bajantes/lekeitio/": {
+    "date": "2026-12-04",
+    "visitTip": "Si el fallo es intermitente, reúne las horas y los usos de agua que preceden a la humedad, junto con fotos de la zona visible; describe los escalones o estrechamientos del acceso para preparar la llegada del equipo."
+  },
+  "/servicios/reparar-bajante-pvc/bermeo/": {
+    "date": "2026-12-04",
+    "visitTip": "Adjunta fotos de la unión de PVC, sus abrazaderas y las transiciones visibles; si hay entradas a distintos niveles, señala cuál permite llegar al tramo y dónde se vio la primera gota, sin desmontar piezas."
+  },
+  "/servicios/red-evacuacion-aguas-residuales-pluviales/leioa/": {
+    "date": "2026-12-04",
+    "visitTip": "Reúne el plano anterior a la reforma y la lista de aparatos o sumideros modificados; identifica las arquetas accesibles y quién abre el garaje para comprobar por separado los recorridos de lluvia y aguas usadas."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/galdakao/": {
+    "date": "2026-12-04",
+    "visitTip": "Marca en el croquis la zona donde aparece la pérdida y el acceso al pie de bajante; añade las plantas conectadas y las derivaciones conocidas para valorar el recorrido del equipo y las descargas que habría que detener."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/laukiz/": {
+    "date": "2026-12-04",
+    "visitTip": "Si faltan planos actualizados, aporta fotos previas a las obras y sitúa los accesos visibles al inicio y pie de la vertical; acompáñalas del vídeo disponible y de la relación de ramales activos."
+  },
+  "/servicios/rehabilitacion-bajantes/orozko/": {
+    "date": "2026-12-04",
+    "visitTip": "Describe el camino desde un punto firme de parada hasta el acceso a la bajante; reúne los avisos por planta y las reparaciones anteriores para preparar la valoración de la columna y de su conexión al colector."
+  },
+  "/servicios/rehabilitacion-bajantes/plentzia-mungia/": {
+    "date": "2026-12-04",
+    "visitTip": "Confirma si la finca está en Plentzia o en Mungia y facilita la dirección completa; adjunta el esquema de plantas y derivaciones, los vídeos previos y quién abre las zonas comunes para revisar la columna."
+  },
+  "/servicios/rehabilitacion-tuberias-manga/gorliz/": {
+    "date": "2026-12-04",
+    "visitTip": "Si el problema apareció al reabrir la vivienda, indica cuándo volvió a usarse y qué punto falló; adjunta la grabación y las conexiones activas para estudiar la manga y organizar la interrupción de uso durante el curado."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/urduliz/": {
+    "date": "2026-12-04",
+    "visitTip": "Reúne las fotos anteriores a las obras con referencias de las tapas que quedaron cubiertas; sitúa los registros aún accesibles y el punto de partida del vídeo para relacionar el daño con el pavimento sin abrirlo."
+  },
+  "/servicios/reparacion-bajantes/sestao/": {
+    "date": "2026-12-04",
+    "visitTip": "Relaciona los avisos del local y de las plantas superiores con la hora y el aparato en uso; identifica quién abre el pie de bajante y aporta los partes previos para distinguir el ramal del tramo común."
+  },
+  "/servicios/reparacion-tuberias-manga/gorliz/": {
+    "date": "2026-12-05",
+    "visitTip": "Adjunta los informes con diámetro, longitud y extremos del tramo, junto con las derivaciones activas; si la vivienda estuvo cerrada, indica cuándo reapareció el fallo para preparar la valoración del revestimiento y del corte de uso."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/mundaka/": {
+    "date": "2026-12-05",
+    "visitTip": "Confirma quién puede abrir las arquetas de ambos extremos aunque la vivienda esté vacía; envía el vídeo con su registro de partida y las fechas del fallo para situar el daño bajo el pavimento."
+  },
+  "/servicios/robot-fresador-tuberias/barrika/": {
+    "date": "2026-12-05",
+    "visitTip": "Describe el acceso desde el camino al registro, la pendiente y el terreno donde se colocaría el equipo; acompaña el vídeo del obstáculo con su distancia y aclara si el fresado busca recuperar paso o preparar una manga."
+  },
+  "/servicios/red-saneamiento-municipal/gernika-lumo/": {
+    "date": "2026-12-05",
+    "visitTip": "Reúne el plano disponible con la última arqueta privada y la acometida conocida; identifica los registros autorizados y el contacto que abre el recinto, indicando si algún local debe mantener la evacuación."
+  },
+  "/servicios/redes-locales-abastecimiento-saneamiento/laredo/": {
+    "date": "2026-12-05",
+    "visitTip": "Prepara un croquis que separe suministro y saneamiento, con los cruces y conexiones conocidas; confirma cuándo estará accesible la finca y qué usuarios seguirán utilizando cada red durante los trabajos."
+  },
+  "/servicios/rehabilitacion-bajantes/derio/": {
+    "date": "2026-12-05",
+    "visitTip": "Facilita la puerta autorizada del recinto y quién coordina las viviendas conectadas; adjunta los avisos por planta y las grabaciones anteriores para preparar la revisión de la columna y su transición al colector."
+  },
+  "/servicios/rehabilitacion-bajantes/zierbena/": {
+    "date": "2026-12-05",
+    "visitTip": "Confirma quién autoriza el acceso a los registros y qué circulación debe mantenerse; reúne los partes anteriores y sitúa las plantas con síntomas para distinguir un defecto localizado de daños repartidos en la vertical."
+  },
+  "/servicios/rehabilitacion-tuberias/santurtzi/": {
+    "date": "2026-12-05",
+    "visitTip": "Indica el horario libre y las dimensiones de paso por el garaje o zona de carga; acompaña el vídeo con el registro de partida y señala las conexiones cuyo uso no puede interrumpirse al comparar alternativas."
+  },
+  "/servicios/reparacion-bajantes-comunidad/berango/": {
+    "date": "2026-12-05",
+    "visitTip": "Reúne los contactos y horarios de acceso por planta, junto con el croquis de la salida común; si esta atraviesa otra finca, indica quién coordina ese segundo acceso para no dejar la revisión incompleta."
+  },
+  "/servicios/reparar-bajante-pvc/gernika-lumo/": {
+    "date": "2026-12-05",
+    "visitTip": "Envía fotos de la unión de PVC, sus apoyos y cualquier transición visible; indica el portal y quién abre el tramo común, junto con las plantas que descargan sobre la primera zona húmeda."
+  },
+  "/servicios/instalacion-fosas-septicas/ortuella/": {
+    "date": "2026-12-14",
+    "visitTip": "Si hay un depósito antiguo en la parcela, prepara un croquis que lo distinga de la instalación propuesta y del punto de conexión conocido. Añade fotografías del recorrido de entrada de maquinaria y señala qué accesos deben quedar disponibles para futuros vaciados."
+  },
+  "/servicios/redes-locales-abastecimiento-saneamiento/sopela/": {
+    "date": "2026-12-14",
+    "visitTip": "Separa en el plano las acometidas de abastecimiento y las de evacuación. Para cada cruce, anota qué instalación reconoces y quién puede facilitar el acceso; identifica también los usuarios que necesitan mantener el suministro mientras se estudia la intervención."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/zierbena/": {
+    "date": "2026-12-14",
+    "visitTip": "Prepara una relación de plantas y ramales conectados a la bajante, indicando quién puede abrir el acceso superior y el pie de la columna. Si dispones de vídeo, conserva la referencia de las derivaciones para valorar cómo alcanzarlas con el equipo."
+  },
+  "/servicios/rehabilitacion-tuberias-manga/urduna-orduna/": {
+    "date": "2026-12-14",
+    "visitTip": "En la grabación disponible, marca los dos extremos del tramo y las entradas laterales que deben seguir funcionando. Antes de la visita, identifica qué aparatos descargan en cada conexión para poder valorar la preparación del revestimiento y la interrupción de uso."
+  },
+  "/servicios/rehabilitacion-tuberias-sin-zanja/sondika/": {
+    "date": "2026-12-14",
+    "visitTip": "Relaciona las arquetas de inicio y final con fotografías tomadas desde referencias reconocibles. Anota las conexiones activas entre ambas y qué actividad debe mantenerse en el recinto; así podrá valorarse el tramo completo y no solo el defecto más visible."
+  },
+  "/servicios/reparacion-bajantes-sin-obra/bermeo/": {
+    "date": "2026-12-14",
+    "visitTip": "Guarda fotografías de la humedad con la planta y la fecha, y anota qué usos coinciden con su aparición. Identifica por separado el acceso al registro y al pie de bajante para que la valoración no dependa únicamente de dónde se ve la mancha."
+  },
+  "/servicios/arreglo-bajantes/lekeitio/": {
+    "date": "2026-12-14",
+    "visitTip": "Si ya hubo un arreglo, reúne la fecha, las fotografías y la ubicación de la pieza sustituida. Señala si la nueva mancha está en el mismo punto y quién puede abrir el pie de bajante; añade cualquier limitación de paso para los equipos."
+  },
+  "/servicios/arreglo-bajantes/lezama/": {
+    "date": "2026-12-14",
+    "visitTip": "En las fotografías de la zona afectada, distingue las uniones que ya se repararon de las que siguen sin revisar. Si una reforma cambió el desagüe, prepara un croquis con el recorrido anterior y el actual y localiza los accesos que permanecen visibles."
+  },
+  "/servicios/fosas-septicas-limpieza/barrika/": {
+    "date": "2026-12-14",
+    "visitTip": "Anota la fecha del último vaciado y si el problema reaparece con la vivienda sin uso o después de la lluvia. Acompaña esa información con el recorrido desde el estacionamiento de la cuba hasta las tapas, sin abrirlas ni entrar en el depósito."
+  },
+  "/servicios/instalacion-fosas-septicas/portugalete/": {
+    "date": "2026-12-14",
+    "visitTip": "Prepara un croquis que sitúe la salida de la vivienda, el depósito existente si lo hay y el punto de conexión conocido. Distingue el acceso a la instalación común del acceso al local o portal, indicando quién puede facilitar cada entrada."
+  },
+  "/servicios/red-saneamiento-municipal/larrabetzu/": {
+    "date": "2026-12-16",
+    "visitTip": "En el croquis del aviso, diferencia la última arqueta privada del punto donde aparece el retorno y anota si otras fincas observan el mismo problema. Adjunta los avisos previos y el contacto que coordina los registros para acotar el tramo que se revisará."
+  },
+  "/servicios/rehabilitacion-tuberias-sin-zanja/plentzia-mungia/": {
+    "date": "2026-12-16",
+    "visitTip": "Facilita la dirección completa y aclara si la instalación está en Plentzia o en Mungia. Identifica en el vídeo las arquetas que delimitan el tramo y las derivaciones entre ambas, de modo que la valoración corresponda a una conducción concreta."
+  },
+  "/servicios/reparacion-bajantes/bermeo/": {
+    "date": "2026-12-16",
+    "visitTip": "Señala en las fotografías la primera zona donde se aprecia agua y la planta desde la que se observa. Si existen entradas al edificio a distintos niveles, indica cuál permite llegar al registro y quién puede facilitar el acceso a la bajante."
+  },
+  "/servicios/reparacion-bajantes/sondika/": {
+    "date": "2026-12-16",
+    "visitTip": "Prepara una relación de los aparatos y plantas que descargan en el tramo afectado. Si la intervención coincide con actividad en un recinto compartido, identifica los accesos disponibles y qué usos deben coordinarse antes de comprobar la fuga o abrir acabados."
+  },
+  "/servicios/reparacion-tuberias-manga/lezama/": {
+    "date": "2026-12-16",
+    "visitTip": "Si una reforma cambió la posición de un desagüe, distingue en el croquis las conexiones anteriores de las que siguen activas. Añade el informe o vídeo disponible con referencias de inicio y final para valorar hasta dónde debería llegar el revestimiento."
+  },
+  "/servicios/reparacion-tuberias-manga/mundaka/": {
+    "date": "2026-12-16",
+    "visitTip": "Para una vivienda de uso esporádico, anota si el fallo aparece al volver a utilizarla o tras varias descargas. Reúne la grabación del tramo y acuerda quién puede abrir los registros aunque no haya ocupantes, para comprobar accesos y conexiones."
+  },
+  "/servicios/reparar-bajante-pvc/santurtzi/": {
+    "date": "2026-12-16",
+    "visitTip": "Fotografía la unión de PVC y sus abrazaderas desde un punto accesible, sin desmontar piezas. Si conecta con otro material, señala esa transición y las plantas que descargan por ella; añade las limitaciones de altura o anchura del paso hasta el registro."
+  },
+  "/servicios/arreglo-bajantes/orozko/": {
+    "date": "2026-12-16",
+    "visitTip": "Conserva una referencia de la pieza que se arregló anteriormente y sitúala respecto a la mancha actual. Si la instalación queda lejos de la entrada, añade un croquis del recorrido hasta el acceso a la bajante y señala dónde puede detenerse el vehículo."
+  },
+  "/servicios/fosas-septicas-limpieza/lekeitio/": {
+    "date": "2026-12-16",
+    "visitTip": "Reúne el justificante del último vaciado, si lo conservas, y un croquis del recorrido desde la cuba hasta el depósito. Marca escalones, pasos estrechos y desniveles conocidos, y anota cuándo aparece el rebose sin abrir las tapas para obtener esa información."
+  },
+  "/servicios/redes-locales-abastecimiento-saneamiento/sondika/": {
+    "date": "2026-12-16",
+    "visitTip": "En el plano de la obra, identifica por separado los puntos de conexión del suministro y los de evacuación. Relaciona cada zona que debe seguir operativa con su responsable de acceso, para coordinar cortes, comprobaciones y conexiones antes de cerrar los tramos."
+  },
+  "/servicios/rehabilitacion-tuberias/orozko/": {
+    "date": "2026-12-17",
+    "visitTip": "Adjunta el vídeo o informe del último fallo e identifica los registros entre los que se grabó. Si hubo obras en la parcela, señala qué recorrido o acceso pudo cambiar y qué ramales necesitan seguir utilizándose durante la valoración de alternativas."
+  },
+  "/servicios/rehabilitacion-tuberias/ortuella/": {
+    "date": "2026-12-17",
+    "visitTip": "Sitúa en un croquis los extremos del tramo y las tapas disponibles bajo el vial o aparcamiento, si los hay. Añade qué entradas deben seguir libres y las imágenes del defecto para distinguir una intervención localizada de la recuperación del tramo completo."
+  },
+  "/servicios/canalizacion-arquetas/vitoria/": {
+    "date": "2026-12-17",
+    "visitTip": "Si sospechas que una arqueta quedó cubierta, reúne fotografías anteriores a la pavimentación y marca las tapas vecinas que siguen visibles. Indica el uso de esa superficie y el punto de entrada de servicio para preparar su localización y la posible reposición."
+  },
+  "/servicios/desatascos-urgentes/sestao/": {
+    "date": "2026-12-17",
+    "visitTip": "Antes de la visita, anota el primer aparato que rebosó y si otras viviendas tienen retorno. Informa de cualquier producto químico utilizado y facilita el contacto de quien puede abrir los registros comunes, manteniendo sin uso la instalación afectada."
+  },
+  "/servicios/red-evacuacion-aguas-residuales-pluviales/derio/": {
+    "date": "2026-12-17",
+    "visitTip": "Prepara dos recorridos en el croquis: uno para los aparatos de aguas residuales y otro para las entradas de lluvia. Señala los cambios de la última reforma y relaciona cada retorno con tiempo seco o lluvia para orientar la comprobación de conexiones."
+  },
+  "/servicios/rehabilitacion-bajantes/laukiz/": {
+    "date": "2026-12-17",
+    "visitTip": "Ordena por plantas los avisos y las reparaciones anteriores de la misma columna. Añade la ubicación de las derivaciones y del encuentro con el colector, indicando quién puede abrir cada acceso para valorar la bajante completa y sus límites de intervención."
+  },
+  "/servicios/rehabilitacion-tuberias-sin-zanja/sestao/": {
+    "date": "2026-12-17",
+    "visitTip": "Si el retorno se observa en un local, relaciona los avisos con las plantas que descargan por la conducción. Localiza las arquetas de ambos extremos y quién puede abrirlas, y señala las conexiones que deben mantenerse en servicio al estudiar el revestimiento."
+  },
+  "/servicios/reparacion-bajantes/gorliz/": {
+    "date": "2026-12-17",
+    "visitTip": "Para una vivienda que estuvo cerrada, anota cuándo se retomó el uso y qué descarga precedió a la primera humedad. Fotografía el punto visible sin desmontar acabados e identifica quién puede abrir el registro o el pie de bajante durante la revisión."
+  },
+  "/servicios/reparacion-tuberias-manga/gernika-lumo/": {
+    "date": "2026-12-17",
+    "visitTip": "En el informe o vídeo disponible, identifica el inicio y final del tramo y cada derivación activa. Si un local debe seguir funcionando, señala qué descargas utiliza y facilita el contacto de acceso para valorar la preparación y el curado de la manga."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/portugalete/": {
+    "date": "2026-12-17",
+    "visitTip": "Distingue en el croquis el punto donde aparece la humedad del registro desde el que se alcanza la conducción común. Añade la grabación de ambos extremos, si existe, y señala las entradas o pasos que deben mantenerse disponibles durante la intervención."
+  }
+}
