@@ -838,5 +838,45 @@
   "/servicios/reparacion-tuberias-sin-zanja/portugalete/": {
     "date": "2026-12-17",
     "visitTip": "Distingue en el croquis el punto donde aparece la humedad del registro desde el que se alcanza la conducción común. Añade la grabación de ambos extremos, si existe, y señala las entradas o pasos que deben mantenerse disponibles durante la intervención."
+  },
+  "/servicios/arreglo-bajantes/vitoria/": {
+    "date": "2026-12-18",
+    "visitTip": "Anota la planta donde empieza la humedad y distingue si aparece con una descarga concreta o después de la lluvia. Si hubo un arreglo previo, sitúa la pieza sustituida en una foto y facilita la entrada exacta desde la que se alcanza el registro."
+  },
+  "/servicios/desatrancos/barakaldo/": {
+    "date": "2026-12-18",
+    "visitTip": "Si varios portales comparten el garaje, identifica qué viviendas presentan retorno y desde qué entrada se llega al registro común. Conserva la fecha y el punto de los desatrancos anteriores para comparar si el aviso afecta al mismo aparato o a toda la línea."
+  },
+  "/servicios/instalacion-fosas-septicas/santurtzi/": {
+    "date": "2026-12-18",
+    "visitTip": "Prepara un croquis con la salida de la vivienda y el punto de conexión conocido antes de elegir el depósito. Si el acceso pasa por un garaje o zona de carga, anota la altura y anchura disponibles y el recorrido previsto para futuros vaciados."
+  },
+  "/servicios/instalacion-fosas-septicas/zamudio/": {
+    "date": "2026-12-18",
+    "visitTip": "Además de la dirección del inmueble o nave, sitúa en un plano el depósito existente, la salida de la vivienda y la conexión conocida. Distingue el espacio para instalar el equipo del recorrido que deberá permanecer accesible para el mantenimiento posterior."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/derio/": {
+    "date": "2026-12-18",
+    "visitTip": "Identifica la entrada superior y el pie de la bajante y relaciona las derivaciones con las plantas que las utilizan. Facilita el contacto de acceso al recinto y las restricciones de descarga conocidas para valorar si el equipo puede trabajar en todo el tramo."
+  },
+  "/servicios/rehabilitacion-bajantes/lezama/": {
+    "date": "2026-12-18",
+    "visitTip": "Si una reforma cambió un desagüe, añade al plano la conexión anterior y la que se utiliza ahora. Reúne los avisos por plantas y los vídeos disponibles, señalando el encuentro con el colector para comprobar qué parte de la columna necesita rehabilitación."
+  },
+  "/servicios/rehabilitacion-redes-saneamiento/urduliz/": {
+    "date": "2026-12-18",
+    "visitTip": "Ordena los informes por registro y tramo, con fecha y referencia de inicio y final de cada grabación. Marca los registros cubiertos tras las obras y qué ramales dependen de cada salida para preparar una valoración por fases sin perder el recorrido de las descargas."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/zamudio/": {
+    "date": "2026-12-18",
+    "visitTip": "Facilita la entrada concreta de la nave o inmueble y señala en un croquis las arquetas desde las que se grabó la avería. Añade qué pavimento o paso de vehículos debe conservarse para distinguir la reparación interior de una posible apertura puntual."
+  },
+  "/servicios/robot-fresador-tuberias-raices/gorliz/": {
+    "date": "2026-12-18",
+    "visitTip": "Reúne los vídeos de fresados anteriores e identifica desde qué registro se midió la posición de las raíces. Si el trazado pasa bajo un jardín, señala sus cambios de dirección conocidos; esa referencia ayudará a revisar la abertura después de despejar el conducto."
+  },
+  "/servicios/tipos-redes-saneamiento/lezama/": {
+    "date": "2026-12-18",
+    "visitTip": "Dibuja por separado el recorrido conocido de baños y cocinas y el de cubiertas o sumideros. Si una reforma ocultó una tapa o movió una conexión, anótalo y señala dónde termina cada línea según el plano, dejando identificados los puntos que aún deben comprobarse."
   }
 }
