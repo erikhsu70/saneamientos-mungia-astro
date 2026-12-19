@@ -878,5 +878,45 @@
   "/servicios/tipos-redes-saneamiento/lezama/": {
     "date": "2026-12-18",
     "visitTip": "Dibuja por separado el recorrido conocido de baños y cocinas y el de cubiertas o sumideros. Si una reforma ocultó una tapa o movió una conexión, anótalo y señala dónde termina cada línea según el plano, dejando identificados los puntos que aún deben comprobarse."
+  },
+  "/servicios/desatascos-urgentes/berango/": {
+    "date": "2026-12-19",
+    "visitTip": "Indica el primer punto por el que retornó el agua y qué aparatos o viviendas han dejado de evacuar. Si el registro se alcanza desde un jardín o una finca contigua, facilita el contacto de ese acceso y comunica los productos utilizados antes de llamar."
+  },
+  "/servicios/inspeccion-tuberias-camara-robotizada/vitoria/": {
+    "date": "2026-12-19",
+    "visitTip": "En el croquis de la inspección, identifica el registro de partida y la entrada alternativa del otro extremo. Adjunta las grabaciones anteriores con sus referencias de distancia e indica si la conducción sigue en carga, para valorar qué zonas podrían quedar ocultas."
+  },
+  "/servicios/red-saneamiento-edificio/leioa/": {
+    "date": "2026-12-19",
+    "visitTip": "Reúne los avisos por planta y señala si el fallo coincide con lluvia, uso de aparatos o funcionamiento del bombeo, si existe. Añade el plano del garaje o sótano y el contacto que dispone de las llaves para relacionar cada síntoma con su tramo."
+  },
+  "/servicios/red-saneamiento-separativa/sestao/": {
+    "date": "2026-12-19",
+    "visitTip": "Identifica en un croquis qué bajantes proceden de cubiertas y cuáles reciben descargas de baños o cocinas. Señala la reforma más reciente y los resultados de comprobaciones anteriores, sin dar por separadas las líneas únicamente porque se vean dos tuberías."
+  },
+  "/servicios/redes-locales-abastecimiento-saneamiento/lezama/": {
+    "date": "2026-12-19",
+    "visitTip": "Si una obra desplazó una acometida o tapó un registro, marca tanto su posición anterior como la actual en el plano. Distingue la red de suministro de la de evacuación y anota qué usuarios deben mantener el servicio mientras se revisan cruces y conexiones."
+  },
+  "/servicios/redes-locales-abastecimiento-saneamiento/vitoria/": {
+    "date": "2026-12-19",
+    "visitTip": "Facilita la dirección completa y la entrada de servicio que permite llegar a cada red. En el plano, diferencia abastecimiento y evacuación, identifica los cruces conocidos y relaciona las zonas que seguirán operativas con la persona que coordina sus accesos."
+  },
+  "/servicios/reparacion-bajantes-sin-obra/mundaka/": {
+    "date": "2026-12-19",
+    "visitTip": "Para un inmueble de uso esporádico, indica cuándo se detectó la humedad respecto a la reanudación de las descargas. Adjunta el vídeo disponible y la ubicación del acceso al pie de bajante, con el contacto que puede abrirlo aunque la vivienda esté vacía."
+  },
+  "/servicios/desatascos-urgentes/plentzia-mungia/": {
+    "date": "2026-12-19",
+    "visitTip": "Al llamar, concreta si el inmueble está en Plentzia o en Mungia y facilita calle, número y planta. Describe dónde comenzó el retorno y si continúa entrando agua, e identifica quién puede abrir los registros para preparar el acceso al tramo afectado."
+  },
+  "/servicios/desatrancos-urgentes/berango/": {
+    "date": "2026-12-19",
+    "visitTip": "Si el retorno aparece bajo varias viviendas, reúne los avisos y localiza a quien tiene las llaves del registro común. Cuando la salida cruza una finca colindante, indica también su acceso; informa de los productos usados y evita nuevas descargas mientras rebosa."
+  },
+  "/servicios/desatrancos-urgentes/plentzia-mungia/": {
+    "date": "2026-12-19",
+    "visitTip": "Comunica la localidad exacta, Plentzia o Mungia, junto con la dirección y el punto inicial del desbordamiento. Identifica a la persona que puede avisar a los ocupantes y abrir el cuarto o garaje donde están los registros, sin repetir descargas para probar el atasco."
   }
 }
