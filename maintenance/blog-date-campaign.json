@@ -184,6 +184,1079 @@
         "schema_posts": 10,
         "blog_listing": true
       }
+    },
+    {
+      "date": "2026-12-11",
+      "status": "completed",
+      "base_commit": "3f168c7085710c2ce6ccd58ac0a3f000b404d4d9",
+      "posts": [
+        {
+          "path": "/blog/inundaciones-tipos-y-causas-naturales/",
+          "title": "Inundaciones: Tipos y Causas Naturales",
+          "original_date": "2019-09-25T10:00:08",
+          "original_modified": "2019-09-25T10:00:08",
+          "new_modified": "2026-12-11T09:00:00+01:00"
+        },
+        {
+          "path": "/blog/fugas-de-agua/",
+          "title": "Fugas de agua",
+          "original_date": "2019-10-03T11:11:16",
+          "original_modified": "2019-10-03T11:11:16",
+          "new_modified": "2026-12-11T09:00:00+01:00"
+        },
+        {
+          "path": "/blog/la-red-de-alcantarillado/",
+          "title": "La red de alcantarillado",
+          "original_date": "2019-10-09T10:37:38",
+          "original_modified": "2019-10-09T10:37:38",
+          "new_modified": "2026-12-11T09:00:00+01:00"
+        },
+        {
+          "path": "/blog/ahorra-agua-en-casa/",
+          "title": "Ahorra agua en casa",
+          "original_date": "2019-10-22T09:54:32",
+          "original_modified": "2019-10-22T09:54:32",
+          "new_modified": "2026-12-11T09:00:00+01:00"
+        },
+        {
+          "path": "/blog/cuida-tu-fosa-septica/",
+          "title": "Cuida tu fosa séptica",
+          "original_date": "2019-10-29T09:35:02",
+          "original_modified": "2019-10-29T09:35:02",
+          "new_modified": "2026-12-11T09:00:00+01:00"
+        },
+        {
+          "path": "/blog/glosario-de-agua-y-saneamiento-i/",
+          "title": "Glosario de agua y Saneamiento I",
+          "original_date": "2019-11-05T11:23:03",
+          "original_modified": "2019-11-05T11:23:03",
+          "new_modified": "2026-12-11T09:00:00+01:00"
+        },
+        {
+          "path": "/blog/glosario-de-agua-y-saneamiento-ii/",
+          "title": "Glosario de Agua y Saneamiento II",
+          "original_date": "2019-11-13T14:04:51",
+          "original_modified": "2019-11-13T14:04:51",
+          "new_modified": "2026-12-11T09:00:00+01:00"
+        },
+        {
+          "path": "/blog/544-2/",
+          "title": "Tuberías congeladas",
+          "original_date": "2019-11-19T11:10:06",
+          "original_modified": "2019-11-25T10:39:14",
+          "new_modified": "2026-12-11T09:00:00+01:00"
+        },
+        {
+          "path": "/blog/instalacion-de-saneamiento-de-un-edificio/",
+          "title": "Instalación de saneamiento de un edificio",
+          "original_date": "2019-11-25T11:08:31",
+          "original_modified": "2019-11-25T11:12:24",
+          "new_modified": "2026-12-11T09:00:00+01:00"
+        },
+        {
+          "path": "/blog/beneficios-de-las-aguas-pluviales/",
+          "title": "Beneficios de las aguas pluviales",
+          "original_date": "2019-12-02T11:18:18",
+          "original_modified": "2019-12-02T11:18:18",
+          "new_modified": "2026-12-11T09:00:00+01:00"
+        }
+      ],
+      "production_verified": true,
+      "commit": "bb8141e4940993da0e23bdf5c8f3e153cb58e5ed",
+      "archive": "/Users/erikhsu/Documents/Codex/2026-11-12/ten/work/saneamientos_blog_20261211_122955.zip",
+      "production_verification": {
+        "verified_at": "2026-12-11T12:31:36.364212+01:00",
+        "http_200_and_exact_file_matches": 18,
+        "schema_posts": 10
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "status": "completed",
+      "base_commit": "a2a1fc5a6369dea0d7972e52b8b51449e0611e16",
+      "posts": [
+        {
+          "path": "/blog/la-calidad-del-agua-para-consumo/",
+          "title": "La calidad del agua para consumo",
+          "original_date": "2019-12-09T13:06:43",
+          "original_modified": "2022-01-07T11:40:29",
+          "new_modified": "2026-12-12T09:05:08+01:00"
+        },
+        {
+          "path": "/blog/tuberias-de-plomo-como-afectan-a-tu-salud/",
+          "title": "Tuberías de plomo: Cómo afectan a tu salud",
+          "original_date": "2019-12-16T13:13:11",
+          "original_modified": "2019-12-02T13:38:03",
+          "new_modified": "2026-12-12T09:05:08+01:00"
+        },
+        {
+          "path": "/blog/consejos-para-desatascar-tuberias/",
+          "title": "Consejos para desatascar tuberías",
+          "original_date": "2019-12-30T11:42:31",
+          "original_modified": "2020-01-03T11:45:16",
+          "new_modified": "2026-12-12T09:05:08+01:00"
+        },
+        {
+          "path": "/blog/coca-cola-como-desatascador-funciona/",
+          "title": "Coca Cola como desatascador, ¿funciona?",
+          "original_date": "2020-01-10T09:16:33",
+          "original_modified": "2020-01-10T09:16:33",
+          "new_modified": "2026-12-12T09:05:08+01:00"
+        },
+        {
+          "path": "/blog/eres-de-los-que-tira-los-posos-del-cafe-por-el-fregadero/",
+          "title": "¿Eres de los que tira los posos del café por el fregadero?",
+          "original_date": "2020-01-17T11:05:15",
+          "original_modified": "2020-01-17T11:05:15",
+          "new_modified": "2026-12-12T09:05:08+01:00"
+        },
+        {
+          "path": "/blog/sabes-por-que-las-alcantarillas-son-redondas/",
+          "title": "¿Sabes por qué las alcantarillas son redondas?",
+          "original_date": "2020-01-21T14:13:41",
+          "original_modified": "2020-01-21T14:13:41",
+          "new_modified": "2026-12-12T09:05:08+01:00"
+        },
+        {
+          "path": "/blog/las-fosas-septicas-ecologicas/",
+          "title": "Las fosas sépticas ecológicas",
+          "original_date": "2020-01-28T12:26:24",
+          "original_modified": "2020-01-28T12:26:24",
+          "new_modified": "2026-12-12T09:05:08+01:00"
+        },
+        {
+          "path": "/blog/sosa-caustica-para-desatascar-es-seguro/",
+          "title": "Sosa caústica para desatascar: ¿Es seguro?",
+          "original_date": "2020-02-05T12:37:39",
+          "original_modified": "2020-02-05T12:37:39",
+          "new_modified": "2026-12-12T09:05:08+01:00"
+        },
+        {
+          "path": "/blog/fosas-septicas-prefabricadas/",
+          "title": "Fosas sépticas prefabricadas",
+          "original_date": "2020-02-10T14:43:08",
+          "original_modified": "2020-02-10T14:43:08",
+          "new_modified": "2026-12-12T09:05:08+01:00"
+        },
+        {
+          "path": "/blog/derramar-aceite-por-el-fregadero-error/",
+          "title": "Derramar aceite por el fregadero: Error",
+          "original_date": "2020-02-21T12:28:23",
+          "original_modified": "2020-02-21T12:28:23",
+          "new_modified": "2026-12-12T09:05:08+01:00"
+        }
+      ],
+      "production_verified": true,
+      "commit": "ec0b91fc2b3983a32b85ae95f1b022a3778a6f26",
+      "archive": "/Users/erikhsu/Documents/Codex/2026-11-12/ten/work/saneamientos_blog_20261212_090515.zip",
+      "production_verification": {
+        "verified_at": "2026-12-12T09:06:08.571749+01:00",
+        "http_200_and_exact_file_matches": 18,
+        "schema_posts": 10
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "status": "completed",
+      "base_commit": "d6fb02a5cfb8bd0fcf167f18f3156fe52d3963a9",
+      "posts": [
+        {
+          "path": "/blog/fatberg-el-monstruo-de-las-alcantarillas/",
+          "title": "Fatberg, el monstruo de las alcantarillas",
+          "original_date": "2020-02-27T10:49:18",
+          "original_modified": "2020-02-27T10:49:18",
+          "new_modified": "2026-12-13T09:07:23+01:00"
+        },
+        {
+          "path": "/blog/el-derrumbe-del-vertedero-de-zaldibar-amonio-y-metales-pesados-en-al-agua/",
+          "title": "El derrumbe del vertedero de Zaldibar: Amonio y metales pesados en al agua",
+          "original_date": "2020-03-04T14:29:01",
+          "original_modified": "2020-03-04T14:29:01",
+          "new_modified": "2026-12-13T09:07:23+01:00"
+        },
+        {
+          "path": "/blog/que-contaminantes-podemos-encontrar-en-el-agua-que-bebemos-i/",
+          "title": "¿Que contaminantes podemos encontrar en el agua que bebemos? (I)",
+          "original_date": "2020-03-12T14:42:05",
+          "original_modified": "2020-03-12T14:42:05",
+          "new_modified": "2026-12-13T09:07:23+01:00"
+        },
+        {
+          "path": "/blog/que-contaminantes-podemos-encontrar-en-el-agua-que-bebemos-ii/",
+          "title": "¿Que contaminantes podemos encontrar en el agua que bebemos? (II)",
+          "original_date": "2020-03-31T13:04:25",
+          "original_modified": "2022-01-07T11:43:38",
+          "new_modified": "2026-12-13T09:07:23+01:00"
+        },
+        {
+          "path": "/blog/que-contaminantes-podemos-encontrar-en-el-agua-que-bebemos-iii/",
+          "title": "¿Que contaminantes podemos encontrar en el agua que bebemos? (III)",
+          "original_date": "2020-03-31T14:08:04",
+          "original_modified": "2020-03-31T14:08:04",
+          "new_modified": "2026-12-13T09:07:23+01:00"
+        },
+        {
+          "path": "/blog/instalaciones-de-agua-fria/",
+          "title": "Instalaciones de agua fría",
+          "original_date": "2020-04-03T08:26:36",
+          "original_modified": "2020-04-03T08:26:36",
+          "new_modified": "2026-12-13T09:07:23+01:00"
+        },
+        {
+          "path": "/blog/prevencion-de-legionelosis-i/",
+          "title": "Prevención de Legionelosis (I)",
+          "original_date": "2020-04-17T11:15:23",
+          "original_modified": "2020-04-17T11:15:23",
+          "new_modified": "2026-12-13T09:07:23+01:00"
+        },
+        {
+          "path": "/blog/prevencion-de-legionelosis-ii/",
+          "title": "Prevención de legionelosis (II)",
+          "original_date": "2020-04-27T13:08:20",
+          "original_modified": "2020-04-27T13:08:20",
+          "new_modified": "2026-12-13T09:07:23+01:00"
+        },
+        {
+          "path": "/blog/puede-una-rata-ir-por-las-alcantarillas-y-subir-a-tu-inodoro/",
+          "title": "¿Puede una rata ir por las alcantarillas y subir a tu inodoro?",
+          "original_date": "2020-04-29T14:24:23",
+          "original_modified": "2020-04-29T14:24:23",
+          "new_modified": "2026-12-13T09:07:23+01:00"
+        },
+        {
+          "path": "/blog/consejos-para-limpiar-las-tuberias-de-casa/",
+          "title": "Consejos para limpiar las tuberías de casa",
+          "original_date": "2020-05-07T12:11:25",
+          "original_modified": "2020-05-07T12:11:25",
+          "new_modified": "2026-12-13T09:07:23+01:00"
+        }
+      ],
+      "production_verified": true,
+      "commit": "b2a7654706103843d47c72c12fca6543252c3f3f",
+      "archive": "/Users/erikhsu/Documents/Codex/2026-11-12/ten/work/saneamientos_blog_20261213_090729.zip",
+      "production_verification": {
+        "verified_at": "2026-12-13T09:08:21.265183+01:00",
+        "http_200_and_exact_file_matches": 18,
+        "schema_posts": 10
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "status": "completed",
+      "base_commit": "72ad8a166bd45745c7210ddece4cac133a7c26d2",
+      "posts": [
+        {
+          "path": "/blog/el-inodoro-inteligente-que-se-limpia-solo/",
+          "title": "El inodoro inteligente que se limpia solo",
+          "original_date": "2020-05-13T10:40:33",
+          "original_modified": "2020-05-13T10:40:33",
+          "new_modified": "2026-12-14T09:15:43+01:00"
+        },
+        {
+          "path": "/blog/bacterias-para-la-fosa-septica/",
+          "title": "Bacterias para la fosa séptica",
+          "original_date": "2020-05-21T11:14:25",
+          "original_modified": "2020-05-21T11:14:25",
+          "new_modified": "2026-12-14T09:15:43+01:00"
+        },
+        {
+          "path": "/blog/como-saber-si-tu-fosa-septica-no-funciona-bien/",
+          "title": "¿Cómo saber si tu fosa séptica no funciona bien?",
+          "original_date": "2020-05-29T11:16:17",
+          "original_modified": "2020-05-21T11:30:13",
+          "new_modified": "2026-12-14T09:15:43+01:00"
+        },
+        {
+          "path": "/blog/desatascos-urgentes/",
+          "title": "Desatascos Urgentes en Vizcaya",
+          "original_date": "2020-06-05T09:48:50",
+          "original_modified": "2021-07-15T10:03:48",
+          "new_modified": "2026-12-14T09:15:43+01:00"
+        },
+        {
+          "path": "/blog/razones-por-las-que-debes-tener-una-fosa-septica/",
+          "title": "Razones por las que debes tener una fosa séptica",
+          "original_date": "2020-06-11T09:23:01",
+          "original_modified": "2020-06-11T09:23:01",
+          "new_modified": "2026-12-14T09:15:43+01:00"
+        },
+        {
+          "path": "/blog/mantenimiento-de-una-fosa-septica/",
+          "title": "Mantenimiento de una fosa séptica",
+          "original_date": "2020-06-18T09:28:52",
+          "original_modified": "2020-06-11T09:30:19",
+          "new_modified": "2026-12-14T09:15:43+01:00"
+        },
+        {
+          "path": "/blog/cuando-se-debe-vaciar-una-fosa/",
+          "title": "¿Cuándo se debe vaciar una fosa?",
+          "original_date": "2020-06-26T09:56:59",
+          "original_modified": "2020-06-26T09:56:59",
+          "new_modified": "2026-12-14T09:15:43+01:00"
+        },
+        {
+          "path": "/blog/si-tu-inodoro-pierde-agua/",
+          "title": "Si tu inodoro pierde agua…",
+          "original_date": "2020-07-01T09:29:50",
+          "original_modified": "2020-07-13T09:34:13",
+          "new_modified": "2026-12-14T09:15:43+01:00"
+        },
+        {
+          "path": "/blog/tiras-el-aceite-por-el-fregadero/",
+          "title": "¿Tiras el aceite por el fregadero?",
+          "original_date": "2020-07-08T09:36:02",
+          "original_modified": "2020-07-13T09:40:49",
+          "new_modified": "2026-12-14T09:15:43+01:00"
+        },
+        {
+          "path": "/blog/que-puedes-hacer-con-el-aceite-de-las-sartenes/",
+          "title": "¿Qúe puedes hacer con el aceite de las sartenes?",
+          "original_date": "2020-07-13T09:48:04",
+          "original_modified": "2020-07-13T09:48:04",
+          "new_modified": "2026-12-14T09:15:43+01:00"
+        }
+      ],
+      "production_verified": true,
+      "commit": "0c39eef6094dd686d02b7d23743036e3d88ef531",
+      "archive": "/Users/erikhsu/Documents/Codex/2026-11-12/ten/work/saneamientos_blog_20261214_091553.zip",
+      "production_verification": {
+        "verified_at": "2026-12-14T09:18:42.007538+01:00",
+        "http_200_and_exact_file_matches": 19,
+        "schema_posts": 10
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "status": "completed",
+      "base_commit": "a95cc48545422ac082b279e753c4547bd1c3f6c1",
+      "posts": [
+        {
+          "path": "/blog/curiosidades-sobre-el-agua-i/",
+          "title": "Curiosidades sobre el agua (I)",
+          "original_date": "2020-07-30T10:35:47",
+          "original_modified": "2020-07-16T10:50:32",
+          "new_modified": "2026-12-16T09:05:44+01:00"
+        },
+        {
+          "path": "/blog/curiosidades-sobre-el-agua-ii/",
+          "title": "Curiosidades sobre el agua (II)",
+          "original_date": "2020-08-01T10:50:51",
+          "original_modified": "2020-07-16T11:05:23",
+          "new_modified": "2026-12-16T09:05:44+01:00"
+        },
+        {
+          "path": "/blog/mascarillas-desechables-por-el-inodoro/",
+          "title": "¿Mascarillas desechables por el inodoro?",
+          "original_date": "2020-08-10T12:24:32",
+          "original_modified": "2020-09-03T12:30:04",
+          "new_modified": "2026-12-16T09:05:44+01:00"
+        },
+        {
+          "path": "/blog/la-reutilizacion-o-reciclaje-del-agua/",
+          "title": "La Reutilización o Reciclaje del Agua",
+          "original_date": "2020-08-20T12:30:58",
+          "original_modified": "2020-09-03T12:35:16",
+          "new_modified": "2026-12-16T09:05:44+01:00"
+        },
+        {
+          "path": "/blog/tapa-del-inodoro-curiosidades/",
+          "title": "Tapa del inodoro: Curiosidades",
+          "original_date": "2020-08-31T12:36:31",
+          "original_modified": "2020-09-03T12:43:54",
+          "new_modified": "2026-12-16T09:05:44+01:00"
+        },
+        {
+          "path": "/blog/que-dicen-de-nosotros-las-aguas-residuales/",
+          "title": "¿Qué dicen de nosotros las aguas residuales?",
+          "original_date": "2020-09-07T14:39:07",
+          "original_modified": "2020-09-30T14:42:48",
+          "new_modified": "2026-12-16T09:05:44+01:00"
+        },
+        {
+          "path": "/blog/ventajas-de-las-camaras-robotizadas/",
+          "title": "Ventajas de las cámaras robotizadas",
+          "original_date": "2020-09-15T14:09:46",
+          "original_modified": "2020-09-30T14:18:13",
+          "new_modified": "2026-12-16T09:05:44+01:00"
+        },
+        {
+          "path": "/blog/inodoros-inclinados/",
+          "title": "Inodoros Inclinados",
+          "original_date": "2020-09-23T09:07:30",
+          "original_modified": "2020-09-23T09:07:30",
+          "new_modified": "2026-12-16T09:05:44+01:00"
+        },
+        {
+          "path": "/blog/por-que-la-mejor-opcion-es-llamar-a-una-empresa-de-desatascos/",
+          "title": "¿Por qué la mejor opción es llamar a una empresa de desatascos?",
+          "original_date": "2020-09-30T14:05:14",
+          "original_modified": "2020-09-30T14:05:14",
+          "new_modified": "2026-12-16T09:05:44+01:00"
+        },
+        {
+          "path": "/blog/inspeccion-de-tuberias-lo-que-necesitas-saber/",
+          "title": "Inspección de tuberías, lo que necesitas saber",
+          "original_date": "2020-10-09T09:07:10",
+          "original_modified": "2020-10-09T09:07:10",
+          "new_modified": "2026-12-16T09:05:44+01:00"
+        }
+      ],
+      "production_verified": true,
+      "commit": "030657d837937726f1105064c9458adc5a8550a8",
+      "archive": "/Users/erikhsu/Documents/Codex/2026-11-12/ten/work/saneamientos_blog_20261216_090550.zip",
+      "production_verification": {
+        "verified_at": "2026-12-16T09:06:52.213752+01:00",
+        "http_200_and_exact_file_matches": 19,
+        "schema_posts": 10
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "status": "completed",
+      "base_commit": "d19c38d4003e8eb18689dc1b399f55bb7417b664",
+      "posts": [
+        {
+          "path": "/blog/desatascos-24-horas/",
+          "title": "Desatascos 24 horas",
+          "original_date": "2020-10-16T10:14:28",
+          "original_modified": "2021-07-15T10:08:21",
+          "new_modified": "2026-12-17T08:57:54+01:00"
+        },
+        {
+          "path": "/blog/el-problema-de-las-aguas-negras/",
+          "title": "El problema de las aguas negras",
+          "original_date": "2020-10-23T10:16:15",
+          "original_modified": "2020-10-23T10:16:15",
+          "new_modified": "2026-12-17T08:57:54+01:00"
+        },
+        {
+          "path": "/blog/reutilizacion-de-aguas-negras/",
+          "title": "Reutilización de aguas negras",
+          "original_date": "2020-10-30T11:01:29",
+          "original_modified": "2020-10-30T11:01:29",
+          "new_modified": "2026-12-17T08:57:54+01:00"
+        },
+        {
+          "path": "/blog/aguas-residuales-usos/",
+          "title": "Aguas Residuales: Usos",
+          "original_date": "2020-11-06T10:58:53",
+          "original_modified": "2020-11-06T10:58:53",
+          "new_modified": "2026-12-17T08:57:54+01:00"
+        },
+        {
+          "path": "/blog/como-se-desarrolla-el-proceso-de-limpieza-de-una-fosa-septica/",
+          "title": "Desarrollo de proceso de limpieza de fosa séptica con camiones",
+          "original_date": "2020-11-13T09:10:22",
+          "original_modified": "2021-10-13T11:46:47",
+          "new_modified": "2026-12-17T08:57:54+01:00"
+        },
+        {
+          "path": "/blog/como-funciona-un-camion-cuba/",
+          "title": "¿Cómo funciona un Camión Cuba?",
+          "original_date": "2020-11-19T15:29:28",
+          "original_modified": "2020-11-19T15:29:28",
+          "new_modified": "2026-12-17T08:57:54+01:00"
+        },
+        {
+          "path": "/blog/sistemas-de-saneamiento/",
+          "title": "Sistemas de Saneamiento",
+          "original_date": "2020-11-27T10:32:53",
+          "original_modified": "2020-11-27T10:32:53",
+          "new_modified": "2026-12-17T08:57:54+01:00"
+        },
+        {
+          "path": "/blog/la-crisis-del-agua-i/",
+          "title": "La crisis del agua (I)",
+          "original_date": "2020-12-05T10:34:50",
+          "original_modified": "2020-11-27T10:54:40",
+          "new_modified": "2026-12-17T08:57:54+01:00"
+        },
+        {
+          "path": "/blog/la-crisis-del-agua-ii/",
+          "title": "La Crisis del Agua (II)",
+          "original_date": "2020-12-11T10:55:17",
+          "original_modified": "2020-11-27T11:14:22",
+          "new_modified": "2026-12-17T08:57:54+01:00"
+        },
+        {
+          "path": "/blog/sabes-como-funciona-una-planta-de-tratamiento-de-agua-residual/",
+          "title": "¿Sabes cómo funciona una planta de tratamiento de agua residual?",
+          "original_date": "2020-12-23T14:24:23",
+          "original_modified": "2020-12-23T14:24:23",
+          "new_modified": "2026-12-17T08:57:54+01:00"
+        }
+      ],
+      "production_verified": true,
+      "commit": "e8b3267f31a86bcd689d8a42588c2b2c8f506839",
+      "archive": "/Users/erikhsu/Documents/Codex/2026-11-12/ten/work/saneamientos_blog_20261217_085800.zip",
+      "production_verification": {
+        "verified_at": "2026-12-17T08:58:58.309684+01:00",
+        "http_200_and_exact_file_matches": 18,
+        "schema_posts": 10
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "status": "completed",
+      "base_commit": "ba1c28b682009ba4bd91e1c966ae2943b597db99",
+      "posts": [
+        {
+          "path": "/blog/consejos-para-elegir-un-filtro-de-agua/",
+          "title": "Consejos para elegir un filtro de agua",
+          "original_date": "2020-12-31T07:35:52",
+          "original_modified": "2020-12-31T07:35:52",
+          "new_modified": "2026-12-18T09:07:33+01:00"
+        },
+        {
+          "path": "/blog/por-que-es-importante-realizar-pruebas-de-estanqueidad/",
+          "title": "¿Por qué es importante realizar pruebas de estanqueidad?",
+          "original_date": "2021-01-08T14:41:41",
+          "original_modified": "2021-01-08T14:41:41",
+          "new_modified": "2026-12-18T09:07:33+01:00"
+        },
+        {
+          "path": "/blog/sistemas-para-reducir-el-consumo-de-agua-del-inodoro/",
+          "title": "Sistemas para reducir el consumo de agua del inodoro",
+          "original_date": "2021-01-15T14:09:09",
+          "original_modified": "2021-01-15T14:09:09",
+          "new_modified": "2026-12-18T09:07:33+01:00"
+        },
+        {
+          "path": "/blog/la-importancia-de-limpiar-periodicamente-las-arquetas/",
+          "title": "La importancia de limpiar periódicamente las arquetas",
+          "original_date": "2021-01-22T16:27:08",
+          "original_modified": "2021-01-22T16:27:08",
+          "new_modified": "2026-12-18T09:07:33+01:00"
+        },
+        {
+          "path": "/blog/las-diferentes-clases-de-alcantarillado/",
+          "title": "Las diferentes clases de alcantarillado",
+          "original_date": "2021-01-29T19:58:35",
+          "original_modified": "2021-01-29T19:58:35",
+          "new_modified": "2026-12-18T09:07:33+01:00"
+        },
+        {
+          "path": "/blog/colectoresdeagua/",
+          "title": "Los colectores de agua",
+          "original_date": "2021-02-05T13:58:42",
+          "original_modified": "2021-02-05T13:58:42",
+          "new_modified": "2026-12-18T09:07:33+01:00"
+        },
+        {
+          "path": "/blog/reparacion-de-tuberias-sin-zanja/",
+          "title": "Reparación de tuberías sin zanja",
+          "original_date": "2021-02-12T12:33:28",
+          "original_modified": "2021-02-12T12:33:28",
+          "new_modified": "2026-12-18T09:07:33+01:00"
+        },
+        {
+          "path": "/blog/formas-sencillas-de-ahorrar-agua/",
+          "title": "Formas sencillas de ahorrar agua",
+          "original_date": "2021-02-19T13:25:27",
+          "original_modified": "2021-02-19T13:25:27",
+          "new_modified": "2026-12-18T09:07:33+01:00"
+        },
+        {
+          "path": "/blog/sabes-a-donde-va-el-agua-que-tiramos-desde-nuestras-casas/",
+          "title": "¿Sabes a donde va el agua que tiramos desde nuestras casas?",
+          "original_date": "2021-02-26T18:50:48",
+          "original_modified": "2021-02-26T18:50:48",
+          "new_modified": "2026-12-18T09:07:33+01:00"
+        },
+        {
+          "path": "/blog/mal-olor-de-tuberias-en-tu-hogar/",
+          "title": "Mal olor de tuberías en tu hogar",
+          "original_date": "2021-03-05T10:24:32",
+          "original_modified": "2021-09-23T08:48:35",
+          "new_modified": "2026-12-18T09:07:33+01:00"
+        }
+      ],
+      "production_verified": true,
+      "commit": "2721420620dd11a0146d8240822c299211c67957",
+      "archive": "/Users/erikhsu/Documents/Codex/2026-11-12/ten/work/saneamientos_blog_20261218_090740.zip",
+      "production_verification": {
+        "verified_at": "2026-12-18T09:09:38.268195+01:00",
+        "http_200_and_exact_file_matches": 19,
+        "schema_posts": 10
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "status": "completed",
+      "base_commit": "806ebd91afcaf9c0edae0aec95805081924d05c9",
+      "posts": [
+        {
+          "path": "/blog/como-actuar-ante-una-rotura-de-tuberias/",
+          "title": "¿Cómo actuar ante una rotura de tuberías?",
+          "original_date": "2021-03-12T10:28:19",
+          "original_modified": "2021-09-23T08:49:17",
+          "new_modified": "2026-12-19T08:59:24+01:00"
+        },
+        {
+          "path": "/blog/como-podemos-evitar-atascos-en-las-tuberias/",
+          "title": "¿Cómo podemos evitar atascos en las tuberías?",
+          "original_date": "2021-03-19T10:31:57",
+          "original_modified": "2021-09-23T08:49:58",
+          "new_modified": "2026-12-19T08:59:24+01:00"
+        },
+        {
+          "path": "/blog/limpieza-de-alcantarillado/",
+          "title": "Limpieza de alcantarillado",
+          "original_date": "2021-03-26T10:33:45",
+          "original_modified": "2021-09-23T08:50:21",
+          "new_modified": "2026-12-19T08:59:24+01:00"
+        },
+        {
+          "path": "/blog/conoces-todos-los-problemas-que-pueden-generar-las-toallitas/",
+          "title": "¿Conoces todos los problemas que pueden generar las toallitas?",
+          "original_date": "2021-04-02T10:33:56",
+          "original_modified": "2021-09-23T08:50:40",
+          "new_modified": "2026-12-19T08:59:24+01:00"
+        },
+        {
+          "path": "/blog/se-puede-evitar-la-rotura-de-las-bajantes/",
+          "title": "¿Se puede evitar la rotura de las bajantes?",
+          "original_date": "2021-04-09T11:05:08",
+          "original_modified": "2021-09-23T08:51:34",
+          "new_modified": "2026-12-19T08:59:24+01:00"
+        },
+        {
+          "path": "/blog/instalacion-de-una-fosa-septica/",
+          "title": "Instalación de una fosa séptica",
+          "original_date": "2021-04-16T12:32:06",
+          "original_modified": "2021-09-23T08:51:45",
+          "new_modified": "2026-12-19T08:59:24+01:00"
+        },
+        {
+          "path": "/blog/tuberias-danadas-como-podemos-evitarlas/",
+          "title": "Tuberías dañadas ¿Cómo podemos evitarlas?",
+          "original_date": "2021-04-23T13:23:54",
+          "original_modified": "2021-09-23T08:52:07",
+          "new_modified": "2026-12-19T08:59:24+01:00"
+        },
+        {
+          "path": "/blog/sifon-la-importancia-de-su-mantenimiento/",
+          "title": "Sifón, la importancia de su mantenimiento",
+          "original_date": "2021-05-07T08:05:14",
+          "original_modified": "2021-09-23T08:53:09",
+          "new_modified": "2026-12-19T08:59:24+01:00"
+        },
+        {
+          "path": "/blog/rotura-en-una-bajante-comunitaria/",
+          "title": "Causas de rotura en bajante comunitaria",
+          "original_date": "2021-05-14T13:02:47",
+          "original_modified": "2021-09-23T08:53:18",
+          "new_modified": "2026-12-19T08:59:24+01:00"
+        },
+        {
+          "path": "/blog/rotura-de-tuberias-en-verano/",
+          "title": "Evita roturas en tus tuberías este verano",
+          "original_date": "2021-05-21T13:34:11",
+          "original_modified": "2021-09-23T08:53:30",
+          "new_modified": "2026-12-19T08:59:24+01:00"
+        }
+      ],
+      "production_verified": true,
+      "commit": "411072a7978584b32e9acfd43d82b616fc880939",
+      "archive": "/Users/erikhsu/Documents/Codex/2026-11-12/ten/work/saneamientos_blog_20261219_085931.zip",
+      "production_verification": {
+        "verified_at": "2026-12-19T09:00:32.995199+01:00",
+        "http_200_and_exact_file_matches": 19,
+        "schema_posts": 10
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "status": "completed",
+      "base_commit": "e659222d7b486a1fe236c59102929b3194f5171e",
+      "posts": [
+        {
+          "path": "/blog/anulacion-de-una-fosa-septica/",
+          "title": "¿Cómo se realiza una anulación de una fosa séptica?",
+          "original_date": "2021-05-28T07:09:00",
+          "original_modified": "2021-09-23T08:54:01",
+          "new_modified": "2026-12-20T09:03:59+01:00"
+        },
+        {
+          "path": "/blog/el-peligro-de-reutilizar-las-aguas-negras/",
+          "title": "El peligro de reutilizar las aguas negras",
+          "original_date": "2021-06-04T07:47:53",
+          "original_modified": "2021-09-23T08:54:58",
+          "new_modified": "2026-12-20T09:03:59+01:00"
+        },
+        {
+          "path": "/blog/mantenimiento-del-alcantarillado/",
+          "title": "Mantenimiento del alcantarillado",
+          "original_date": "2021-06-11T07:49:11",
+          "original_modified": "2021-09-23T08:55:07",
+          "new_modified": "2026-12-20T09:03:59+01:00"
+        },
+        {
+          "path": "/blog/tu-cisterna-pierde-agua/",
+          "title": "¿Tu cisterna pierde agua?",
+          "original_date": "2021-06-18T12:17:39",
+          "original_modified": "2021-09-23T08:56:15",
+          "new_modified": "2026-12-20T09:03:59+01:00"
+        },
+        {
+          "path": "/blog/elementos-en-instalacion-de-saneamiento/",
+          "title": "Elementos en instalación de saneamiento",
+          "original_date": "2021-06-25T09:10:43",
+          "original_modified": "2021-09-23T08:56:27",
+          "new_modified": "2026-12-20T09:03:59+01:00"
+        },
+        {
+          "path": "/blog/consejos-para-desatascar-la-ducha-facilmente/",
+          "title": "Consejos para desatascar la ducha fácilmente",
+          "original_date": "2021-07-02T07:35:14",
+          "original_modified": "2021-09-23T08:56:40",
+          "new_modified": "2026-12-20T09:03:59+01:00"
+        },
+        {
+          "path": "/blog/tu-fosa-septica-tiene-el-tanque-lleno/",
+          "title": "¿Tu fosa séptica tiene el tanque lleno?",
+          "original_date": "2021-07-09T12:49:11",
+          "original_modified": "2021-09-23T08:56:52",
+          "new_modified": "2026-12-20T09:03:59+01:00"
+        },
+        {
+          "path": "/blog/pozo-septico-y-fosa-septica-es-lo-mismo/",
+          "title": "¿Pozo séptico y fosa séptica es lo mismo?",
+          "original_date": "2021-07-16T07:18:34",
+          "original_modified": "2021-09-23T08:57:04",
+          "new_modified": "2026-12-20T09:03:59+01:00"
+        },
+        {
+          "path": "/blog/fosas-septicas-diferentes-tipos/",
+          "title": "Fosas sépticas, diferentes tipos",
+          "original_date": "2021-07-23T11:28:42",
+          "original_modified": "2021-09-23T08:57:15",
+          "new_modified": "2026-12-20T09:03:59+01:00"
+        },
+        {
+          "path": "/blog/red-de-alcantarillado-problemas-mas-comunes/",
+          "title": "Red de alcantarillado, problemas más comunes",
+          "original_date": "2021-08-06T11:56:16",
+          "original_modified": "2021-09-23T08:57:35",
+          "new_modified": "2026-12-20T09:03:59+01:00"
+        }
+      ],
+      "production_verified": true,
+      "commit": "48d71d282fce87c6648c093b838f4ce8fef8414d",
+      "archive": "/Users/erikhsu/Documents/Codex/2026-11-12/ten/work/saneamientos_blog_20261220_090404.zip",
+      "production_verification": {
+        "verified_at": "2026-12-20T09:05:04.063856+01:00",
+        "http_200_and_exact_file_matches": 19,
+        "schema_posts": 10
+      }
     }
-  ]
+  ],
+  "queue": [
+    "/blog/nuevo-metodo-hoverline/",
+    "/blog/sukalki-historia-sabor/",
+    "/blog/monstruo-las-toallitas/",
+    "/blog/356-2/",
+    "/blog/smagua-2017-salon-internacional-del-agua-y-el-riego/",
+    "/blog/ro-ka-tech-2017-feria-comercial-tuberias-desagues-servicios-industriales/",
+    "/blog/saneamientos-mungia-patrocina-la-la-san-silvestre-bilbao-2017/",
+    "/blog/que-es-una-fosa-septica-y-como-funciona/",
+    "/blog/residuos-organicos-e-inorganicos-en-las-alcantarillas/",
+    "/blog/bacterias-en-las-tuberias/",
+    "/blog/ventajas-de-realizar-inspeccion-de-tuberias-con-camara-robotizada/",
+    "/blog/como-se-realiza-una-prueba-de-estanqueidad/",
+    "/blog/tipos-de-arquetas-y-su-funcion/",
+    "/blog/el-mal-olor-en-las-tuberias/",
+    "/blog/vaciado-de-fosas/",
+    "/blog/sosa-caustica-para-desatascar-tuberias-peligros-e-inconvenientes/",
+    "/blog/la-unidad-de-subsuelo/",
+    "/blog/el-subsuelo-de-las-ciudades/",
+    "/blog/aguas-residuales/",
+    "/blog/wc-atascado/",
+    "/blog/inundaciones-tipos-y-causas-naturales/",
+    "/blog/fugas-de-agua/",
+    "/blog/la-red-de-alcantarillado/",
+    "/blog/ahorra-agua-en-casa/",
+    "/blog/cuida-tu-fosa-septica/",
+    "/blog/glosario-de-agua-y-saneamiento-i/",
+    "/blog/glosario-de-agua-y-saneamiento-ii/",
+    "/blog/544-2/",
+    "/blog/instalacion-de-saneamiento-de-un-edificio/",
+    "/blog/beneficios-de-las-aguas-pluviales/",
+    "/blog/la-calidad-del-agua-para-consumo/",
+    "/blog/tuberias-de-plomo-como-afectan-a-tu-salud/",
+    "/blog/consejos-para-desatascar-tuberias/",
+    "/blog/coca-cola-como-desatascador-funciona/",
+    "/blog/eres-de-los-que-tira-los-posos-del-cafe-por-el-fregadero/",
+    "/blog/sabes-por-que-las-alcantarillas-son-redondas/",
+    "/blog/las-fosas-septicas-ecologicas/",
+    "/blog/sosa-caustica-para-desatascar-es-seguro/",
+    "/blog/fosas-septicas-prefabricadas/",
+    "/blog/derramar-aceite-por-el-fregadero-error/",
+    "/blog/fatberg-el-monstruo-de-las-alcantarillas/",
+    "/blog/el-derrumbe-del-vertedero-de-zaldibar-amonio-y-metales-pesados-en-al-agua/",
+    "/blog/que-contaminantes-podemos-encontrar-en-el-agua-que-bebemos-i/",
+    "/blog/que-contaminantes-podemos-encontrar-en-el-agua-que-bebemos-ii/",
+    "/blog/que-contaminantes-podemos-encontrar-en-el-agua-que-bebemos-iii/",
+    "/blog/instalaciones-de-agua-fria/",
+    "/blog/prevencion-de-legionelosis-i/",
+    "/blog/prevencion-de-legionelosis-ii/",
+    "/blog/puede-una-rata-ir-por-las-alcantarillas-y-subir-a-tu-inodoro/",
+    "/blog/consejos-para-limpiar-las-tuberias-de-casa/",
+    "/blog/el-inodoro-inteligente-que-se-limpia-solo/",
+    "/blog/bacterias-para-la-fosa-septica/",
+    "/blog/como-saber-si-tu-fosa-septica-no-funciona-bien/",
+    "/blog/desatascos-urgentes/",
+    "/blog/razones-por-las-que-debes-tener-una-fosa-septica/",
+    "/blog/mantenimiento-de-una-fosa-septica/",
+    "/blog/cuando-se-debe-vaciar-una-fosa/",
+    "/blog/si-tu-inodoro-pierde-agua/",
+    "/blog/tiras-el-aceite-por-el-fregadero/",
+    "/blog/que-puedes-hacer-con-el-aceite-de-las-sartenes/",
+    "/blog/curiosidades-sobre-el-agua-i/",
+    "/blog/curiosidades-sobre-el-agua-ii/",
+    "/blog/mascarillas-desechables-por-el-inodoro/",
+    "/blog/la-reutilizacion-o-reciclaje-del-agua/",
+    "/blog/tapa-del-inodoro-curiosidades/",
+    "/blog/que-dicen-de-nosotros-las-aguas-residuales/",
+    "/blog/ventajas-de-las-camaras-robotizadas/",
+    "/blog/inodoros-inclinados/",
+    "/blog/por-que-la-mejor-opcion-es-llamar-a-una-empresa-de-desatascos/",
+    "/blog/inspeccion-de-tuberias-lo-que-necesitas-saber/",
+    "/blog/desatascos-24-horas/",
+    "/blog/el-problema-de-las-aguas-negras/",
+    "/blog/reutilizacion-de-aguas-negras/",
+    "/blog/aguas-residuales-usos/",
+    "/blog/como-se-desarrolla-el-proceso-de-limpieza-de-una-fosa-septica/",
+    "/blog/como-funciona-un-camion-cuba/",
+    "/blog/sistemas-de-saneamiento/",
+    "/blog/la-crisis-del-agua-i/",
+    "/blog/la-crisis-del-agua-ii/",
+    "/blog/sabes-como-funciona-una-planta-de-tratamiento-de-agua-residual/",
+    "/blog/consejos-para-elegir-un-filtro-de-agua/",
+    "/blog/por-que-es-importante-realizar-pruebas-de-estanqueidad/",
+    "/blog/sistemas-para-reducir-el-consumo-de-agua-del-inodoro/",
+    "/blog/la-importancia-de-limpiar-periodicamente-las-arquetas/",
+    "/blog/las-diferentes-clases-de-alcantarillado/",
+    "/blog/colectoresdeagua/",
+    "/blog/reparacion-de-tuberias-sin-zanja/",
+    "/blog/formas-sencillas-de-ahorrar-agua/",
+    "/blog/sabes-a-donde-va-el-agua-que-tiramos-desde-nuestras-casas/",
+    "/blog/mal-olor-de-tuberias-en-tu-hogar/",
+    "/blog/como-actuar-ante-una-rotura-de-tuberias/",
+    "/blog/como-podemos-evitar-atascos-en-las-tuberias/",
+    "/blog/limpieza-de-alcantarillado/",
+    "/blog/conoces-todos-los-problemas-que-pueden-generar-las-toallitas/",
+    "/blog/se-puede-evitar-la-rotura-de-las-bajantes/",
+    "/blog/instalacion-de-una-fosa-septica/",
+    "/blog/tuberias-danadas-como-podemos-evitarlas/",
+    "/blog/sifon-la-importancia-de-su-mantenimiento/",
+    "/blog/rotura-en-una-bajante-comunitaria/",
+    "/blog/rotura-de-tuberias-en-verano/",
+    "/blog/anulacion-de-una-fosa-septica/",
+    "/blog/el-peligro-de-reutilizar-las-aguas-negras/",
+    "/blog/mantenimiento-del-alcantarillado/",
+    "/blog/tu-cisterna-pierde-agua/",
+    "/blog/elementos-en-instalacion-de-saneamiento/",
+    "/blog/consejos-para-desatascar-la-ducha-facilmente/",
+    "/blog/tu-fosa-septica-tiene-el-tanque-lleno/",
+    "/blog/pozo-septico-y-fosa-septica-es-lo-mismo/",
+    "/blog/fosas-septicas-diferentes-tipos/",
+    "/blog/red-de-alcantarillado-problemas-mas-comunes/",
+    "/blog/cisterna-mecanismos-de-descarga/",
+    "/blog/purgar-las-tuberias/",
+    "/blog/agua-dura/",
+    "/blog/aguas-duras-tuberias/",
+    "/blog/evitar-congelen-tuberias/",
+    "/blog/que-hacer-si-tus-tuberias-se-congelan/",
+    "/blog/cuidados-fosa-septica/",
+    "/blog/tuberia-comun-privativa/",
+    "/blog/conoces-los-desatascadores-mas-empleados/",
+    "/blog/como-hacer-fosa-septica-tipos/",
+    "/blog/pruebas-estanqueidad/",
+    "/blog/descalcificar-tuberias/",
+    "/blog/cambiar-contador-de-agua/",
+    "/blog/fosas-septicas-aspectos-a-tener-en-cuenta/",
+    "/blog/todo-debes-saber-fosas-septicas/",
+    "/blog/malos-olores-canerias/",
+    "/blog/mantenimiento-preventivo-de-alcantarillado/",
+    "/blog/desatasco-y-limpieza-de-tuberias/",
+    "/blog/importancia-arquetas/",
+    "/blog/para-que-sirve-una-prueba-de-estanqueidad/",
+    "/blog/origenes-alcantarillado/",
+    "/blog/como-desatascar-una-alcantarilla/",
+    "/blog/por-que-se-atascan-las-tuberias-de-mi-casa/",
+    "/blog/desatascos-con-camion-cuba/",
+    "/blog/que-fosa-septica-necesito/",
+    "/blog/cada-cuanto-tiempo-se-debe-limpiar-una-arqueta-sifonica/",
+    "/blog/fresado-tuberias/",
+    "/blog/localizar-arquetas-ocultas/",
+    "/blog/componentes-alcantarillado/",
+    "/blog/detectar-rotura-tuberias/",
+    "/blog/por-que-realizar-una-limpieza-de-alcantarillado/",
+    "/blog/seguro-hogar-cubre-desatasco/",
+    "/blog/que-es-la-instalacion-de-saneamiento-de-un-edificio-para-que-sirve/",
+    "/blog/importancia-limpiar-filtro-grifo/",
+    "/blog/como-cuidar-fosa-septica/",
+    "/blog/planta-de-tratamiento-de-aguas-residuales/",
+    "/blog/beneficios-de-la-instalacion-de-una-fosa-septica/",
+    "/blog/ventilacion-fosas-septicas/",
+    "/blog/arqueta-sifonica-saneamiento-que-es-para-que-sirve/",
+    "/blog/como-localizar-fosa-septica-oculta/",
+    "/blog/productos-limpieza-no-adecuados-fosa-septica/",
+    "/blog/importancia-servicio-desatascos-ciudad/",
+    "/blog/fugas-tuberias-por-que-se-producen/",
+    "/blog/aguas-residuales-comunidades-propietarios-como-gestionan/",
+    "/blog/partes-fosa-septica/",
+    "/blog/como-limpian-arquetas/",
+    "/blog/consejos-cuidar-tierra/",
+    "/blog/buscas-empresa-de-desatascos-urgentes/",
+    "/blog/bacterias-fosas-septicas/",
+    "/blog/la-importancia-limpieza-del-alcantarillado/",
+    "/blog/empresa-inspeccion-tuberias/",
+    "/blog/fosas-septicas-hormigon/",
+    "/blog/mi-fosa-septica-esta-atascada/",
+    "/blog/limpiar-fosas-septicas/",
+    "/blog/por-que-silban-las-tuberias/",
+    "/blog/la-importancia-del-mantenimiento-del-alcantarillado/",
+    "/blog/la-normativa-de-las-fosas-septicas/",
+    "/blog/conoces-las-fosas-septicas-prefabricadas/",
+    "/blog/reparacion-de-bajantes/",
+    "/blog/ventajas-robot-para-inspeccion-tuberias/",
+    "/blog/rehabilitacion-tuberias-sin-zanja-cuales-son-ventajas/",
+    "/blog/que-es-un-activador-biologico/",
+    "/blog/como-tener-una-instalacion-de-saneamiento-eficiente-energeticamente/",
+    "/blog/que-hacer-no-huela-una-arqueta/",
+    "/blog/las-fosas-septicas-funcionan-solas/",
+    "/blog/instalacion-red-de-saneamiento-urbano/",
+    "/blog/funcion-de-las-arquetas/",
+    "/blog/depuracion-de-aguas-residuales/",
+    "/blog/cuando-se-debe-limpiar-el-alcantarillado/",
+    "/blog/fosa-septica-llena-de-agua-de-lluvia/",
+    "/blog/micro-estacion-domestica/",
+    "/blog/cuantos-tipos-arquetas-existen/",
+    "/blog/accesorios-para-la-fosa-septica/",
+    "/blog/quien-arregla-bajantes-edificio-comunitario/",
+    "/blog/por-que-es-importante-el-sifon/",
+    "/blog/sabes-que-es-un-imbornal/",
+    "/blog/cuanto-puede-costar-arreglar-bajante/",
+    "/blog/raices-alcantarillado/",
+    "/blog/como-funciona-saneamiento/",
+    "/blog/salida-de-agua-en-fosa-septica/",
+    "/blog/como-se-limpia-la-arqueta/",
+    "/blog/como-limpiar-una-fosa-septica/",
+    "/blog/desatasco-de-tuberias/",
+    "/blog/como-cambiar-las-bajantes/",
+    "/blog/cuando-realizar-una-prueba-de-estanqueidad/",
+    "/blog/inspeccion-tuberias-camara/",
+    "/blog/tuberias-por-que-se-ensucian/",
+    "/blog/cuando-cambiar-bajantes/",
+    "/blog/rotura-de-bajante-que-hacer/",
+    "/blog/quieres-mejorar-el-estado-de-tus-tuberias/",
+    "/blog/sabes-que-es-la-oxidacion-total/",
+    "/blog/cuanto-cuesta-una-fosa-septica/",
+    "/blog/ventajas-desventajas-fosas-septicas/",
+    "/blog/por-que-sale-mal-olor-de-tus-tuberias/",
+    "/blog/en-que-ayuda-el-mantenimiento-de-arquetas/",
+    "/blog/pruebas-de-estanqueidad/",
+    "/blog/tipos-fosa-septica/",
+    "/blog/sabes-que-es-una-acometida-de-saneamiento/",
+    "/blog/que-es-fosa-septica-prefabricada/",
+    "/blog/limpiar-una-bajante-obstruida/",
+    "/blog/la-importancia-de-descalcificar-las-tuberias/",
+    "/blog/como-desatascar-inodoro/",
+    "/blog/sabes-como-funciona-la-inspeccion-de-tuberias/",
+    "/blog/estas-pensando-en-instalar-una-fosa-septica/",
+    "/blog/como-funciona-una-planta-de-tratamiento-de-aguas/",
+    "/blog/se-han-congelado-tus-tuberias-que-puedes-hacer/",
+    "/blog/multas-por-fosa-septica-evitalas-acudiendo-tecnicos-especializados/",
+    "/blog/sabes-como-trabaja-un-camion-cuba/",
+    "/blog/evita-que-tus-tuberias-se-congelen/",
+    "/blog/como-instalar-fosa-septica/",
+    "/blog/como-ahorrar-agua/",
+    "/blog/evita-malos-olores/",
+    "/blog/que-es-una-red-de-saneamiento/",
+    "/blog/como-se-lleva-a-cabo-una-anulacion-de-una-fosa-septica/",
+    "/blog/el-mantenimiento-del-alcantarillado/",
+    "/blog/que-es-una-arqueta/",
+    "/blog/por-que-deberias-purgar-tus-tuberias/",
+    "/blog/importantes-tapas-de-arqueta/",
+    "/blog/tu-fosa-septica-esta-llena/",
+    "/blog/problemas-mas-habituales-en-el-alcantarillado/",
+    "/blog/el-agua-dura-en-las-tuberias/",
+    "/blog/tipos-de-tuberias-de-agua/",
+    "/blog/como-mantener-un-sistema-de-saneamiento-eficiente-consejos-para-el-cuidado-de-fosas-septicas/",
+    "/blog/desatascos-soluciones-rapidas-y-eficientes-para-resolver-problemas-de-obstruccion/",
+    "/blog/que-son-las-aguas-pluviales/",
+    "/blog/la-importancia-de-la-limpieza-de-alcantarillado/",
+    "/blog/sistemas-de-tratamiento-de-aguas-residuales/",
+    "/blog/que-es-un-pozo-septico/",
+    "/blog/consejos-para-prevenir-problemas-de-humedades-en-el-hogar/",
+    "/blog/que-es-una-bomba-hidraulica/",
+    "/blog/la-importancia-de-la-inspeccion-de-tuberias-deteccion-temprana-de-problemas/",
+    "/blog/soluciones-sostenibles-para-la-gestion-de-aguas-pluviales/",
+    "/blog/mantenimiento-adecuado-de-fosas-septicas-garantizando-un-funcionamiento-eficiente/",
+    "/blog/que-es-la-huella-hidrica/",
+    "/blog/que-es-riego-por-goteo/",
+    "/blog/el-papel-de-la-tecnologia-en-la-industria-del-saneamiento-avances-y-beneficios/",
+    "/blog/como-recoger-agua-de-lluvia/",
+    "/blog/la-importancia-de-la-capacitacion-para-los-profesionales-de-saneamiento/",
+    "/blog/saneamiento-ecologico-soluciones-sostenibles/",
+    "/blog/desatascos-en-situaciones-de-emergencia/",
+    "/blog/sanciones-relacionadas-con-las-fosas-septicas/",
+    "/blog/beneficios-de-la-limpieza-de-alcantarillado-y-su-impacto-en-la-prevencion-de-inundaciones/",
+    "/blog/sistemas-septicos-vs-sistemas-de-alcantarillado-publico-cual-es-la-mejor-opcion-para-tu-propiedad/",
+    "/blog/la-importancia-de-la-inspeccion-de-tuberias-con-camaras-de-video-para-la-deteccion-temprana-de-problemas/",
+    "/blog/que-son-las-aguas-grises/",
+    "/blog/saneamiento-en-zonas-rurales-desafios-y-soluciones/",
+    "/blog/saneamiento-en-entornos-industriales-desafios-y-soluciones/",
+    "/blog/vaciado-fosa-septica-cuando-como-se-debe-hacer/",
+    "/blog/tecnologias-emergentes-en-el-saneamiento-hacia-un-futuro-mas-eficiente-y-sostenible/",
+    "/blog/saneamiento-en-proyectos-de-construccion-planificacion-y-consideraciones-clave/",
+    "/blog/que-es-para-que-sirve-red-saneamiento/",
+    "/blog/como-mantener-un-sistema-septico-en-propiedades-vacacionales/",
+    "/blog/descubriendo-los-secretos-de-las-redes-de-saneamiento-y-tuberias/",
+    "/blog/cuanto-cuesta-limpiar-una-fosa-septica/",
+    "/blog/1714-2/",
+    "/blog/reparacion-tuberias-sin-zanja-bizkaia/",
+    "/blog/rehabilitacion-tuberias-sin-zanja-bizkaia/",
+    "/blog/reparar-bajante-pvc-bizkaia/",
+    "/blog/rehabilitacion-tuberias-camara-bizkaia/",
+    "/blog/rehabilitacion-tuberias-sin-obras-bizkaia/",
+    "/blog/rehabilitacion-tuberias-bizkaia/",
+    "/blog/reparacion-tuberias-manga-bizkaia/",
+    "/blog/estanquedad-bizkaia/",
+    "/blog/prueba-hermeticidad-drenaje-sanitario-bizkaia/",
+    "/blog/red-evacuacion-aguas-pluviales-bizkaia/",
+    "/blog/red-evacuacion-aguas-residuales-bizkaia/",
+    "/blog/red-saneamiento-edificio-bizkaia/",
+    "/blog/red-saneamiento-vivienda-unifamiliar-bizkaia/",
+    "/blog/saneamiento-municipal-bizkaia/",
+    "/blog/red-saneamiento-separativa-bizkaia/",
+    "/blog/redes-locales-abastecimiento-saneamiento-bizkaia/",
+    "/blog/arreglo-bajantes-bizkaia/",
+    "/blog/reparacion-bajantes-sin-obra-bizkaia/",
+    "/blog/reparacion-bajantes-bizkaia/",
+    "/blog/empresas-desatranco-tuberias-bizkaia/",
+    "/blog/empresas-desatrancos-urgentes-bizkaia/",
+    "/blog/empresas-desatrancos-bizkaia/",
+    "/blog/empresas-limpieza-fosas-septicas-bizkaia/",
+    "/blog/empresas-desatascos-bizkaia/",
+    "/blog/rehabilitacion-bajantes-bizkaia/",
+    "/blog/reparacion-bajantes-comunidad-bizkaia/",
+    "/blog/rehabilitacion-bajantes-sin-obra-bizkaia/",
+    "/blog/saneamiento-alcantarillado-bizkaia/",
+    "/blog/consejos-de-saneamientos-mungia-para-evitar-obstrucciones/",
+    "/blog/deteccion-temprana-de-fugas-en-saneamientos-mungia/",
+    "/blog/mantenimiento-basico-para-tuberias-evita-problemas-garantiza-durabilidad/",
+    "/blog/limpiar-una-fosa-septica/",
+    "/blog/tipos-redes-saneamiento-bizkaia/",
+    "/blog/inspeccion-tuberias-bizkaia/",
+    "/blog/rehabilitacion-redes-saneamiento-bizkaia/"
+  ],
+  "policy": {
+    "preserve_original_publication_date": true,
+    "update_modified_only": true,
+    "max_per_day": 10,
+    "queue_frozen_on": "2026-12-11"
+  }
 }
