@@ -918,5 +918,45 @@
   "/servicios/desatrancos-urgentes/plentzia-mungia/": {
     "date": "2026-12-19",
     "visitTip": "Comunica la localidad exacta, Plentzia o Mungia, junto con la dirección y el punto inicial del desbordamiento. Identifica a la persona que puede avisar a los ocupantes y abrir el cuarto o garaje donde están los registros, sin repetir descargas para probar el atasco."
+  },
+  "/servicios/instalacion-fosas-septicas/vitoria/": {
+    "date": "2026-12-20",
+    "visitTip": "Antes de elegir el depósito, reúne el croquis de la parcela y la referencia del punto de conexión conocido. Distingue los usos previstos de los actuales y señala la entrada de maquinaria y el recorrido de mantenimiento, indicando si existe una fosa que deba valorarse."
+  },
+  "/servicios/limpieza-alcantarillado-mantenimiento-red/urduliz/": {
+    "date": "2026-12-20",
+    "visitTip": "Relaciona cada limpieza anterior con los pozos desde los que se trabajó y los residuos retirados, si constan en el parte. Marca los retornos posteriores y los registros afectados por obras para preparar el seguimiento del tramo y de su salida aguas abajo."
+  },
+  "/servicios/red-evacuacion-aguas-residuales-pluviales/sestao/": {
+    "date": "2026-12-20",
+    "visitTip": "Ordena los avisos según aparezcan con lluvia o con el uso de baños y cocinas. En el plano, distingue las salidas del patio de las aguas usadas y señala los registros comunes que puede abrir la persona de contacto para comprobar cada recorrido."
+  },
+  "/servicios/red-saneamiento-municipal/bermeo/": {
+    "date": "2026-12-20",
+    "visitTip": "Diferencia en el croquis la última arqueta privada y el punto donde comenzó el retorno. Si el inmueble tiene entradas a distintos niveles, indica desde cuál se observa el agua y desde cuál se accede al registro, adjuntando los avisos previos disponibles."
+  },
+  "/servicios/redes-locales-abastecimiento-saneamiento/gorliz/": {
+    "date": "2026-12-20",
+    "visitTip": "Si el inmueble estuvo cerrado, anota cuándo se retomó el suministro y la evacuación y dónde se detectó el fallo. Acompaña esa información con planos separados de ambas redes, sus cruces conocidos y el contacto que puede abrir los puntos de conexión."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/laredo/": {
+    "date": "2026-12-20",
+    "visitTip": "Para una vivienda de uso estacional, facilita quién puede abrir los accesos aunque no esté ocupada. Relaciona la entrada superior y el pie de bajante con las derivaciones activas y los periodos en que pueden dejar de utilizarse las descargas."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/sopela/": {
+    "date": "2026-12-20",
+    "visitTip": "Si el aviso incluye agua en un patio o rampa, distingue ese recorrido de la bajante que se quiere rehabilitar. Señala los registros de cada instalación y si el síntoma coincide con lluvia, para valorar los accesos y ramales del tramo correcto."
+  },
+  "/servicios/rehabilitacion-bajantes/bizkaia/": {
+    "date": "2026-12-20",
+    "visitTip": "Facilita el municipio, la dirección y el acceso concreto a la columna que se quiere revisar. Reúne los avisos por plantas y las intervenciones anteriores, marcando en el croquis las derivaciones y el encuentro con el colector para delimitar la rehabilitación."
+  },
+  "/servicios/rehabilitacion-bajantes/sestao/": {
+    "date": "2026-12-20",
+    "visitTip": "Si la humedad se observa en un local bajo varias viviendas, relaciona cada aviso con las plantas que descargan por la misma columna. Identifica quién abre los registros comunes y añade las reparaciones anteriores para valorar el conjunto de la bajante."
+  },
+  "/servicios/rehabilitacion-tuberias-camara/lezama/": {
+    "date": "2026-12-20",
+    "visitTip": "Conserva el vídeo completo con su registro de partida y sentido de avance. Si hubo una reforma, marca las conexiones modificadas y las tapas ocultas; señala también dónde se detuvo la cámara para distinguir los daños observados de los tramos aún sin comprobar."
   }
 }
