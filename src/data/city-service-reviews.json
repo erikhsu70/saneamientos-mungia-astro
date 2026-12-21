@@ -958,5 +958,45 @@
   "/servicios/rehabilitacion-tuberias-camara/lezama/": {
     "date": "2026-12-20",
     "visitTip": "Conserva el vídeo completo con su registro de partida y sentido de avance. Si hubo una reforma, marca las conexiones modificadas y las tapas ocultas; señala también dónde se detuvo la cámara para distinguir los daños observados de los tramos aún sin comprobar."
+  },
+  "/servicios/rehabilitacion-tuberias/mundaka/": {
+    "date": "2026-12-21",
+    "visitTip": "Para una vivienda de uso esporádico, relaciona la fecha del último atasco o pérdida con los periodos de ocupación. Adjunta la grabación completa y los registros que delimitan el tramo, indicando quién puede abrirlos y qué ramales deben seguir utilizándose."
+  },
+  "/servicios/reparacion-bajantes-comunidad/barrika/": {
+    "date": "2026-12-21",
+    "visitTip": "Prepara una relación de viviendas y plantas afectadas con el contacto que coordina cada acceso. Marca qué avisos coinciden con la misma bajante y qué pisos no se han podido revisar, para distinguir la columna común de las derivaciones particulares."
+  },
+  "/servicios/reparacion-bajantes-sin-obra/gernika-lumo/": {
+    "date": "2026-12-21",
+    "visitTip": "Indica la planta donde aparece la humedad y el registro desde el que podría alcanzarse la bajante. Si hay un local que debe mantenerse operativo, identifica las descargas que utiliza y quién puede coordinar su acceso antes de valorar una reparación interior."
+  },
+  "/servicios/robot-fresador-tuberias-raices/larrabetzu/": {
+    "date": "2026-12-21",
+    "visitTip": "En las grabaciones disponibles, señala el registro de partida y la distancia a la entrada de raíces. Añade un croquis del recorrido bajo el jardín, si lo hay, y los pasos hasta la arqueta para preparar el fresado y la revisión posterior de la abertura."
+  },
+  "/servicios/tipos-redes-saneamiento/bermeo/": {
+    "date": "2026-12-21",
+    "visitTip": "Sitúa en un croquis las bajantes de aguas usadas y las entradas de lluvia, con sus salidas conocidas. Si el edificio tiene accesos a distintos niveles, identifica desde cuál se alcanza cada registro y dónde se observó el síntoma, dejando marcados los recorridos sin comprobar."
+  },
+  "/servicios/fosas-septicas-limpieza/sestao/": {
+    "date": "2026-12-21",
+    "visitTip": "Reúne la fecha del último vaciado y los avisos de las viviendas que descargan en el depósito. Si el retorno se observa en un local, identifica quién puede abrir los registros comunes y anota si coincide con lluvia, sin manipular las tapas para inspeccionar."
+  },
+  "/servicios/fosas-septicas-limpieza/urduna/": {
+    "date": "2026-12-21",
+    "visitTip": "Adjunta un croquis desde el punto de estacionamiento hasta las tapas y la salida conocida del depósito. Señala distancia aproximada, desniveles y obstáculos visibles, junto con la fecha del último vaciado y cuándo reaparece el problema, sin abrir ni entrar en la fosa."
+  },
+  "/servicios/red-evacuacion-aguas-residuales-pluviales/santurtzi/": {
+    "date": "2026-12-21",
+    "visitTip": "Distingue las entradas de lluvia de las descargas de baños y cocinas en el plano disponible. Si el acceso a los registros pasa por un garaje o zona de carga, indica sus dimensiones de paso y quién puede abrirlo para comprobar cada recorrido por separado."
+  },
+  "/servicios/red-saneamiento-edificio/portugalete/": {
+    "date": "2026-12-21",
+    "visitTip": "Separa los avisos del local de los de las viviendas y relaciónalos con el uso de aparatos o la lluvia. Facilita contactos distintos para el punto afectado y para la conducción común, con los planos o fotografías que permitan seguir la red del edificio."
+  },
+  "/servicios/redes-locales-abastecimiento-saneamiento/bilbao/": {
+    "date": "2026-12-21",
+    "visitTip": "Identifica por separado las conexiones del suministro y las de evacuación en el plano de la obra. Para los puntos comunes de locales o garajes, facilita quién tiene las llaves y qué instalaciones deben seguir operativas al coordinar cortes y comprobaciones."
   }
 }
