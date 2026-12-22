@@ -998,5 +998,45 @@
   "/servicios/redes-locales-abastecimiento-saneamiento/bilbao/": {
     "date": "2026-12-21",
     "visitTip": "Identifica por separado las conexiones del suministro y las de evacuación en el plano de la obra. Para los puntos comunes de locales o garajes, facilita quién tiene las llaves y qué instalaciones deben seguir operativas al coordinar cortes y comprobaciones."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/bakio/": {
+    "date": "2026-12-22",
+    "visitTip": "Para revisar el bajante en Bakio, prepara fotografías de las humedades y señala en qué plantas aparecen. Indica si las filtraciones coinciden con el uso de algún sanitario y dónde existen registros accesibles; esta información ayuda a orientar la inspección previa a valorar un revestimiento interior."
+  },
+  "/servicios/rehabilitacion-redes-saneamiento/lekeitio/": {
+    "date": "2026-12-22",
+    "visitTip": "Antes de la visita en Lekeitio, reúne los antecedentes de limpiezas y reparaciones de la red, si los conservas. Marca los puntos donde se repiten atascos o filtraciones y facilita la ubicación de los registros, para relacionar los síntomas con los tramos que necesitan inspección."
+  },
+  "/servicios/rehabilitacion-tuberias-sin-zanja/zierbena/": {
+    "date": "2026-12-22",
+    "visitTip": "Para estudiar una rehabilitación sin zanja en Zierbena, identifica los registros conocidos en ambos extremos del tramo y comunica si hubo limpiezas recientes. Si dispones de una grabación de cámara, prepárala para la visita; permitirá contrastar el estado interior antes de valorar la manga."
+  },
+  "/servicios/reparacion-bajantes-comunidad/sestao/": {
+    "date": "2026-12-22",
+    "visitTip": "En la comunidad de Sestao, prepara una relación de las viviendas afectadas y de las plantas donde aparecen humedades o desbordamientos. Acuerda con las personas afectadas cómo acceder a los puntos visibles del bajante, de modo que puedan revisarse juntas, conexiones y síntomas relacionados."
+  },
+  "/servicios/reparacion-bajantes-sin-obra/berango/": {
+    "date": "2026-12-22",
+    "visitTip": "Para valorar la reparación sin obra en Berango, indica si el problema es una fuga visible, una humedad o una obstrucción repetida. Conserva los informes de intervenciones anteriores y localiza los registros existentes, para comprobar mediante inspección qué tramo está afectado antes de elegir la técnica."
+  },
+  "/servicios/reparacion-bajantes/plentzia-mungia/": {
+    "date": "2026-12-22",
+    "visitTip": "Al solicitar la revisión, concreta si el inmueble está en Plentzia o en Mungia y facilita su dirección completa. Describe dónde se observa la fuga y si afecta a una unión o a varios pisos; unas fotografías del tramo visible ayudarán a preparar la inspección del bajante."
+  },
+  "/servicios/reparacion-tuberias-manga/urduna/": {
+    "date": "2026-12-22",
+    "visitTip": "Para estudiar la reparación con manga en Urduña, reúne los informes o vídeos de inspección disponibles y señala dónde se producen fugas o atascos recurrentes. Indica también los accesos conocidos a la conducción, para que el equipo pueda valorar la limpieza y el estado del tramo."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/plentzia-mungia/": {
+    "date": "2026-12-22",
+    "visitTip": "Para preparar la visita de reparación sin zanja, especifica si la dirección corresponde a Plentzia o a Mungia. Señala los puntos de registro conocidos y las reparaciones previas del tramo, si las hay; estos datos ayudan a contrastar el recorrido de la tubería durante la inspección."
+  },
+  "/servicios/canalizacion-arquetas/gatika/": {
+    "date": "2026-12-22",
+    "visitTip": "Antes de revisar las arquetas en Gatika, localiza las tapas conocidas y describe cuáles presentan desbordamientos, malos olores o acumulación de agua. Si tienes un plano de las conexiones, déjalo disponible; ayudará a revisar el recorrido del agua y los posibles puntos de obstrucción."
+  },
+  "/servicios/desatascos-urgentes/zierbena/": {
+    "date": "2026-12-22",
+    "visitTip": "Al comunicar un atasco urgente en Zierbena, concreta si afecta al fregadero, al inodoro o a varios desagües y si hay agua desbordando. Indica los productos que ya hayas utilizado y dónde están los registros accesibles, para preparar la intervención con información sobre el problema existente."
   }
 }
