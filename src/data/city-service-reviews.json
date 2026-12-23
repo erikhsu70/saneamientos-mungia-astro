@@ -1038,5 +1038,45 @@
   "/servicios/desatascos-urgentes/zierbena/": {
     "date": "2026-12-22",
     "visitTip": "Al comunicar un atasco urgente en Zierbena, concreta si afecta al fregadero, al inodoro o a varios desagües y si hay agua desbordando. Indica los productos que ya hayas utilizado y dónde están los registros accesibles, para preparar la intervención con información sobre el problema existente."
+  },
+  "/servicios/desatrancos-urgentes/zamudio/": {
+    "date": "2026-12-23",
+    "visitTip": "Para preparar el desatranco en Zamudio, anota qué aparato rebosó primero y qué descargas hacen subir el agua en otro punto. Si ya hubo una intervención, conserva su parte y explica cuánto tardó en repetirse el fallo; ayudará a distinguir la apertura del conducto de la revisión posterior de su causa."
+  },
+  "/servicios/fosas-septicas-limpieza/santurtzi/": {
+    "date": "2026-12-23",
+    "visitTip": "Para la limpieza de la fosa en Santurtzi, prepara desde el exterior un croquis del recorrido entre el estacionamiento y las tapas, indicando escalones u obstáculos. Aclara si el retorno aparece en la entrada o cerca de la salida; no abras el depósito para obtener esa información."
+  },
+  "/servicios/limpieza-alcantarillado-mantenimiento-red/plentzia-mungia/": {
+    "date": "2026-12-23",
+    "visitTip": "Al pedir mantenimiento del alcantarillado, precisa si la finca está en Plentzia o en Mungia y reúne los partes de las últimas limpiezas. Señala en el plano dónde reaparecen arena o grasa y en qué fechas hubo desbordamientos, para valorar los aportes que deben revisarse junto con la limpieza."
+  },
+  "/servicios/limpieza-alcantarillado-mantenimiento-red/vitoria/": {
+    "date": "2026-12-23",
+    "visitTip": "Para organizar la limpieza en Vitoria, identifica los pozos accesibles y el punto donde suele quedar material acumulado. Si el tramo recibe agua de una rampa, un patio o una obra, indícalo junto con los horarios de uso; permitirá preparar la retirada de residuos sin trasladar el problema aguas abajo."
+  },
+  "/servicios/red-saneamiento-separativa/vitoria/": {
+    "date": "2026-12-23",
+    "visitTip": "Antes de estudiar la red separativa en Vitoria, prepara un esquema de las bajantes cuyo origen conoces y señala las conexiones que generan dudas. Añade cuándo aparecen retornos con lluvia y si hubo reformas recientes, para orientar las comprobaciones de ambas líneas sin dar por verificado su recorrido."
+  },
+  "/servicios/redes-locales-abastecimiento-saneamiento/balmaseda/": {
+    "date": "2026-12-23",
+    "visitTip": "Para revisar las redes de abastecimiento y saneamiento en Balmaseda, separa la documentación de cada instalación y marca las conexiones futuras que aún no están en servicio. Indica qué usuarios necesitan mantener el suministro o la evacuación durante los trabajos, para estudiar una secuencia de intervención por fases."
+  },
+  "/servicios/redes-locales-abastecimiento-saneamiento/zierbena/": {
+    "date": "2026-12-23",
+    "visitTip": "Para preparar la visita a las redes en Zierbena, reúne planos y fotografías de los cruces conocidos entre conducciones. Identifica quién coordina el acceso al recinto y qué ramales permanecen activos; esa información ayuda a planificar comprobaciones antes de cubrir uniones o conectar nuevos tramos."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/leioa/": {
+    "date": "2026-12-23",
+    "visitTip": "Para valorar el revestimiento del bajante en Leioa, localiza los accesos superior e inferior y reúne los vídeos de inspección existentes. Señala qué viviendas descargan en la vertical y quién puede coordinar su uso durante la intervención, sin asumir que todas las derivaciones están ya identificadas."
+  },
+  "/servicios/rehabilitacion-bajantes/barrika/": {
+    "date": "2026-12-23",
+    "visitTip": "Antes de la revisión del bajante en Barrika, ordena las reparaciones previas por planta y anota si los retornos parecen comenzar en el pie de la columna. Facilita fotografías de los tramos visibles y sus conexiones, para contrastar si el problema es puntual o afecta a varias alturas."
+  },
+  "/servicios/rehabilitacion-redes-saneamiento/gorliz/": {
+    "date": "2026-12-23",
+    "visitTip": "Para estudiar la rehabilitación de la red en Gorliz, reúne los informes por fecha y marca qué tramos quedaron fuera de intervenciones anteriores. Si apareció algún registro que falta en el plano, indica su posición conocida y quién facilita el acceso; evitará perder esa información al planificar las fases."
   }
 }
