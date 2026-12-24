@@ -1078,5 +1078,45 @@
   "/servicios/rehabilitacion-redes-saneamiento/gorliz/": {
     "date": "2026-12-23",
     "visitTip": "Para estudiar la rehabilitación de la red en Gorliz, reúne los informes por fecha y marca qué tramos quedaron fuera de intervenciones anteriores. Si apareció algún registro que falta en el plano, indica su posición conocida y quién facilita el acceso; evitará perder esa información al planificar las fases."
+  },
+  "/servicios/reparacion-bajantes-comunidad/vitoria/": {
+    "date": "2026-12-24",
+    "visitTip": "Para revisar una bajante comunitaria en Vitoria, prepara una tabla por vivienda con el aparato afectado, la hora del aviso y las descargas que preceden a la humedad. Incluye quién facilita el acceso a cada zona; permitirá relacionar síntomas de distintas plantas antes de programar las pruebas."
+  },
+  "/servicios/reparacion-bajantes/bizkaia/": {
+    "date": "2026-12-24",
+    "visitTip": "Al solicitar la reparación de una bajante en Bizkaia, concreta el municipio y reúne fotografías de la mancha y del tubo visible. Anota si aparece con lluvia o al usar un aparato determinado, para orientar la comprobación de la vertical y sus derivaciones sin atribuir de antemano el origen de la fuga."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/lezama/": {
+    "date": "2026-12-24",
+    "visitTip": "Para valorar la reparación sin zanja en Lezama, señala qué reforma cambió el recorrido o dejó una tapa oculta, si ocurrió. Aporta un croquis con los registros antiguos y actuales y el vídeo disponible, para delimitar el tramo inspeccionable y las conexiones que deben conservarse."
+  },
+  "/servicios/reparacion-tuberias-sin-zanja/urduna/": {
+    "date": "2026-12-24",
+    "visitTip": "Antes de revisar la tubería en Urduña, identifica desde el exterior los registros conocidos de entrada y salida y el pavimento que cubre el tramo. Indica si circulan vehículos o debe mantenerse un paso libre; esos datos ayudan a preparar los accesos para estudiar una reparación interior."
+  },
+  "/servicios/robot-fresador-tuberias-raices/portugalete/": {
+    "date": "2026-12-24",
+    "visitTip": "Para estudiar el fresado de raíces en Portugalete, reúne las grabaciones previas y las fechas de cortes anteriores en el mismo conducto. Marca desde qué registro se observó la raíz y quién abre cada acceso; permitirá comparar la obstrucción con el estado de la junta después de retirarla."
+  },
+  "/servicios/saneamiento-alcantarillado/barakaldo/": {
+    "date": "2026-12-24",
+    "visitTip": "Para preparar la intervención de alcantarillado en Barakaldo, identifica el registro de acceso y qué portales o locales notificaron retornos. Anota si los avisos coincidieron con lluvia u obras y qué horarios permiten reducir las descargas, para organizar la revisión de una red que sigue en uso."
+  },
+  "/servicios/tipos-redes-saneamiento/zamudio/": {
+    "date": "2026-12-24",
+    "visitTip": "Para identificar el tipo de red en Zamudio, prepara un croquis que distinga bajantes de cubierta, desagües interiores y sumideros exteriores. Marca las conexiones cuyo destino desconoces y las reformas recientes; ayudará a contrastar cada recorrido sin asumir que el esquema del inmueble coincide con el de la calle."
+  },
+  "/servicios/canalizacion-arquetas/mundaka/": {
+    "date": "2026-12-24",
+    "visitTip": "Antes de revisar las arquetas en Mundaka, fotografía las tapas y su entorno sin levantarlas y marca las conducciones que conoces en un croquis. Indica qué mobiliario o pavimento limita el acceso; así podrá valorarse cómo mantener practicable el registro después de ajustar la canalización."
+  },
+  "/servicios/desatranco-tuberias/urduna/": {
+    "date": "2026-12-24",
+    "visitTip": "Para preparar el desatranco de tuberías en Urduña, anota el orden en que dejaron de evacuar los aparatos y qué material se retiró en actuaciones anteriores. Identifica el registro utilizado entonces, si lo conoces; ayudará a comprobar el ramal compartido y su salida tras recuperar el paso."
+  },
+  "/servicios/desatrancos/bermeo/": {
+    "date": "2026-12-24",
+    "visitTip": "Para valorar el desatranco en Bermeo, reúne las fechas y ubicaciones de los episodios anteriores y señala si afectaron a un aparato o a varios. Si hay entradas a distintos niveles, distingue dónde aparece el agua y desde dónde se accede al conducto para evitar confundir ambos puntos."
   }
 }
