@@ -1118,5 +1118,45 @@
   "/servicios/desatrancos/bermeo/": {
     "date": "2026-12-24",
     "visitTip": "Para valorar el desatranco en Bermeo, reúne las fechas y ubicaciones de los episodios anteriores y señala si afectaron a un aparato o a varios. Si hay entradas a distintos niveles, distingue dónde aparece el agua y desde dónde se accede al conducto para evitar confundir ambos puntos."
+  },
+  "/servicios/desatrancos/laredo/": {
+    "date": "2026-12-25",
+    "visitTip": "Para preparar el desatranco en Laredo, reúne las fechas de los fallos anteriores y señala qué aparatos compartían el problema. Si la vivienda estuvo cerrada, anota cuándo se recuperó el uso y cuándo apareció el atasco, para diferenciar ese episodio de una obstrucción que se repite durante la ocupación."
+  },
+  "/servicios/fosas-septicas-limpieza/mundaka/": {
+    "date": "2026-12-25",
+    "visitTip": "Antes de limpiar la fosa en Mundaka, prepara la fecha del último vaciado y describe desde fuera el camino desde el vehículo hasta las tapas. Indica quién abrirá la finca si está desocupada y dónde se observa el retorno; no levantes las tapas ni entres al depósito para comprobarlo."
+  },
+  "/servicios/limpieza-alcantarillado-mantenimiento-red/gatika/": {
+    "date": "2026-12-25",
+    "visitTip": "Para organizar el mantenimiento del alcantarillado en Gatika, dibuja el recorrido conocido entre los pozos y el lugar de estacionamiento. Señala portones, pendientes y el punto donde reaparecen los sedimentos, para preparar tanto el acceso del equipo como la retirada del material durante la limpieza."
+  },
+  "/servicios/limpieza-alcantarillado-mantenimiento-red/getxo/": {
+    "date": "2026-12-25",
+    "visitTip": "Para la visita de limpieza en Getxo, identifica el portal y el acceso concreto al registro del patio, si lo hay. Reúne los partes de limpiezas previas y marca dónde volvió a acumularse material; ayudará a relacionar los depósitos con los ramales que aportan agua o residuos."
+  },
+  "/servicios/prueba-estanqueidad-alcantarillado/bermeo/": {
+    "date": "2026-12-25",
+    "visitTip": "Antes del ensayo de estanqueidad en Bermeo, reúne el plano actualizado y la documentación del proyecto que define su objetivo. Señala extremos, derivaciones y entradas accesibles, para acordar qué quedará incluido y cómo aislar el tramo sin confundir una pérdida en los cierres con un defecto de la conducción."
+  },
+  "/servicios/red-evacuacion-aguas-pluviales/urduna-orduna/": {
+    "date": "2026-12-25",
+    "visitTip": "Para revisar las aguas pluviales en Urduña-Orduña, prepara fotografías del lugar donde aparece agua y un croquis de cubiertas, patios y rejillas que descargan al tramo. Anota si ocurre con cualquier lluvia o solo con episodios intensos y si existe bombeo, para orientar la comprobación del recorrido y la salida."
+  },
+  "/servicios/red-saneamiento-edificio/bermeo/": {
+    "date": "2026-12-25",
+    "visitTip": "Para estudiar la red del edificio en Bermeo, ordena los avisos por planta, aparato y momento de aparición. Si existen accesos desde calles o niveles diferentes, distingue dónde se ve la humedad y desde dónde se llega al registro; así podrán relacionarse los síntomas con la conducción que debe revisarse."
+  },
+  "/servicios/red-saneamiento-edificio/gernika-lumo/": {
+    "date": "2026-12-25",
+    "visitTip": "Antes de revisar la red del edificio en Gernika-Lumo, reúne planos y fotografías de reparaciones anteriores e identifica quién tiene las llaves de los registros. Si hay un local que debe seguir funcionando, indica sus usos y horarios para organizar las comprobaciones de los ramales sin interrumpirlos innecesariamente."
+  },
+  "/servicios/red-saneamiento-municipal/portugalete/": {
+    "date": "2026-12-25",
+    "visitTip": "Para preparar una actuación sobre la red en Portugalete, reúne la referencia de los registros y el contacto de quien coordina el encargo. Distingue los avisos del inmueble de los de otras fincas y confirma qué tramos están autorizados, para delimitar la revisión sin dar por hecho que el fallo pertenece al colector municipal."
+  },
+  "/servicios/red-saneamiento-municipal/zamudio/": {
+    "date": "2026-12-25",
+    "visitTip": "Al solicitar una revisión de la red en Zamudio, facilita la dirección o identificación de la nave y los registros conocidos relacionados con el retorno. Añade los avisos previos, su relación con la lluvia y el contacto del responsable del encargo, para concretar los accesos y el alcance autorizado de la intervención."
   }
 }
