@@ -1207,7 +1207,7 @@
     },
     {
       "date": "2026-12-25",
-      "status": "pending",
+      "status": "completed",
       "base_commit": "3ae4b5ce1249660dd112635614259420051b5af3",
       "posts": [
         {
@@ -1280,7 +1280,15 @@
           "original_modified": "2022-03-21T13:09:14",
           "new_modified": "2026-12-25T09:05:50+01:00"
         }
-      ]
+      ],
+      "production_verified": true,
+      "commit": "c7b4d5d38c3c2242c0db5d8414695fe96977606c",
+      "archive": "/Users/erikhsu/Documents/Codex/2026-11-12/ten/work/saneamientos_blog_20261225_090557.zip",
+      "production_verification": {
+        "verified_at": "2026-12-25T09:07:47.084661+01:00",
+        "http_200_and_exact_file_matches": 19,
+        "schema_posts": 10
+      }
     }
   ],
   "queue": [
