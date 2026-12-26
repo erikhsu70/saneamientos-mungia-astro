@@ -1158,5 +1158,45 @@
   "/servicios/red-saneamiento-municipal/zamudio/": {
     "date": "2026-12-25",
     "visitTip": "Al solicitar una revisión de la red en Zamudio, facilita la dirección o identificación de la nave y los registros conocidos relacionados con el retorno. Añade los avisos previos, su relación con la lluvia y el contacto del responsable del encargo, para concretar los accesos y el alcance autorizado de la intervención."
+  },
+  "/servicios/red-saneamiento-separativa/gorliz/": {
+    "date": "2026-12-26",
+    "visitTip": "Para revisar la red separativa en Gorliz, prepara un croquis que relacione cubiertas, baños y cocina con los registros conocidos. Marca los recorridos que no se han comprobado y aporta los resultados de pruebas anteriores, para estudiar posibles cruces sin dar por verificada la separación de ambas corrientes."
+  },
+  "/servicios/red-saneamiento-vivienda-familiar/lekeitio/": {
+    "date": "2026-12-26",
+    "visitTip": "Antes de estudiar el saneamiento de la vivienda en Lekeitio, sitúa en un plano los aparatos que se añadirán y la salida existente de la parcela. Indica qué tapas quedarían bajo los nuevos acabados y cómo se accede a ellas, para valorar las conexiones y conservar los puntos de mantenimiento."
+  },
+  "/servicios/redes-locales-abastecimiento-saneamiento/zamudio/": {
+    "date": "2026-12-26",
+    "visitTip": "Para preparar la visita a las redes de Zamudio, reúne por separado los planos de abastecimiento y evacuación y señala los cruces conocidos. Identifica qué usuarios necesitan mantener el servicio y quién coordinará cortes y conexiones, para planificar las comprobaciones de cada red antes de cerrar la zanja."
+  },
+  "/servicios/rehabilitacion-bajantes-sin-obras/gorliz/": {
+    "date": "2026-12-26",
+    "visitTip": "Para valorar la rehabilitación del bajante en Gorliz, reúne los vídeos disponibles y localiza los accesos a la cabecera, al pie y a las derivaciones. Indica qué viviendas siguen ocupadas y quién coordina las descargas; ayudará a estudiar el acceso del equipo y las interrupciones necesarias para cada ramal."
+  },
+  "/servicios/rehabilitacion-tuberias-manga/bakio/": {
+    "date": "2026-12-26",
+    "visitTip": "Antes de estudiar una manga en Bakio, prepara una relación de las derivaciones que siguen activas y de los registros practicables. Si conservas un vídeo de inspección, señala sus referencias de distancia; permitirá contrastar los extremos del revestimiento y las conexiones que deberán comprobarse después del curado."
+  },
+  "/servicios/rehabilitacion-tuberias-manga/balmaseda/": {
+    "date": "2026-12-26",
+    "visitTip": "Para preparar la rehabilitación con manga en Balmaseda, identifica dónde puede estacionar el equipo y si el acceso al registro se hace desde la calle o por un patio. Aporta material, diámetro y vídeo previos, si los conoces, para contrastar las maniobras posibles y el tramo que se pretende revestir."
+  },
+  "/servicios/rehabilitacion-tuberias-manga/galdakao/": {
+    "date": "2026-12-26",
+    "visitTip": "Para valorar una manga en Galdakao, distingue en un croquis el punto donde aparece el problema del registro al que llega el agua. Añade las conexiones en uso y los cambios de dirección conocidos, para relacionar los síntomas con el tramo que debe inspeccionarse antes de definir el revestimiento."
+  },
+  "/servicios/rehabilitacion-tuberias-sin-obras/orozko/": {
+    "date": "2026-12-26",
+    "visitTip": "Antes de revisar una rehabilitación sin obras en Orozko, fotografía los accesos existentes y señala los acabados que quieres conservar. Indica si el registro queda tras un mueble o falso techo y qué espacios deben seguir libres, para comprobar si permiten introducir el equipo además de realizar la inspección."
+  },
+  "/servicios/rehabilitacion-tuberias-sin-zanja/bakio/": {
+    "date": "2026-12-26",
+    "visitTip": "Para estudiar la rehabilitación sin zanja en Bakio, reúne el plano de arquetas y las observaciones del vídeo ordenadas por distancia. Marca las entradas laterales activas y cualquier cambio de diámetro conocido; ayudará a valorar el tramo completo y las conexiones que deben seguir evacuando después de la intervención."
+  },
+  "/servicios/rehabilitacion-tuberias-sin-zanja/orozko/": {
+    "date": "2026-12-26",
+    "visitTip": "Para preparar una visita de rehabilitación sin zanja en Orozko, describe el recorrido desde la entrada de la parcela hasta las arquetas y el lugar firme donde puede parar el vehículo. Aporta los antecedentes de limpieza y retornos, para estudiar los accesos y los aportes de agua durante la intervención."
   }
 }
